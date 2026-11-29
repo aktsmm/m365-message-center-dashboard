@@ -19052,7 +19052,7 @@
         "0b14e0fe2153523721826d38813d7858491a3f23d78d4075c50a824d6877d8f0"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-26T04:11:41.833853+00:00",
+      "checkedAt": "2026-11-29T10:54:31.726335+00:00",
       "documents": [],
       "reviewHash": "e124ec2b4eb907eb219d0c276423f16afe6e9535346fbefba0f228daba379e68",
       "query": "Microsoft profile card",
@@ -19073,7 +19073,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-11-29T04:11:41.839616+00:00",
+      "nextAttemptAt": "2026-12-02T10:54:31.731252+00:00",
       "variants": {
         "b779859aa27361bbce5061dbfed6426d02b6414d8c597ce9d45f60aecd55da80": {
           "sourceHashes": [
@@ -22544,7 +22544,7 @@
         "6674010d9b87ecac55880fffe1c54cc167ac1bdcf47f2ae0d104334fe20e942f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-26T04:11:50.115506+00:00",
+      "checkedAt": "2026-11-29T10:54:31.963445+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot update",
@@ -22560,7 +22560,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-11-29T04:11:50.124413+00:00",
+      "nextAttemptAt": "2026-12-02T10:54:31.970510+00:00",
       "variants": {
         "2e8e761824425b04bf2fd798e0385a8cb5d81b175928ff110bebe710bbb361de": {
           "sourceHashes": [
@@ -24266,7 +24266,7 @@
         "e6e6b17d9eb5f90f007ea2b24511880fb5f93437db82ac227e9859de38a3b561"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-26T04:11:58.864748+00:00",
+      "checkedAt": "2026-11-29T10:54:35.452379+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot desktop app edge",
@@ -24282,7 +24282,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-11-29T04:12:01.695806+00:00",
+      "nextAttemptAt": "2026-12-02T10:54:38.343048+00:00",
       "variants": {}
     },
     "MC1567263": {
@@ -24290,7 +24290,7 @@
         "2d34501f7b4dd1ae6f1ebf7c050781ce726b70108b6ab793f87d1676ba6809d7"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-26T04:11:50.360879+00:00",
+      "checkedAt": "2026-11-29T10:54:32.193100+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot pinning windows taskbar",
@@ -24306,7 +24306,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-11-29T04:11:53.157573+00:00",
+      "nextAttemptAt": "2026-12-02T10:54:35.176175+00:00",
       "variants": {}
     },
     "MC1567262": {
@@ -24427,7 +24427,7 @@
     "snapshots": 52,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-11-24T22:45:51+00:00",
-    "checkedAt": "2026-11-28T21:51:40.679029+00:00",
+    "checkedAt": "2026-11-29T10:54:38.692671+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 66,
@@ -24442,7 +24442,7 @@
     },
     "latestTotal": 98,
     "pendingAttempts": 0,
-    "processedThisRun": 2,
+    "processedThisRun": 4,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 161,
