@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:33:16.6905093+00:00",
+  "generatedAt": "2026-11-30T03:38:53.7442905+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
   "headline": "Entra認証方式の移行、Targeted release廃止、カナダ時間帯変更が今週の最優先事項",
   "executiveSummary": "今週の最優先は、(1) カナダ2026年タイムゾーン変更に伴うOutlook/Exchange予定表への影響(MC1526468、重要度high。既存予定は自動移行されず、定期会議は追加確認が必要)、(2) Entra IDのMicrosoft提供SMS/音声認証の廃止とSSPR影響(MC1536049、MC1528000、MC1474104)。SSPRは2027年2月以降、サインイン廃止ロールアウト後50日で移行期間が終了する想定で、パスキー等では自動的にSSPR要件を満たさない点に注意が必要です。(3) Targeted release廃止(MC1490899)により、2026年11月から管理者はTargeted release登録を変更できなくなり、Frontier/Standard/Deferredへの整理が必要です。そのほか、Office LTSC 2021のサポート終了済み(MC1509797)、SharePoint検索のSiteLogoUrl挙動変更(MC1556092)、Workforce Insights用MODSエンドポイント廃止(MC1542066)が計画対象です。抜粋に含まれない詳細な期日や要件は不明であり、推測していません。",
@@ -2229,7 +2229,7 @@
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
     }
   ],
-  "summarySourceHash": "f27102f10ff600caec7baf189f92465223a6bdb482c5d6ecb2eb50002dc442a2",
   "summaryGeneratedAt": "2026-11-30T03:33:16.4616144+00:00",
+  "summarySourceHash": "f27102f10ff600caec7baf189f92465223a6bdb482c5d6ecb2eb50002dc442a2",
   "sourceAgentRunId": "46347248659"
 }
