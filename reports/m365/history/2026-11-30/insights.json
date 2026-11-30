@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-11-26T11:09:31.9725759+00:00",
+  "generatedAt": "2026-11-30T03:33:16.6905093+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
-  "headline": "Entra の SMS/音声認証廃止(2027/2/1)と Copilot/Edge データ同期への備えが今週の最優先",
-  "executiveSummary": "今週のMessage Center(98件)では、Entra認証まわりの変更が最も影響が大きい。Microsoft提供のSMS・音声認証は2027年2月1日から廃止が始まり(MC1528000)、SSPRでも利用不可となる(MC1536049、2027年2月ロールアウト予定、移行猶予はテナント到達後50日)。移行完了または顧客管理の通信事業者(CYOT)設定は2027年2月1日より前に行うよう案内されている(MC1528000)。SMS/音声MFAには、リスクに応じたCAPTCHAが2026年11月中旬から段階導入される(MC1551151)。ファイアウォール等が厳しい環境は公式ドキュメントに従った準備が必要。また、Copilotデスクトップアプリ とEdge間のブラウザデータ同期(パスワード等を含む、任意オプトイン)が2026年12月中旬から展開される(MC1562269)。データガバナンス方針の確認が推奨されている。Microsoft 365 Backupでは SharePoint/OneDriveの復旧期間が最大10年に拡張済み(MC1562262は誤り→MC1567262)。ターゲットリリースは2027年1月に廃止され、2026年11月以降は登録変更ができなくなる(MC1490899)。なお、プロファイルカードの点線マネージャー表示は無期限延期となり、準備は不要(MC1478957)。抜粋に記載のない展開日・要件は不明として扱い、推測していない。",
-  "thisWeek": "MC1528000: SMS/音声認証を利用しているユーザーを棚卸しし、パスキー等への移行またはCYOT構成の方針を決める(廃止開始は2027年2月1日)\nMC1551151: SMS/音声MFA向けCAPTCHA(2026年11月中旬開始)に備え、ネットワーク/ファイアウォール設定が公式ガイダンスに沿っているか確認する\nMC1490899: ターゲットリリース登録者を確認し、Frontier/Standard/Deferredのどれに移すか決める(2026年11月以降は登録変更不可)",
-  "thisMonth": "MC1536049: SSPRで必要な回復手段(SMS/音声以外)を持たないユーザーを特定し、移行計画を立てる(2027年2月ロールアウト予定、猶予は50日)\nMC1562269: Copilotデスクトップアプリ とEdgeのデータ同期(2026年12月中旬〜末展開)を許可するか、ブラウザ/データガバナンス方針を確認する\nMC1567263: Copilotのタスクバー固定時の通知オプション(2026年11月下旬〜12月下旬展開)を利用するか検討する\nMC1556092: 検索APIで個々のアイテムのSiteLogoUrlを利用するカスタムソリューションがないか確認する(2026年12月上旬展開開始)",
-  "watch": "MC1478957: 点線マネージャー機能は無期限延期で改定日程は未提示。追加の更新を監視する\nMC1567262: Microsoft 365 Backupの復旧期間延長はSharePoint/OneDriveが対象で、Exchangeは変更なし。保持ポリシーの見直し要否を検討する",
-  "customerQuestions": "SMS・音声認証を利用しているユーザーと、パスキー等への移行状況はどの程度か。CYOTを利用する予定はあるか(MC1528000)\nSSPRの回復手段としてSMS/音声のみに依存しているユーザーはいるか(MC1536049)\nCopilotデスクトップアプリ とEdgeのデータ同期(パスワード等を含む)を組織として許可する方針か(MC1562269)\nターゲットリリースの登録ユーザーをどのリリース設定に移行する予定か(MC1490899)\nSharePoint/OneDriveのバックアップ復旧期間を延長する要件はあるか(MC1567262)",
+  "headline": "Entra認証方式の移行、Targeted release廃止、カナダ時間帯変更が今週の最優先事項",
+  "executiveSummary": "今週の最優先は、(1) カナダ2026年タイムゾーン変更に伴うOutlook/Exchange予定表への影響(MC1526468、重要度high。既存予定は自動移行されず、定期会議は追加確認が必要)、(2) Entra IDのMicrosoft提供SMS/音声認証の廃止とSSPR影響(MC1536049、MC1528000、MC1474104)。SSPRは2027年2月以降、サインイン廃止ロールアウト後50日で移行期間が終了する想定で、パスキー等では自動的にSSPR要件を満たさない点に注意が必要です。(3) Targeted release廃止(MC1490899)により、2026年11月から管理者はTargeted release登録を変更できなくなり、Frontier/Standard/Deferredへの整理が必要です。そのほか、Office LTSC 2021のサポート終了済み(MC1509797)、SharePoint検索のSiteLogoUrl挙動変更(MC1556092)、Workforce Insights用MODSエンドポイント廃止(MC1542066)が計画対象です。抜粋に含まれない詳細な期日や要件は不明であり、推測していません。",
+  "thisWeek": "MC1526468: カナダ(BC/AB/MB等)のユーザー・会議室の有無を確認し、予定表の新タイムゾーンへの移行と定期会議の見直し、Teams Roomsの表示ずれの有無を確認する。\nMC1536049: SMS/音声認証に依存するSSPR利用ユーザーを特定し、代替の回復方法の登録状況を確認する。\nMC1490899: Targeted release登録ユーザーを棚卸しし、移行先(Frontier/Standard/Deferred)を決める。\nMC1509797: Office LTSC 2021、Visio/Project LTSC 2021などサポート終了製品の残存端末を洗い出す。",
+  "thisMonth": "MC1528000: SMS/音声認証からの移行計画と利用者への周知を準備する(アクション期限は2027年2月1日)。\nMC1474104: SMS第一要素サインイン廃止の影響ユーザーと代替方式への移行計画を整理する。\nMC1556092: 検索APIで個々のアイテムのSiteLogoUrlを使うカスタム ソリューションがあるか確認する(2026年12月上旬以降に順次展開)。\nMC1542066: MODSのWorkforce Insightsエンドポイントにカスタム属性を送っている組織は、Microsoft 365 profileエンドポイントへの切替え要否を確認する。",
+  "watch": "MC1536049: SSPR移行期間(サインイン廃止ロールアウト後50日)の各テナントへの到達時期を継続監視する。\nMC1526468: 影響確認中とされているTeams関連の潜在的影響の続報を監視する。\nMC1490899: Targeted release廃止後の管理センターの体験変更に関する追加案内を監視する。",
+  "customerQuestions": "カナダ(BC、AB、MB、NWT、北西オンタリオ)に拠点・ユーザー・Teams Roomsはありますか。11月1日以降の予定表対応は完了していますか。\nSSPRでMicrosoft提供のSMS/音声認証に依存しているユーザー(特に管理者や外部ユーザー)は何名いますか。代替回復方法は登録済みですか。\nTargeted releaseに登録しているユーザーは誰で、Frontier/Standard/Deferredのどれに移行しますか。\nOffice LTSC 2021、Visio/Project LTSC 2021が残っている端末はありますか。移行計画はありますか。\nSharePoint検索結果のSiteLogoUrlやMODSのWorkforce Insightsエンドポイントを利用するカスタム実装はありますか。",
   "referencedIds": [
-    "MC1478957",
+    "MC1474104",
     "MC1490899",
+    "MC1509797",
+    "MC1526468",
     "MC1528000",
     "MC1536049",
-    "MC1551151",
-    "MC1556092",
-    "MC1562269",
-    "MC1567262",
-    "MC1567263"
+    "MC1542066",
+    "MC1556092"
   ],
   "messageUpdates": [
     {
@@ -524,13 +523,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1526661",
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1526676",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
@@ -555,13 +547,6 @@
       "id": "MC1528009",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1529467",
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -1796,6 +1781,22 @@
       "validatedAt": "2026-10-22T18:43:11.1929533+00:00"
     },
     {
+      "id": "MC1519855",
+      "japaneseTitle": "Entra:独自の通話事業者(CYOT/BYOT)が一般提供開始",
+      "japaneseFacts": {
+        "change": "CYOTとBYOTがEntra IDで一般提供となり、独自のテレフォニープロバイダーでSMS/音声認証を提供できます。",
+        "impact": "2027年2月1日以降もSMSまたは音声認証が必要な組織が対象です。",
+        "timing": "Microsoft提供のSMS/音声認証の廃止は2027年2月1日に開始します。",
+        "action": "必要ユーザーを特定し、CYOTまたはBYOTを選んで前提条件を確認し、期日までに設定します。"
+      },
+      "japaneseDetailedSummary": "Microsoft Entra IDで、Choose Your Own Telephony Provider(CYOT)とBring Your Own Telephony Provider(BYOT)が一般提供となりました。どちらもAzureサブスクリプション内の統合でテレフォニープロバイダーに接続し、OTPの生成と検証はEntraが担い、SMSと音声通話の配信はプロバイダーが担当します。CYOTはMicrosoftが評価したプロバイダーをMicrosoft Security Storeから購入し、Entra管理センターのガイド付きで展開できる推奨オプションです。BYOTは既存の契約や特定要件がCYOTで満たせない場合に使い、プロバイダーの統合パッケージとAPIで構成します。Microsoft提供のSMS/音声認証は2027年2月1日に廃止が始まるため、その後も必要な場合は事前にCYOTまたはBYOTを設定してください。パスキー等のフィッシング耐性のある方式が推奨されます。",
+      "japaneseBodyTranslation": "2026年11月23日更新:BYOTが一般提供となりました。BYOTの詳細を追加しました。\n2026年10月30日更新:機能が一般提供となったため情報を追加しました。\n【内容と理由】CYOTとBYOTがMicrosoft Entra IDで一般提供となりました。どちらもAzureサブスクリプション内の統合でEntraをテレフォニープロバイダーに接続しますが、購入と展開方法が異なります。OTPの生成と検証を含む認証体験はEntraが引き続き管理し、SMSと音声通話の配信はプロバイダーが行います。\n• CYOT:サポートされる提供内容がカバレッジ、契約、コンプライアンス要件を満たす場合の推奨オプションです。地理的カバレッジと不正対策でMicrosoftが評価したプロバイダー、Microsoft Security Storeでの購入、Azureサブスクリプションでの課金、Entra管理センターでのガイド付き展開を提供します。\n• BYOT:既存のプロバイダー契約や特定要件がCYOTでは満たせない場合に使います。プロバイダーの統合パッケージを入手し、プロバイダーと直接アカウントを設定し、APIで構成します。\nいずれの場合も、Azureリソースとプロバイダーアカウントは組織が所有します。\nMicrosoft提供のSMSおよび音声認証は2027年2月1日に廃止が始まります。以降もSMSや音声が必要な場合は、それまでにCYOTまたはBYOTを設定してください。\nMicrosoftは、SMSや音声の代わりにパスキーなどフィッシング耐性のある認証方式を推奨します。業務上、規制上、技術上の必要があるユーザーグループにのみテレフォニープロバイダーを使用してください。\n【必要な対応】SMSまたは音声認証を維持する場合:\n• SMSや音声が必要なユーザーを特定し、フィッシング耐性のある方式では満たせない要件を確認する。\n• オプションとプロバイダーを選択する。CYOTで要件を満たせる場合はCYOT、そうでなければBYOTを使用する。\n• 前提条件を確認する。有効な支払い方法のあるAzureサブスクリプションと、OwnerロールまたはContributorに加えRBAC管理者(以降は原文が途中で切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "2937ce823e6788026da6d6d0b7c7e3c7861a3b8ba609f859eb34b1dccc2c2eb8",
+      "validatedAt": "2026-11-26T11:09:31.9554728+00:00"
+    },
+    {
       "id": "MC1520901",
       "japaneseTitle": "Insights Agent V2がFrontierで利用可能、フィードバック共有は既定オフ",
       "japaneseFacts": {
@@ -1842,22 +1843,6 @@
       "sourceTruncated": false,
       "sourceHash": "8e436ade5b7e0becbadeaa1c6606cdff34445000f01145174b3e8f2e29968da9",
       "validatedAt": "2026-10-29T02:07:59.7006549+00:00"
-    },
-    {
-      "id": "MC1526661",
-      "japaneseTitle": "Cloud Updateのデバイスエクスポート機能が強化されます",
-      "japaneseFacts": {
-        "change": "InventoryおよびCloud Updateのデバイスビューで、Cloud Update Status列の追加、全列のエクスポート、フィルター結果のエクスポートが可能になる。",
-        "impact": "Cloud UpdateやInventoryを利用する管理者。表示されるデバイスや管理方法には影響しない。",
-        "timing": "全世界でGAとして2026年11月上旬に展開開始、11月下旬に完了予定。",
-        "action": "事前準備や設定は不要。提供開始後に新しいエクスポート機能を利用できる。"
-      },
-      "japaneseDetailedSummary": "Microsoft 365 AppsのCloud Updateでエクスポート機能が改善されます。Inventory > All devicesのエクスポートにはCloud Update Status列(managed、onboarding、excluded、not eligible)が含まれます。Current > DevicesおよびMonthly Enterprise > Devicesビューから、ロールアウトウェーブ、更新状態、エラーなど全列を直接エクスポートでき、フィルターを適用して該当デバイス(例:未更新のデバイス)のみ出力することも可能です。Inventoryやキャッシュ更新に表示されるデバイスや管理方法は変わりません。全世界で2026年11月上旬から下旬にかけて展開され、準備や設定は不要です。コンプライアンス上の特記事項は識別されていません。",
-      "japaneseBodyTranslation": "[概要と理由]\nCloud Updateにエクスポート機能の改善が追加され、組織がデバイスデータにアクセスし分析しやすくなります。InventoryとCloud Updateのデバイスビュー全体でエクスポート機能が拡張され、追加のデバイス情報・更新情報が含まれ、管理者はフィルター結果をエクスポートして必要なデバイスに集中できます。\n\n[ロールアウトスケジュール]\n一般提供(全世界):2026年11月上旬に展開を開始し、11月下旬に完了予定です。\n\n[組織への影響]\nレポート作成、トラブルシューティング、関係者との共有に必要なデバイスデータを取得しやすくするため、InventoryとCloud Updateのエクスポート機能を強化します。\n• Inventoryのエクスポート:Inventory > All devicesビューからのエクスポートに、Cloud Update Status列が含まれます。この列は各デバイスがmanaged、onboarding、excluded、またはCloud Update対象外のいずれかを示します。\n• Cloud Updateデバイスのエクスポート:Current > DevicesおよびMonthly Enterprise > Devicesビューからデバイスデータを直接エクスポートできます。エクスポートにはロールアウトウェーブ、更新状態、エラーなど、テーブルのすべての列が含まれます。\n• フィルター付きエクスポート:デバイスビューにフィルターを適用し、更新が最新でないデバイスなど、一致する結果のみをエクスポートできます。\nこの変更は、InventoryやCloud Updateに表示されるデバイス、またはそれらの管理方法には影響しません。\n\n[必要なアクション/推奨事項]\n準備や構成は不要です。新しいエクスポート機能が利用可能になり次第、管理者は使用を開始できます。\n\n[コンプライアンスに関する考慮事項]\nコンプライアンス上の考慮事項は特定されていません。必要に応じて組織で確認してください。",
-      "sourceCharacterCount": 1724,
-      "sourceTruncated": false,
-      "sourceHash": "3c5a42f9967d5a744581c973b96ee85626e788bb94fa443a3860d4e939aafc1b",
-      "validatedAt": "2026-10-30T00:03:23.6958309+00:00"
     },
     {
       "id": "MC1526676",
@@ -1924,22 +1909,6 @@
       "validatedAt": "2026-10-29T02:07:59.6923572+00:00"
     },
     {
-      "id": "MC1529467",
-      "japaneseTitle": "eMudhra CA鍵侵害に対応するWindows/Edgeの信頼ルート削除",
-      "japaneseFacts": {
-        "change": "eMudhraの中間CA秘密鍵8つ(TLS用6、コード署名用2)の侵害に対応し、Windowsの信頼リスト更新とEdge/WebView2のCRLSet更新で該当CAを信頼から外します。",
-        "impact": "Windows、Edge、WebView2を使う組織、特に該当8証明書にチェーンする証明書を持つ組織が対象で、切断状態のWindows/Azureデバイスは追加対応が必要な場合があります。",
-        "timing": "2026年10月下旬に展開(Worldwide、GCC、GCC High、DoD)。2026年11月16日にEdge/WebView2のPKI Metadata更新で残りのルートの既定の信頼が完全に削除されます。",
-        "action": "更新が流れるよう自動の証明書信頼更新を許可することが推奨されます。以降の詳細な対応は原文が切れており不明です。"
-      },
-      "japaneseDetailedSummary": "MicrosoftはeMudhraの証明書階層で中間CA秘密鍵8つ(TLS用6、コード署名用2)が復元され得る問題に対応し、Windows、Edge、WebView2で該当CAの信頼をブロック・削除します。Microsoftのシステムが侵害されたわけではありません。Windowsの許可されない証明書信頼リストとEdge/WebView2のCRLSetが更新済みで、Edge/WebView2は新しいブラウザーバージョンのインストール不要でコンポーネント更新により自動配信されます。2026年11月16日にはPKI Metadataコンポーネントの更新で、emSign Root CA - G1、C1、ECC Root CA、Root TLS CA - G1の既定の信頼が完全に削除されます。対象はWindows、Edge、WebView2、Azure仮想マシンを利用する組織で、切断状態のデバイスは追加対応が必要な場合があります。更新が届くよう自動更新を許可することが推奨されます。(原文は途中で切れています。)",
-      "japaneseBodyTranslation": "2026年11月11日更新:2026年11月16日に、Microsoft EdgeおよびWebView2向けの更新がPKI Metadataコンポーネント経由でリリースされ、残りのルート(emSign Root CA - G1、emSign Root CA - C1、emSign ECC Root CA、emSign Root TLS CA - G1)の既定の信頼が完全に削除されます。デバイスは10時間ごと、および新しいアプリ起動の直後にPKI Metadataの更新を確認します。\n詳細は「eMudhra認証機関の鍵侵害に対するMicrosoftの対応」を参照してください。\n[内容と理由]\nMicrosoftは、eMudhraの中間認証機関(CA)秘密鍵8つ(6つはTLS関連、2つはコード署名関連)に関する問題に対応しています。これらの鍵は復元される可能性があるため、信頼されたCAから発行されたように見える証明書の作成やコンテンツへの署名に悪用される可能性があります。この問題はeMudhraの証明書階層で発生したもので、Microsoftのシステムが侵害されたものではありません。\nMicrosoftは、影響を受ける認証機関をブロックし、影響を受ける階層に関連する証明書を削除するよう、証明書の信頼を更新しています。\n[展開スケジュール]\n• 一般提供(ワールドワイド、GCC、GCC High、DoD):2026年10月下旬に開始し、2026年10月下旬に完了する予定です。\n[組織への影響]\n影響を受ける対象\n• Windows、Microsoft Edge、WebView2を使用する組織、特に削除される8つの証明書のいずれかにチェーンする証明書を持つ組織\n• 切断されたWindowsデバイスや切断されたAzureデバイスを管理する組織は、追加の対応が必要になる場合があります\nプラットフォームとサービス\n• Windows\n• Microsoft Edge\n• WebView2\n• Azure仮想マシン\n発生すること\n• Microsoftは、影響を受ける認証機関をブロックするため、Windowsの許可されない証明書信頼リストの更新を公開しました。\n• Microsoftは、影響を受ける認証機関が署名したTLS証明書をブロックするため、Microsoft EdgeおよびWebView2向けに別のCRLSet更新を展開しました。\n• Microsoft EdgeおよびWebView2の更新はコンポーネント更新メカニズムにより自動的に配信されます。新しいブラウザーバージョンをインストールする必要はありません。\n• Microsoftは、影響を受ける階層に関連する証明書を信頼リストから削除するWindowsおよびMicrosoft Edgeの更新をリリースしました。\n• これらの更新がデバイスに到達すると、影響を受ける証明書は、それぞれの信頼リストにより既定では信頼されなくなります。\n[必要な対応と推奨事項]\n• 更新が流れるようにしてください。Windowsの証明書信頼の自動更新を許可してください。(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "ab57d8f22f7c7f25bc3ac9c790c7b569679e551eb85ca5f00693be929616a682",
-      "validatedAt": "2026-11-12T18:29:15.4949619+00:00"
-    },
-    {
       "id": "MC1529472",
       "japaneseTitle": "FrontierがTeams・新Outlook・OneDrive・SharePointに拡大",
       "japaneseFacts": {
@@ -1954,6 +1923,22 @@
       "sourceTruncated": true,
       "sourceHash": "1135c15da86a6119679419cfb8d58cde33b68dd04d148647087a11dd99b2f1d0",
       "validatedAt": "2026-10-29T06:04:39.8688075+00:00"
+    },
+    {
+      "id": "MC1530595",
+      "japaneseTitle": "Copilotのサムダウン フィードバック画面にカテゴリ選択を追加",
+      "japaneseFacts": {
+        "change": "サムダウン時に複数のフィードバックカテゴリ選択と任意コメント入力が可能になります。",
+        "impact": "フィードバック送信が許可されたユーザー(Entra ID、個人アカウント、教育テナント)が対象で、Mobileとソブリンクラウドは対象外です。",
+        "timing": "2026年11月中旬に展開開始、2026年12月上旬に完了予定です。",
+        "action": "管理者の対応は不要です。"
+      },
+      "japaneseDetailedSummary": "Microsoft Copilotでサムダウン(低評価)を選択した際、1つ以上のフィードバックカテゴリを選択でき、任意でコメントも入力できるようになります。現状はコメントなしの低評価が多く、問題の特定が難しいためです。2026年11月23日の更新でタイムラインが変更され、一般提供(全世界)は2026年11月中旬に開始、12月上旬に完了予定です。対象はEntra ID組織アカウント、個人のMicrosoftアカウント、教育テナントのユーザーで、Mobile、GCC、GCC High、DoD等のソブリンクラウドは現時点で対象外です。Copilot、Edge、Outlook、Teamsの各Copilotが対象です。既存の「Microsoftへのフィードバック送信を許可する」ポリシーにのみ適用され、管理者の対応は不要です。カテゴリ、コメント、任意のスクリーンショットが新たに保存されるデータとなります。",
+      "japaneseBodyTranslation": "2026年11月23日更新:タイムラインを更新しました。\n【内容と理由】Microsoft Copilotのサムダウン フィードバック体験を更新し、具体的で実用的なフィードバックを送りやすくします。現在、多くのサムダウンはコメントなしで送信され、感情は分かるものの問題に関する情報が限られています。サムダウン選択時に、1つ以上のフィードバックカテゴリを選択し、任意で追加コメントを入力できるようになり、分類された各応答を適切なチームや問題種別に振り分けられます。\n【展開スケジュール】一般提供(全世界):2026年11月中旬に展開開始(以前は10月下旬)、2026年12月上旬に完了予定(以前は11月中旬)。\n【組織への影響】対応するCopilot体験でフィードバックを送信できるユーザーに新しいフォームが表示される場合があります。対象はEntra ID組織アカウント、個人のMicrosoftアカウント、教育テナントのユーザーです。Mobile、GCC、GCC High、DoD、その他ソブリンクラウドは現時点で対象外です。Microsoft Copilot、Edge内のCopilot、Outlook内のCopilot、Teams内のCopilotで、Webブラウザー、Windows、macOSが対象です。WXPN/Catalystは含まれません。サムダウンのみが変更され、サムアップは変更なしです。既存の「Microsoftへのフィードバック送信を許可する」管理ポリシーにのみ適用されます。段階的展開中は従来の体験が表示されるユーザーもいます。\n【必要なアクション/推奨事項】管理者の対応は不要です。既存ポリシーでフィードバック送信が許可されているユーザーに表示されます。\n【コンプライアンス上の考慮事項】新しい顧客データを保存しますか?はい。ユーザーがサムダウンを送信する際、選択カテゴリ、任意のコメント、任意のスクリーンショットが新たに取得されます。(以降は原文が途中で切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "e41f5ea15cfec5430b2c0081216f88a22d9b79ae344c5e40ca4fa3c5934a8b6e",
+      "validatedAt": "2026-11-26T11:09:31.9498102+00:00"
     },
     {
       "id": "MC1530611",
@@ -2242,41 +2227,9 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
-    },
-    {
-      "id": "MC1530595",
-      "japaneseTitle": "Copilotのサムダウン フィードバック画面にカテゴリ選択を追加",
-      "japaneseFacts": {
-        "change": "サムダウン時に複数のフィードバックカテゴリ選択と任意コメント入力が可能になります。",
-        "impact": "フィードバック送信が許可されたユーザー(Entra ID、個人アカウント、教育テナント)が対象で、Mobileとソブリンクラウドは対象外です。",
-        "timing": "2026年11月中旬に展開開始、2026年12月上旬に完了予定です。",
-        "action": "管理者の対応は不要です。"
-      },
-      "japaneseDetailedSummary": "Microsoft Copilotでサムダウン(低評価)を選択した際、1つ以上のフィードバックカテゴリを選択でき、任意でコメントも入力できるようになります。現状はコメントなしの低評価が多く、問題の特定が難しいためです。2026年11月23日の更新でタイムラインが変更され、一般提供(全世界)は2026年11月中旬に開始、12月上旬に完了予定です。対象はEntra ID組織アカウント、個人のMicrosoftアカウント、教育テナントのユーザーで、Mobile、GCC、GCC High、DoD等のソブリンクラウドは現時点で対象外です。Copilot、Edge、Outlook、Teamsの各Copilotが対象です。既存の「Microsoftへのフィードバック送信を許可する」ポリシーにのみ適用され、管理者の対応は不要です。カテゴリ、コメント、任意のスクリーンショットが新たに保存されるデータとなります。",
-      "japaneseBodyTranslation": "2026年11月23日更新:タイムラインを更新しました。\n【内容と理由】Microsoft Copilotのサムダウン フィードバック体験を更新し、具体的で実用的なフィードバックを送りやすくします。現在、多くのサムダウンはコメントなしで送信され、感情は分かるものの問題に関する情報が限られています。サムダウン選択時に、1つ以上のフィードバックカテゴリを選択し、任意で追加コメントを入力できるようになり、分類された各応答を適切なチームや問題種別に振り分けられます。\n【展開スケジュール】一般提供(全世界):2026年11月中旬に展開開始(以前は10月下旬)、2026年12月上旬に完了予定(以前は11月中旬)。\n【組織への影響】対応するCopilot体験でフィードバックを送信できるユーザーに新しいフォームが表示される場合があります。対象はEntra ID組織アカウント、個人のMicrosoftアカウント、教育テナントのユーザーです。Mobile、GCC、GCC High、DoD、その他ソブリンクラウドは現時点で対象外です。Microsoft Copilot、Edge内のCopilot、Outlook内のCopilot、Teams内のCopilotで、Webブラウザー、Windows、macOSが対象です。WXPN/Catalystは含まれません。サムダウンのみが変更され、サムアップは変更なしです。既存の「Microsoftへのフィードバック送信を許可する」管理ポリシーにのみ適用されます。段階的展開中は従来の体験が表示されるユーザーもいます。\n【必要なアクション/推奨事項】管理者の対応は不要です。既存ポリシーでフィードバック送信が許可されているユーザーに表示されます。\n【コンプライアンス上の考慮事項】新しい顧客データを保存しますか?はい。ユーザーがサムダウンを送信する際、選択カテゴリ、任意のコメント、任意のスクリーンショットが新たに取得されます。(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "e41f5ea15cfec5430b2c0081216f88a22d9b79ae344c5e40ca4fa3c5934a8b6e",
-      "validatedAt": "2026-11-26T11:09:31.9498102+00:00"
-    },
-    {
-      "id": "MC1519855",
-      "japaneseTitle": "Entra:独自の通話事業者(CYOT/BYOT)が一般提供開始",
-      "japaneseFacts": {
-        "change": "CYOTとBYOTがEntra IDで一般提供となり、独自のテレフォニープロバイダーでSMS/音声認証を提供できます。",
-        "impact": "2027年2月1日以降もSMSまたは音声認証が必要な組織が対象です。",
-        "timing": "Microsoft提供のSMS/音声認証の廃止は2027年2月1日に開始します。",
-        "action": "必要ユーザーを特定し、CYOTまたはBYOTを選んで前提条件を確認し、期日までに設定します。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entra IDで、Choose Your Own Telephony Provider(CYOT)とBring Your Own Telephony Provider(BYOT)が一般提供となりました。どちらもAzureサブスクリプション内の統合でテレフォニープロバイダーに接続し、OTPの生成と検証はEntraが担い、SMSと音声通話の配信はプロバイダーが担当します。CYOTはMicrosoftが評価したプロバイダーをMicrosoft Security Storeから購入し、Entra管理センターのガイド付きで展開できる推奨オプションです。BYOTは既存の契約や特定要件がCYOTで満たせない場合に使い、プロバイダーの統合パッケージとAPIで構成します。Microsoft提供のSMS/音声認証は2027年2月1日に廃止が始まるため、その後も必要な場合は事前にCYOTまたはBYOTを設定してください。パスキー等のフィッシング耐性のある方式が推奨されます。",
-      "japaneseBodyTranslation": "2026年11月23日更新:BYOTが一般提供となりました。BYOTの詳細を追加しました。\n2026年10月30日更新:機能が一般提供となったため情報を追加しました。\n【内容と理由】CYOTとBYOTがMicrosoft Entra IDで一般提供となりました。どちらもAzureサブスクリプション内の統合でEntraをテレフォニープロバイダーに接続しますが、購入と展開方法が異なります。OTPの生成と検証を含む認証体験はEntraが引き続き管理し、SMSと音声通話の配信はプロバイダーが行います。\n• CYOT:サポートされる提供内容がカバレッジ、契約、コンプライアンス要件を満たす場合の推奨オプションです。地理的カバレッジと不正対策でMicrosoftが評価したプロバイダー、Microsoft Security Storeでの購入、Azureサブスクリプションでの課金、Entra管理センターでのガイド付き展開を提供します。\n• BYOT:既存のプロバイダー契約や特定要件がCYOTでは満たせない場合に使います。プロバイダーの統合パッケージを入手し、プロバイダーと直接アカウントを設定し、APIで構成します。\nいずれの場合も、Azureリソースとプロバイダーアカウントは組織が所有します。\nMicrosoft提供のSMSおよび音声認証は2027年2月1日に廃止が始まります。以降もSMSや音声が必要な場合は、それまでにCYOTまたはBYOTを設定してください。\nMicrosoftは、SMSや音声の代わりにパスキーなどフィッシング耐性のある認証方式を推奨します。業務上、規制上、技術上の必要があるユーザーグループにのみテレフォニープロバイダーを使用してください。\n【必要な対応】SMSまたは音声認証を維持する場合:\n• SMSや音声が必要なユーザーを特定し、フィッシング耐性のある方式では満たせない要件を確認する。\n• オプションとプロバイダーを選択する。CYOTで要件を満たせる場合はCYOT、そうでなければBYOTを使用する。\n• 前提条件を確認する。有効な支払い方法のあるAzureサブスクリプションと、OwnerロールまたはContributorに加えRBAC管理者(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "2937ce823e6788026da6d6d0b7c7e3c7861a3b8ba609f859eb34b1dccc2c2eb8",
-      "validatedAt": "2026-11-26T11:09:31.9554728+00:00"
     }
   ],
-  "summaryGeneratedAt": "2026-11-26T04:16:14.6900313+00:00",
-  "summarySourceHash": "f834f5f323ce04e30ad4887d6a7126ff2c07336cb39da27695411401d21e871d",
-  "sourceAgentRunId": "45753542119"
+  "summarySourceHash": "f27102f10ff600caec7baf189f92465223a6bdb482c5d6ecb2eb50002dc442a2",
+  "summaryGeneratedAt": "2026-11-30T03:33:16.4616144+00:00",
+  "sourceAgentRunId": "46347248659"
 }
