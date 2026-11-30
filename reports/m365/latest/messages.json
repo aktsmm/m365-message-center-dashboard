@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "45753425686",
-    "generatedAt": "2026-11-26T04:10:02.2611631+00:00",
+    "runId": "46347138381",
+    "generatedAt": "2026-11-30T03:27:26.8127796+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 98,
+    "total": 96,
     "majorChanges": 27,
     "highSeverity": 2,
     "actionRequired": 13,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 8
+    "updatedLast7Days": 5
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 55
+      "count": 53
     },
     {
       "name": "Microsoft Entra",
@@ -475,37 +475,6 @@
       ]
     },
     {
-      "id": "MC1529467",
-      "title": "(Updated) Microsoft Windows: Updates to address compromised eMudhra certificate authority keys",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-28T22:53:04.0000000+00:00",
-      "endDateTime": "2026-11-28T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-11T18:41:32.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated November 11, 2026: On November 16, 2026, an update will be released for Microsoft Edge and WebView2, delivered via the PKI Metadata component, which will fully remove default trust for the remaining roots (emSign Root CA - G1, emSign Root CA - C1, emSign ECC Root CA, and emSign Root TLS CA - G1). Devices check for PKI Metadata updates every 10 hours and shortly after each new app launch.\nFor more information, see Microsoft Response to eMudhra Certificate Authority Key Compromise.\n[What and why]\nMicrosoft is responding to an issue involving eight eMudhra intermediate certificate authority (CA) private keys, six associated with TLS and two with code signing. Because these keys could be recovered, they could potentially be used to create certificates or sign content that appeared to come from a trusted CA. The issue arose in eMudhra's certificate hierarchy and was not a compromise of Microsoft systems.\nMicrosoft is updating certificate trust to block affected certificate authorities and remove certificates associated with the affected hierarchies.\n[Rollout schedule]\n• General Availability (Worldwide, GCC, GCC High, DoD): Beginning in late October 2026 and expected to complete by late October 2026\n[Impact on your organization]\nWho is affected\n• Organizations using Windows, Microsoft Edge, or WebView2, particularly organizations with certificates that chain to one of the eight certificates being removed\n• Organizations managing disconnected Windows devices or disconnected Azure devices may need to take additional action\nPlatforms and services\n• Windows\n• Microsoft Edge\n• WebView2\n• Azure virtual machines\nWhat will happen\n• Microsoft has published an update to the Windows Disallowed Certificate Trust List to block the affected certificate authorities.\n• Microsoft has deployed a separate CRLSet update for Microsoft Edge and WebView2 to block affected TLS certificates signed by the affected certificate authorities.\n• The Microsoft Edge and WebView2 update is delivered automatically through the component update mechanism. Customers do not need to install a new browser version.\n• Microsoft has released updates to Windows and Microsoft Edge to remove certificates associated with the affected hierarchies from their trust lists.\n• After these updates reach a device, the affected certificates will no longer be trusted by default through the respective trust lists.\n[Action required and recommendations]\n• Keep updates flowing. Allow automatic Windows certificate trust updates and Microsoft Edge component updates to reach your devices.\n• Check disconnected Windows devices. If you manage Windows devices that do not receive automatic updates, make sure your update process delivers the updated Disallowed Certificate Trust List and upcoming trust-list changes. See the Microsoft Learn guidance in Learn more for information about distributing certificate trust lists in disconnected environments.\n• Review disconnected Azure devices. Review disconnected Azure devices running on Virtual Machine Scale Sets (VMSS) or single-instance VMs. Updated images are available in Azure Marketplace, and customers can deploy them to protect against this vulnerability.\n• Replace dependent certificates. If any of your certificates chain to one of the seven certificates being removed, identify those dependencies and obtain replacement certificates or an alternative trusted chain before the changes reach your devices.\nLearn more\n• Microsoft’s response to compromised eMudhra certificate authority keys\n• Configure trusted roots and disallowed certificates in Windows | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft will release updates by November 16, 2026, to remove trust for compromised eMudhra certificate authorities in Windows, Edge, and WebView2. Organizations must allow automatic updates, manage disconnected devices, and replace affected certificates to maintain security. Updates block affected CAs and remove related certificates from trust lists."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/windows-server/identity/ad-cs/configure-trusted-roots-disallowed-certificates"
-      ]
-    },
-    {
       "id": "MC1530611",
       "title": "(Updated) Office in Copilot brings the full power of Office into the Microsoft Copilot app",
       "category": "stayInformed",
@@ -530,7 +499,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-26T04:10:06.8191807Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-26T04:10:06.8191809Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-26T04:10:06.819181Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863709Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863713Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863715Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1275,34 +1244,6 @@
         {
           "name": "Summary",
           "value": "Microsoft is enabling Outlook users to transfer meeting organizer roles within their organization, improving meeting continuity during role changes or leave. The rollout begins November 2026 for non-online meetings, with phased support for Teams meetings and artifacts. The feature requires acceptance by the new organizer and preserves meeting content."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1526661",
-      "title": "Microsoft 365 Apps: Cloud Update - Export Improvements",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-26T22:38:58.0000000+00:00",
-      "endDateTime": "2026-11-26T22:38:58.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-26T22:48:15.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Feature update",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nNew export improvements are coming to Cloud Update, making it easier for organizations to access and analyze device data. These enhancements will expand export capabilities across Inventory and Cloud Update device views, include additional device and update information, and allow admins to export filtered results so they can focus on the devices most relevant to their needs.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out on early November 2026 and expect to complete by late November 2026.\n[Impact on Your Organization:]\nWe are enhancing export capabilities in Inventory and Cloud Update to make it easier to get the device data you need for reporting, troubleshooting, and sharing with stakeholders. With this update:\n• Inventory export: Export from the Inventory > All devices view will include the Cloud Update Status column, which indicates whether each device is managed, onboarding, excluded, or not eligible for Cloud Update.\n• Cloud Update device export: You can export device data directly from the Current > Devices and Monthly Enterprise > Devices views. Exports include all table columns, such as rollout wave, update status, and errors.\n• Filtered export: You can apply filters to a device view and export only the matching results, such as devices that are not up to date.\nThis change does not affect which devices appear in Inventory or Cloud Update, or how those devices are managed.\n[Action Required/Recommendations:]\nNo preparation or configuration is required. Admins can begin using the new export capabilities as they become available.\n[Compliance considerations:]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Apps Cloud Update will enhance export capabilities in Inventory and Cloud Update views, adding more device and update details, filtered exports, and new columns like Cloud Update Status. Rollout starts November 2026. No action or compliance changes are needed."
         }
       ],
       "officialDocumentUrls": []
