@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-11-30T00:28:20.6843415+00:00",
-  "snapshotGeneratedAt": "2026-11-26T04:10:02.2611631+00:00",
+  "observedAt": "2026-11-30T11:53:51.8308662+00:00",
+  "snapshotGeneratedAt": "2026-11-30T03:27:26.8127796+00:00",
   "summary": {
-    "reason": "",
-    "status": "current"
+    "status": "current",
+    "reason": ""
   },
   "translations": {
+    "current": 96,
     "pending": 0,
-    "current": 98,
-    "total": 98
+    "total": 96
   },
   "attempts": {
     "translations": {
@@ -24,8 +24,8 @@
     }
   },
   "action": {
+    "status": "not_needed",
     "workflow": null,
-    "lane": null,
-    "status": "not_needed"
+    "lane": null
   }
 }
