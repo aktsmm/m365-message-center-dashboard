@@ -24423,11 +24423,11 @@
   },
   "audit": {
     "uniqueMessages": 180,
-    "snapshotOccurrences": 4419,
-    "snapshots": 52,
+    "snapshotOccurrences": 4513,
+    "snapshots": 53,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-11-24T22:45:51+00:00",
-    "checkedAt": "2026-11-29T21:55:04.269712+00:00",
+    "checkedAt": "2026-11-30T03:28:42.137657+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 66,
@@ -24436,13 +24436,13 @@
     },
     "latestCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 27,
+      "no_verified_document": 26,
       "not_researched": 0,
-      "verified": 71
+      "verified": 70
     },
-    "latestTotal": 98,
+    "latestTotal": 96,
     "pendingAttempts": 0,
-    "processedThisRun": 3,
+    "processedThisRun": 0,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 161,
