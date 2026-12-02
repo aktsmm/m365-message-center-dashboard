@@ -2287,13 +2287,13 @@
         "3688587c473ea4e52c398ab7ee5421818dc04242b5f108a2a1f704c004a5f57a"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-02T01:33:51.360600+00:00",
+      "checkedAt": "2026-12-02T12:39:12.210662+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/DeployEdge/edge-learnmore-copilot-page-summary-results",
           "title": "Edge でのMicrosoft 365 Copilot Chatとページ コンテンツへのアクセス",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:56.371210+00:00",
+          "checkedAt": "2026-12-02T12:39:18.002821+00:00",
           "bodySha256": "51e24a8a1d99272e57b974b1e311a7612af859efb68bf45017e081889ad2bb2c",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -2319,30 +2319,30 @@
             "articleExcerpt": "# Microsoft 365 Copilot Chat in Edge and Access to Page Content\r\n\r\nThe charts below illustrate scenarios in which Copilot in Edge for Business may access page content across different document types. This information will be updated when support for summarization increases. This chart covers the behavior of Microsoft 365 Copilot Chat in Edge for Business which is accessible in the sidepane.\r\n\r\nNote\r\n\r\nContextual grounding in Copilot in Edge: This is the ability to ground a chat conversation in the current webpage context. It applies to prompts such as \"Summarize this document\" or \"What does this page say about…\" in reference to the tab currently being viewed by the user in the main Edge window. Contextual grounding only applies to instances of chat when using Copilot in the Edge sidebar, because desktop/full-screen instances do not allow for simultaneous web context.\r\n\r\n| Document type | Copilot access to page content |\r\n| --- | --- |\r\n| Microsoft 365 Copilot Chat | Copilot access to page content is supported |\r\n| Intranet Sites such as SharePoint | Copilot access to page content is supported *Embedded Office docs in SharePoint aren't supported* |\r\n| Public Sites such as Wikipedia | Copilot access to page content is supported |\r\n| Outlook Web App | Copilot access to page content is supported |\r\n| PDFs | Copilot access to page content is supported |\r\n| Office Documents | Copilot access to page content isn't supported |\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/DeployEdge/edge-learnmore-copilot-page-summary-results",
             "bodySha256": "933bf7fba388d9666a928cb6752a0f3c9ba83ec7ae1a265023088fb62c3a2413",
-            "reviewedAt": "2026-11-02T01:33:56.371245+00:00"
+            "reviewedAt": "2026-12-02T12:39:18.002858+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies",
           "title": "Microsoft Edge - ポリシー",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:00.236740+00:00",
-          "bodySha256": "b143631f94be79030cbc6496eec72e992cecf14dd97615a7a2450eb01b90c5a3",
+          "checkedAt": "2026-12-02T12:39:22.066418+00:00",
+          "bodySha256": "5cf5b1d43dd441ebda99a67a1e8d845b2fca1559857fdca68cd363bb394e4836",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies",
-            "bodySha256": "3a65d452c0a6bc1ae90aaa34b5b02e31a912d7e185b2dd8667a7394c5dd148d6",
-            "reviewedAt": "2026-11-02T01:34:00.237056+00:00"
+            "bodySha256": "070b33b93466d018cb4833374144dbe763bfd98abfd2dfc99bf202405854291a",
+            "reviewedAt": "2026-12-02T12:39:22.066693+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/deployedge/edge-learnmore-copilot-page-summary-results",
           "title": "Edge でのMicrosoft 365 Copilot Chatとページ コンテンツへのアクセス",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:03.518953+00:00",
+          "checkedAt": "2026-12-02T12:39:25.475395+00:00",
           "bodySha256": "51e24a8a1d99272e57b974b1e311a7612af859efb68bf45017e081889ad2bb2c",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -2368,7 +2368,7 @@
             "articleExcerpt": "# Microsoft 365 Copilot Chat in Edge and Access to Page Content\r\n\r\nThe charts below illustrate scenarios in which Copilot in Edge for Business may access page content across different document types. This information will be updated when support for summarization increases. This chart covers the behavior of Microsoft 365 Copilot Chat in Edge for Business which is accessible in the sidepane.\r\n\r\nNote\r\n\r\nContextual grounding in Copilot in Edge: This is the ability to ground a chat conversation in the current webpage context. It applies to prompts such as \"Summarize this document\" or \"What does this page say about…\" in reference to the tab currently being viewed by the user in the main Edge window. Contextual grounding only applies to instances of chat when using Copilot in the Edge sidebar, because desktop/full-screen instances do not allow for simultaneous web context.\r\n\r\n| Document type | Copilot access to page content |\r\n| --- | --- |\r\n| Microsoft 365 Copilot Chat | Copilot access to page content is supported |\r\n| Intranet Sites such as SharePoint | Copilot access to page content is supported *Embedded Office docs in SharePoint aren't supported* |\r\n| Public Sites such as Wikipedia | Copilot access to page content is supported |\r\n| Outlook Web App | Copilot access to page content is supported |\r\n| PDFs | Copilot access to page content is supported |\r\n| Office Documents | Copilot access to page content isn't supported |\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/edge-learnmore-copilot-page-summary-results",
             "bodySha256": "933bf7fba388d9666a928cb6752a0f3c9ba83ec7ae1a265023088fb62c3a2413",
-            "reviewedAt": "2026-11-02T01:34:03.518991+00:00"
+            "reviewedAt": "2026-12-02T12:39:25.475433+00:00"
           }
         }
       ],
@@ -2406,7 +2406,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-02T01:34:03.518998+00:00",
+      "nextAttemptAt": "2027-01-01T12:39:25.475441+00:00",
       "variants": {
         "752669e90eeb3c782103852577ed05ec0038db9a1c1f7483c172d6dc26f5ef81": {
           "sourceHashes": [
@@ -3624,13 +3624,13 @@
         "ab6773efa0312ecd1317aa8e758589b11023ecd2ee678bdbce7131493174de30"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-02T01:33:24.113911+00:00",
+      "checkedAt": "2026-12-02T12:38:40.220510+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-authentication-passkeys-fido2",
           "title": "Microsoft Entra IDでFIDO2パスキーを有効にする方法",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:28.579100+00:00",
+          "checkedAt": "2026-12-02T12:38:45.265205+00:00",
           "bodySha256": "67fab985b37935e8b915fe09ea3089ee73012e634870abca4fa1fcaf54b4da6b",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -3638,15 +3638,15 @@
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkey-profiles",
-            "bodySha256": "905d8080b3527f2b5b77471bed8047b15c3f85ffc4ded47b5544219316516d69",
-            "reviewedAt": "2026-11-02T01:33:28.579206+00:00"
+            "bodySha256": "a1008448bf1cf0bdc7186a19d9a8395fb4f903090d4bd2b6404e7706a332fafb",
+            "reviewedAt": "2026-12-02T12:38:45.265294+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/passkey-faq",
           "title": "パスキーに関してよく寄せられる質問",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:39.403900+00:00",
+          "checkedAt": "2026-12-02T12:38:57.391932+00:00",
           "bodySha256": "fef789b2865b0aa7d2034c512c155fc10589dd12772db5e8a82a28417cfa1669",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -3655,7 +3655,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/synced-passkey-faq",
             "bodySha256": "977dd427abbaa3f9860586d04211e0c79ea961f860c0c2bc67603e8717fc0f9c",
-            "reviewedAt": "2026-11-02T01:33:39.403960+00:00"
+            "reviewedAt": "2026-12-02T12:38:57.391988+00:00"
           }
         }
       ],
@@ -3703,7 +3703,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-02T01:33:39.407900+00:00",
+      "nextAttemptAt": "2027-01-01T12:38:57.395247+00:00",
       "variants": {
         "dd8a21018f9e7d4440904cafff9220b1b5484c45bc49722bed091920cdfb87aa": {
           "sourceHashes": [
@@ -4902,13 +4902,13 @@
         "c0e9b391ac4d76363647e7edee08ca72bc3059c042002345a30abe8b5965d27e"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-02T01:33:39.576530+00:00",
+      "checkedAt": "2026-12-02T12:38:57.677120+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-authentication-entra-passkeys-on-windows",
           "title": "Windows で Microsoft Entra パスキーを有効にする",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:44.357502+00:00",
+          "checkedAt": "2026-12-02T12:39:03.124541+00:00",
           "bodySha256": "bae9547522aad3459da893998e06e29a6c40d8f2355f625dc5626bb10c407fba",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -4930,14 +4930,14 @@
             "articleExcerpt": "# Enable Microsoft Entra passkey on Windows\r\n\r\nThis article describes Microsoft Entra passkey on Windows, how it works, and how it differs from Windows Hello for Business.\r\n\r\nTo configure passkey profiles that allow Windows Hello as a FIDO2 passkey provider, see Configure a profile for Microsoft Entra passkey on Windows.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-entra-passkeys-on-windows",
             "bodySha256": "9a39b23451c25ebbd1ab3e20c85159e749ca66187b762d3df048113c9e0033bd",
-            "reviewedAt": "2026-11-02T01:33:44.357562+00:00"
+            "reviewedAt": "2026-12-02T12:39:03.124599+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-entra-passkey-windows",
           "title": "WindowsにMicrosoft Entraパスキーを登録する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:47.696269+00:00",
+          "checkedAt": "2026-12-02T12:39:07.400515+00:00",
           "bodySha256": "9f8d4001823adb1c06be14bd466477016ce9e1b9c22efa74bdd7426ab81dde3a",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -4959,14 +4959,14 @@
             "articleExcerpt": "# Register a Microsoft Entra passkey on Windows\r\n\r\nThis article shows how to register a Microsoft Entra passkey on Windows. A Microsoft Entra passkey on Windows is a device-bound passkey stored in the local Windows Hello container. Unlike synced passkeys, a passkey on Windows doesn't sync across devices — each device requires a separate passkey registration. This approach enables phishing-resistant sign-in with a Windows Hello biometric or PIN, without requiring the device to be Microsoft Entra joined or registered.\r\n\r\nFor an overview of Microsoft Entra passkey on Windows and how it compares with Windows Hello for Business, see [Microsoft Entra passkey on Windows](how-to-authentication-entra-passkeys-on-windows).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-entra-passkey-windows",
             "bodySha256": "3e1e98c3215f22b01482149967c64c579b79ce3734941725d479bc5c7dda35d7",
-            "reviewedAt": "2026-11-02T01:33:47.696343+00:00"
+            "reviewedAt": "2026-12-02T12:39:07.400552+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/whats-new",
           "title": "Microsoft Entraリリースとアナウンス",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:51.192521+00:00",
+          "checkedAt": "2026-12-02T12:39:11.969687+00:00",
           "bodySha256": "b92692d38a484411764f83946f8893b6937809101c2c08f458322ac85420ffb7",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -4988,7 +4988,7 @@
             "articleExcerpt": "### Public Preview - Microsoft Entra passkeys on Windows\r\n\r\n**Type:** Public Preview**Service category:** Authentications (Logins)**Product capability:** User Authentication\r\n\r\nMicrosoft Entra passkeys on Windows are now available in public preview. This feature allows users to register device‑bound passkeys directly in the local Windows Hello container and use them to sign in to Microsoft Entra ID with Windows Hello biometrics or PIN.\r\n\r\nEntra passkeys on Windows behave as standard FIDO2 credentials and can be used for Entra authentication flows without requiring the device to be Microsoft Entra joined or registered. During public preview, the feature is opt‑in and requires explicit configuration through passkey profiles to allow Windows Hello as a passkey provider. For more information, see: [How to enable passkeys (FIDO2) in Microsoft Entra ID](../identity/authentication/how-to-authentication-passkeys-fido2)\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
             "bodySha256": "6e2e77d210c81072ee7a561747d88b21d62d72b14beade66c10426f890cf005f",
-            "reviewedAt": "2026-11-02T01:33:51.192836+00:00"
+            "reviewedAt": "2026-12-02T12:39:11.969957+00:00"
           }
         }
       ],
@@ -5026,7 +5026,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-02T01:33:51.192845+00:00",
+      "nextAttemptAt": "2027-01-01T12:39:11.969964+00:00",
       "variants": {
         "5ac6d4b996ed3d004bea166554f5a9c698d2825d018a1e6ed164e2ceb99bdb3e": {
           "sourceHashes": [
@@ -17456,7 +17456,7 @@
         "b4b3e641eee49dd06f7d47a8c0f5e68d18313751ae366b4b9c45751e98ceb1b8"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T21:51:37.239023+00:00",
+      "checkedAt": "2026-12-02T12:38:29.863542+00:00",
       "documents": [],
       "reviewHash": "24cbec6c98ca22d7190c240fd741cc93a2d9d67572e25d835180433c1b726bf9",
       "query": "Microsoft copilot cost management",
@@ -17477,7 +17477,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T21:51:40.318342+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:32.856296+00:00",
       "variants": {}
     },
     "MC1470871": {
@@ -18822,7 +18822,7 @@
         "1acc19b9ad2f4f62f4ef2d2f78df2c20a9cd229d1cea747049c8dbd681de768f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T10:48:21.357971+00:00",
+      "checkedAt": "2026-12-02T12:38:20.515974+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft teams copilot chat",
@@ -18838,14 +18838,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T10:48:24.640128+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:23.245930+00:00",
       "variants": {
         "44843c9ced22ab77533375c74e2fefcef1600cc149acd66236815496a0308f56": {
           "sourceHashes": [
             "44843c9ced22ab77533375c74e2fefcef1600cc149acd66236815496a0308f56"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-11-28T10:48:24.833004+00:00",
+          "checkedAt": "2026-12-02T12:38:23.482199+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft teams copilot chat",
@@ -18861,7 +18861,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-01T10:48:24.839225+00:00"
+          "nextAttemptAt": "2026-12-05T12:38:23.490792+00:00"
         }
       }
     },
@@ -19052,7 +19052,7 @@
         "0b14e0fe2153523721826d38813d7858491a3f23d78d4075c50a824d6877d8f0"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-29T10:54:31.726335+00:00",
+      "checkedAt": "2026-12-02T12:38:33.127438+00:00",
       "documents": [],
       "reviewHash": "e124ec2b4eb907eb219d0c276423f16afe6e9535346fbefba0f228daba379e68",
       "query": "Microsoft profile card",
@@ -19073,7 +19073,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-02T10:54:31.731252+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:33.132516+00:00",
       "variants": {
         "b779859aa27361bbce5061dbfed6426d02b6414d8c597ce9d45f60aecd55da80": {
           "sourceHashes": [
@@ -21729,14 +21729,14 @@
             "4dc836693caae4d97da86db67ae735a17536cc7e4de06b7e3c7605cef7eb264c"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-02T01:34:03.689959+00:00",
+          "checkedAt": "2026-12-02T12:39:25.808082+00:00",
           "documents": [
             {
-              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
-              "title": "自社の通信事業者を利用して電話詐欺を防ぐ",
+              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-fraud-protection",
+              "title": "独自のテレフォニー プロバイダーを使用してテレフォニー詐欺から保護する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-02T01:34:08.630103+00:00",
-              "bodySha256": "2498c4a36b240a114d28f2323c427d3fd3a29c8fec8210f9818d12470f79944e",
+              "checkedAt": "2026-12-02T12:39:32.309578+00:00",
+              "bodySha256": "6b06564e892b0c1408599558b0ee418a5591ca1928c6ceab61f3e609b720922e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
@@ -21759,34 +21759,34 @@
                 "coverage": 0.8,
                 "platforms": [],
                 "score": 1.0,
-                "articleExcerpt": "# Protect against telephony fraud with your own telecom provider\r\n\r\nWith Choose Your Own Telephony Provider (CYOT), SMS and voice traffic runs through your own telecom provider account. You control the fraud protections, allowed destinations, and spending limits that match your organization's traffic and risk profile.\r\n\r\nImportant\r\n\r\nSet up your provider's fraud and spending controls before you move production traffic to CYOT.\r\n\r\n",
+                "articleExcerpt": "# Protect against telephony fraud with your own telephony provider\r\n\r\nWith Choose Your Own Telephony Provider (CYOT) or Bring Your Own Telephony (BYOT), SMS and voice traffic runs through your own telephony provider account. You control the fraud protections, allowed destinations, and spending limits that match your organization's traffic and risk profile. The guidance in this article applies to both options; available controls depend on your provider.\r\n\r\nImportant\r\n\r\nSet up your provider's fraud and spending controls before you move production traffic to CYOT or BYOT.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
-                "bodySha256": "a84875b053f5a0009740b9c8b7b1b2632f6d9d013c48939b62924b35b54642ea",
-                "reviewedAt": "2026-11-02T01:34:08.630136+00:00"
+                "bodySha256": "79f4f467627bbe79624e263ee18f8d8737c59e3c8919c02db570e517efa9b02f",
+                "reviewedAt": "2026-12-02T12:39:32.309615+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-reliability",
               "title": "回復性と高可用性を計画する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-02T01:34:12.096104+00:00",
-              "bodySha256": "c00233bc3655853fc2467705bb31313dd133e467d31a52d1eb5f6ea58cc0aeff",
+              "checkedAt": "2026-12-02T12:39:35.808371+00:00",
+              "bodySha256": "e552c352813fbbf3a28814b590f2426b92a6068ffb704617fff0b93a13d0b5df",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
               "rationale": "Explicit official article from this approved notification.",
               "featureEvidence": {
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-reliability",
-                "bodySha256": "3f4015fdcd33e7b885e348823bf4d8203f2ad1c438d2059275648744d0a24798",
-                "reviewedAt": "2026-11-02T01:34:12.096147+00:00"
+                "bodySha256": "0b46e243ab941dbfadb999ca5e76a0c4684ab1de598bf19ffa72fa8a3daaa8cb",
+                "reviewedAt": "2026-12-02T12:39:35.808414+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-phone-providers",
-              "title": "SMS および音声認証用のテレフォニー プロバイダーを選択する",
+              "title": "SMS と音声による認証用に任意のテレフォニー プロバイダーを選択する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-22T00:43:47.101706+00:00",
-              "bodySha256": "83ec253a56a82222dde9352b5982fb64c74264fbaf8d0ad1dfaf4bf39c850adc",
+              "checkedAt": "2026-11-21T10:09:32.516185+00:00",
+              "bodySha256": "31b6366c0bd6da5b8cb703c995680f9f0459e21387e8ada75d8c806ba669afaf",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
@@ -21809,10 +21809,10 @@
                 "coverage": 0.8,
                 "platforms": [],
                 "score": 1.0,
-                "articleExcerpt": "# Choose your own telephony provider for SMS and voice authentication\r\n\r\nChoose Your Own Telephony Provider (CYOT) lets your organization use a supported telecom provider to deliver SMS and voice authentication for Microsoft Entra ID.\r\n\r\nWith CYOT, Microsoft Entra continues to manage the authentication experience, including one-time passcode (OTP) generation and validation, while SMS messages and voice calls are delivered through the telecom provider that your organization selects and configures.\r\n\r\nCYOT gives your organization more control over telecom provider selection, geographic coverage, pricing, and telecom delivery.\r\n\r\nImportant\r\n\r\nMicrosoft recommends phishing-resistant authentication methods, such as [passkeys](concept-authentication-passkeys-fido2), instead of SMS or voice. Use a telephony provider only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.\r\n\r\n",
+                "articleExcerpt": "# Choose your own telephony provider for SMS and voice authentication\r\n\r\nChoose Your Own Telephony Provider (CYOT) lets your organization use a supported telephony provider to deliver SMS and voice authentication for Microsoft Entra ID. CYOT is the recommended option when a supported offering meets your coverage, contractual, and compliance requirements.\r\n\r\nThis overview covers CYOT and Bring Your Own Telephony Provider (BYOT). Both options connect Microsoft Entra to a telephony provider through an integration in your Azure subscription; purchasing and deployment differ.\r\n\r\nCYOT combines providers evaluated by Microsoft for geographic coverage and fraud protection capabilities with Microsoft Security Store purchasing, Azure subscription billing, centralized subscription management, and guided deployment in the Microsoft Entra admin center.\r\n\r\nMicrosoft Entra continues to manage the authentication experience, including one-time passcode (OTP) generation and validation. Your organization selects and configures a provider based on its coverage, pricing, and other requirements, while the provider delivers SMS messages and voice calls.\r\n\r\nTo get started, [set up the integration in the admin center (CYOT)](choose-your-own-telephony-set-up).\r\n\r\n**When to use BYOT:** Consider Bring Your Own Telephony Provider (BYOT) when an existing provider agreement or a specific requirement cannot be accommodated through the supported CYOT offerings. See [Set up SMS and voice with your own telephony provider by using APIs (BYOT)](bring-your-own-telephony-set-up).\r\n\r\nImportant\r\n\r\nMicrosoft recommends phishing-resistant authentication methods, such as [passkeys](concept-authentication-passkeys-fido2), instead of SMS or voice. Use a telephony provider only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-phone-providers",
-                "bodySha256": "89b3a55618121f3acdff945ec1fc51f2202e520ab824324910063d70ca79f802",
-                "reviewedAt": "2026-11-02T01:34:13.183437+00:00"
+                "bodySha256": "b01205ecbb2c08d7c5c0f8066dd171625e9abeb4dea31651a9e2b5fd13d354f6",
+                "reviewedAt": "2026-12-02T12:39:37.114958+00:00"
               }
             }
           ],
@@ -21856,7 +21856,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-02T01:34:13.183445+00:00"
+          "nextAttemptAt": "2027-01-01T12:39:37.114965+00:00"
         }
       }
     },
@@ -22064,7 +22064,7 @@
         "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T10:49:41.350270+00:00",
+      "checkedAt": "2026-12-02T12:38:23.726580+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft insights agent",
@@ -22085,7 +22085,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T10:49:44.124580+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:26.409269+00:00",
       "variants": {}
     },
     "MC1529472": {
@@ -22473,7 +22473,7 @@
         "958f0cd093d7806fc5d43d5ba90ad2ea46bb81002b2f5f794fdc508267a3a9f4"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T10:48:17.933890+00:00",
+      "checkedAt": "2026-12-02T12:38:16.897214+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft office copilot power app",
@@ -22489,7 +22489,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T10:48:17.940357+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:16.906059+00:00",
       "variants": {
         "99896e73f4e5e1a2ccb796fc9c025f138be15f3e097131aad09c98e6adc05bc2": {
           "sourceHashes": [
@@ -22519,7 +22519,7 @@
             "d45a4310c76002c5a0f1849874715d277784853e442b6de5e5290cba118f71d9"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-11-28T10:48:21.151513+00:00",
+          "checkedAt": "2026-12-02T12:38:20.267051+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft office copilot power app",
@@ -22535,7 +22535,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-01T10:48:21.157925+00:00"
+          "nextAttemptAt": "2026-12-05T12:38:20.275583+00:00"
         }
       }
     },
@@ -22544,7 +22544,7 @@
         "6674010d9b87ecac55880fffe1c54cc167ac1bdcf47f2ae0d104334fe20e942f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-29T10:54:31.963445+00:00",
+      "checkedAt": "2026-12-02T12:38:33.372157+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot update",
@@ -22560,7 +22560,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-02T10:54:31.970510+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:33.380675+00:00",
       "variants": {
         "2e8e761824425b04bf2fd798e0385a8cb5d81b175928ff110bebe710bbb361de": {
           "sourceHashes": [
@@ -22615,13 +22615,13 @@
         "e398e57790da1961feb9e3abf6206a65b460cbbd82b96f572eb3344f03dae686"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-02T01:34:20.418167+00:00",
+      "checkedAt": "2026-12-02T12:39:37.416161+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-mfa-telephony-fraud",
           "title": "テレフォニー詐欺について",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:28.221573+00:00",
+          "checkedAt": "2026-12-02T12:39:45.002094+00:00",
           "bodySha256": "055a21fe86c7d8d48a4cb06bd6a5a98e9691926db6f82bf9002e1b2ac6b39154",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -22630,30 +22630,30 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-telephony-fraud",
             "bodySha256": "9187c8c049c8d1a2e827da9d5a1e8c9b3337e2636f2d45fc3aa272aac8012321",
-            "reviewedAt": "2026-11-02T01:34:28.221607+00:00"
+            "reviewedAt": "2026-12-02T12:39:45.002125+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-sms-voice-retirement",
           "title": "既定でのパスキーと、Microsoftが提供する SMS および音声認証の廃止",
           "locale": "ja-jp",
-          "checkedAt": "2026-10-22T00:43:51.140481+00:00",
-          "bodySha256": "065e40588dae2ff7ec7f6dd578d03180d34e4c6e384f459b3bc2d7385849e5b9",
+          "checkedAt": "2026-11-21T10:09:34.946962+00:00",
+          "bodySha256": "b8bd0b958b2a8b3ad716062fd0e731dc97a05fe84a2b17762a45bbe186102c9b",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
-            "bodySha256": "d7df995ad5f4b8f334445ecea4cfc66a0301c17a0d165e62701b75933b44b658",
-            "reviewedAt": "2026-11-02T01:34:29.302504+00:00"
+            "bodySha256": "510db97ebdaef81a37ac0ddbd8c7933f96f3d8e2d10f9bf848b989a0b3567fe4",
+            "reviewedAt": "2026-12-02T12:39:46.147388+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-telephony-risk-based-captcha",
           "title": "電話ベースのサインイン向けのリスクベースのボット対策認証 (CAPTCHA)",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:32.546319+00:00",
+          "checkedAt": "2026-12-02T12:39:49.625645+00:00",
           "bodySha256": "201b5dc3a14db062872a911e8a28a5a6d503b8696eedf9a12b49bbab1591ae2f",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -22690,7 +22690,7 @@
             "articleExcerpt": "# Risk-based anti-bot verification (CAPTCHA) for telephony-based sign-in\r\n\r\nMicrosoft Entra ID uses safeguards to help reduce automated abuse of telephony-based sign-in. In some cases, users might be asked to complete a risk-based anti-bot verification step, such as a CAPTCHA, before Microsoft sends an SMS message or places a voice call for sign-in. This safeguard helps protect against telephony fraud, such as International Revenue Share Fraud (IRSF).\r\n\r\nFor more information about telephony fraud and how Microsoft helps limit the impact of fraudulent activity, see [Understanding telephony fraud risk](concept-mfa-telephony-fraud).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-telephony-risk-based-captcha",
             "bodySha256": "4e8e7711f28de6239500ebf486958bb7e12db7c31d50738f58f7d9ce3fa4476b",
-            "reviewedAt": "2026-11-02T01:34:32.546358+00:00"
+            "reviewedAt": "2026-12-02T12:39:49.625683+00:00"
           }
         }
       ],
@@ -22730,7 +22730,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-02T01:34:32.546367+00:00",
+      "nextAttemptAt": "2027-01-01T12:39:49.625689+00:00",
       "variants": {}
     },
     "MC1538999": {
@@ -23177,7 +23177,7 @@
         "26e68837374044b3dec25ade97ebe4c3e5e7110bd9202d8e5df819aec5505410"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T10:48:18.130986+00:00",
+      "checkedAt": "2026-12-02T12:38:17.151061+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft app copilot",
@@ -23193,7 +23193,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T10:48:20.957108+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:20.024363+00:00",
       "variants": {}
     },
     "MC1545694": {
@@ -24094,7 +24094,7 @@
         "536c185a8b8107a1bb8c05d4fd48fac5bf1694f0a8710a349b80f7ff52667e65"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-28T21:51:33.771482+00:00",
+      "checkedAt": "2026-12-02T12:38:26.665296+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft metadata sharepoint search",
@@ -24110,7 +24110,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-01T21:51:36.967001+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:29.624920+00:00",
       "variants": {}
     },
     "MC1556082": {
@@ -24266,7 +24266,7 @@
         "e6e6b17d9eb5f90f007ea2b24511880fb5f93437db82ac227e9859de38a3b561"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-29T10:54:35.452379+00:00",
+      "checkedAt": "2026-12-02T12:38:36.626469+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot desktop app edge",
@@ -24282,7 +24282,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-02T10:54:38.343048+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:39.980272+00:00",
       "variants": {}
     },
     "MC1567263": {
@@ -24290,7 +24290,7 @@
         "2d34501f7b4dd1ae6f1ebf7c050781ce726b70108b6ab793f87d1676ba6809d7"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-11-29T10:54:32.193100+00:00",
+      "checkedAt": "2026-12-02T12:38:33.619012+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot pinning windows taskbar",
@@ -24306,7 +24306,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-02T10:54:35.176175+00:00",
+      "nextAttemptAt": "2026-12-05T12:38:36.389447+00:00",
       "variants": {}
     },
     "MC1567262": {
@@ -24427,7 +24427,7 @@
     "snapshots": 53,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-11-24T22:45:51+00:00",
-    "checkedAt": "2026-12-01T04:57:15.176368+00:00",
+    "checkedAt": "2026-12-02T12:39:50.000146+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 66,
@@ -24442,7 +24442,7 @@
     },
     "latestTotal": 96,
     "pendingAttempts": 0,
-    "processedThisRun": 46,
+    "processedThisRun": 17,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 161,
