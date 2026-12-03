@@ -2908,7 +2908,7 @@
             "f404f7d9f67fb290cc33acff4bf2d488d472b4a44c4019a325954ea4dd6e2912"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-11-30T12:13:48.283606+00:00",
+          "checkedAt": "2026-12-03T21:36:17.881232+00:00",
           "documents": [],
           "reviewHash": "fc0da954ca44c21670ac464acbd8c2d76e1acf2d79db77724856bcbeb53d6081",
           "query": "Microsoft entra passkey fido2 authentication policy properties",
@@ -2929,7 +2929,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-03T12:13:48.288704+00:00"
+          "nextAttemptAt": "2026-12-06T21:36:17.887733+00:00"
         },
         "3710612508f97bcd2a2ff008293e25a325b95580315608eadca1c1526c40e1a7": {
           "sourceHashes": [
@@ -4786,7 +4786,7 @@
             "6065bb8c7ed90c3fb4b83def3293c1d04b1be5b00da69df5455432c0bcffddf8"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-11-30T12:13:52.319453+00:00",
+          "checkedAt": "2026-12-03T21:36:21.459333+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4807,14 +4807,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-03T12:13:52.324288+00:00"
+          "nextAttemptAt": "2026-12-06T21:36:21.465255+00:00"
         },
         "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea": {
           "sourceHashes": [
             "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-11-30T12:13:48.600837+00:00",
+          "checkedAt": "2026-12-03T21:36:18.178041+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4835,7 +4835,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-03T12:13:52.018307+00:00"
+          "nextAttemptAt": "2026-12-06T21:36:21.169396+00:00"
         }
       }
     },
@@ -14922,10 +14922,10 @@
     },
     "MC1454378": {
       "sourceHashes": [
-        "727cc578f5843ac136bc6111658055e4b7fb952d5d41a9638b164dcd3e71a2ee"
+        "9ca6b2f3c41d29762e6fed2f1d708f86d93be57af7a675a1502d7d4fd4953110"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T16:50:05.134042+00:00",
+      "checkedAt": "2026-12-03T21:35:29.939281+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft folder sharing",
@@ -14940,7 +14940,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T16:50:05.137665+00:00",
+      "nextAttemptAt": "2026-12-06T21:35:29.946625+00:00",
       "variants": {
         "f27bd5b768c844d60549ffc39319426ec9b1c41a4dfa971d5116a7dcb1050653": {
           "sourceHashes": [
@@ -15007,6 +15007,28 @@
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
           "nextAttemptAt": "2026-12-06T16:50:05.404446+00:00"
+        },
+        "727cc578f5843ac136bc6111658055e4b7fb952d5d41a9638b164dcd3e71a2ee": {
+          "sourceHashes": [
+            "727cc578f5843ac136bc6111658055e4b7fb952d5d41a9638b164dcd3e71a2ee"
+          ],
+          "status": "no_verified_document",
+          "checkedAt": "2026-12-03T16:50:05.134042+00:00",
+          "documents": [],
+          "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "query": "Microsoft folder sharing",
+          "explicitUrls": [],
+          "searchProvider": "Microsoft Learn public MCP",
+          "researchVersion": 4,
+          "errors": [],
+          "candidates": [],
+          "searchEvidenceKey": "search:Microsoft folder sharing",
+          "searchedQueries": [
+            "Microsoft folder sharing"
+          ],
+          "searchSucceeded": true,
+          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+          "nextAttemptAt": "2026-12-06T16:50:05.137665+00:00"
         }
       }
     },
@@ -16398,10 +16420,10 @@
     },
     "MC1462460": {
       "sourceHashes": [
-        "604689a2ce72da138970f665d2c688b3cadb21c9c22e9836752563846b07d95b"
+        "b4a29f12c230550c1b09d060534ad39e54c580b49abc6557b7b8259e94bd959f"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-15T20:01:23.414292+00:00",
+      "checkedAt": "2026-12-03T21:35:30.246937+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide",
@@ -16416,7 +16438,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide",
             "bodySha256": "d3d5dd70e8f536dd95d453e70b16e4943558fb3f941462bfca3654043570cfe9",
-            "reviewedAt": "2026-11-15T20:01:28.733928+00:00"
+            "reviewedAt": "2026-12-03T21:35:33.663238+00:00"
           }
         },
         {
@@ -16451,7 +16473,7 @@
             "articleExcerpt": "## Terms and definitions\r\n\r\n- **Self-service sign-up** is the method by which a user signs up for a cloud service and has an identity automatically created for them in Microsoft Entra ID based on their email domain.\r\n- An **unmanaged Microsoft Entra tenant** is the tenant where that identity is created. An unmanaged tenant is a tenant that has no Global Administrator.\r\n- An **email-verified user** is a type of user account in Microsoft Entra ID. A user who has an identity created automatically after signing up for a self-service offer is known as an email-verified user. An email-verified user is a regular member of a tenant tagged with creationmethod=EmailVerified.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/users/directory-self-service-signup",
             "bodySha256": "f5695ebb383f54297b1211186727006a925394a852b1abbbcbda5430a9b1f8fc",
-            "reviewedAt": "2026-11-15T20:01:32.165311+00:00"
+            "reviewedAt": "2026-12-03T21:35:35.354850+00:00"
           }
         }
       ],
@@ -16482,7 +16504,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-15T20:01:32.165318+00:00",
+      "nextAttemptAt": "2027-01-02T21:35:35.354859+00:00",
       "variants": {
         "67ac8479d05f23ae5e610a2471d0a2a684fddff8428a4b0f70eaa6e2d121489f": {
           "sourceHashes": [
@@ -16548,6 +16570,94 @@
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
           "nextAttemptAt": "2026-12-15T20:03:32.586449+00:00"
+        },
+        "604689a2ce72da138970f665d2c688b3cadb21c9c22e9836752563846b07d95b": {
+          "sourceHashes": [
+            "604689a2ce72da138970f665d2c688b3cadb21c9c22e9836752563846b07d95b"
+          ],
+          "status": "verified",
+          "checkedAt": "2026-11-15T20:01:23.414292+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide",
+              "title": "統合された cloud.microsoft ドメイン",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-15T20:01:28.733886+00:00",
+              "bodySha256": "e223c2bb2733d200566600b7733b70fe2ab41a00396cfdd4e24297cad3b20101",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "explicit_message_link",
+              "rationale": "Explicit official article from this approved notification.",
+              "featureEvidence": {
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide",
+                "bodySha256": "d3d5dd70e8f536dd95d453e70b16e4943558fb3f941462bfca3654043570cfe9",
+                "reviewedAt": "2026-11-15T20:01:28.733928+00:00"
+              }
+            },
+            {
+              "url": "https://learn.microsoft.com/ja-jp/entra/identity/users/directory-self-service-signup",
+              "title": "Microsoft Entra ID のセルフサービス サインアップについて",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-15T20:01:32.165268+00:00",
+              "bodySha256": "f2e9840734513df38ce7f01f5dbfc6f1175a1efe092dc21ed4d8092f39268b19",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "automatic_learn_search",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "entra",
+                "matchedTerms": [
+                  "account",
+                  "domain",
+                  "identity",
+                  "self",
+                  "service"
+                ],
+                "requiredFeatureTerms": [
+                  "account",
+                  "domain",
+                  "identity",
+                  "self",
+                  "service"
+                ],
+                "coverage": 1.0,
+                "platforms": [],
+                "score": 1.2,
+                "articleExcerpt": "## Terms and definitions\r\n\r\n- **Self-service sign-up** is the method by which a user signs up for a cloud service and has an identity automatically created for them in Microsoft Entra ID based on their email domain.\r\n- An **unmanaged Microsoft Entra tenant** is the tenant where that identity is created. An unmanaged tenant is a tenant that has no Global Administrator.\r\n- An **email-verified user** is a type of user account in Microsoft Entra ID. A user who has an identity created automatically after signing up for a self-service offer is known as an email-verified user. An email-verified user is a regular member of a tenant tagged with creationmethod=EmailVerified.\r\n\r\n",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/users/directory-self-service-signup",
+                "bodySha256": "f5695ebb383f54297b1211186727006a925394a852b1abbbcbda5430a9b1f8fc",
+                "reviewedAt": "2026-11-15T20:01:32.165311+00:00"
+              }
+            }
+          ],
+          "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "query": "Microsoft entra identity self service domain update",
+          "explicitUrls": [
+            "https://learn.microsoft.com/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide"
+          ],
+          "searchProvider": "Microsoft Learn public MCP",
+          "researchVersion": 4,
+          "errors": [],
+          "candidates": [
+            {
+              "url": "https://learn.microsoft.com/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide",
+              "source": "explicit_message_link",
+              "decision": "adopted"
+            },
+            {
+              "url": "https://learn.microsoft.com/entra/identity/users/directory-self-service-signup",
+              "source": "automatic_learn_search",
+              "decision": "adopted",
+              "score": 1.2
+            }
+          ],
+          "searchEvidenceKey": "search:Microsoft entra identity self service domain update",
+          "searchedQueries": [
+            "Microsoft entra identity self service domain update"
+          ],
+          "searchSucceeded": true,
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2026-12-15T20:01:32.165318+00:00"
         }
       }
     },
@@ -22061,10 +22171,10 @@
     },
     "MC1520901": {
       "sourceHashes": [
-        "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69"
+        "4540bca4b5789cc72af196998777333fda4df445d6be9f582ad5a819f3d29237"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-02T12:38:23.726580+00:00",
+      "checkedAt": "2026-12-03T21:35:35.655585+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft insights agent",
@@ -22085,8 +22195,37 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-05T12:38:26.409269+00:00",
-      "variants": {}
+      "nextAttemptAt": "2026-12-06T21:35:35.661013+00:00",
+      "variants": {
+        "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69": {
+          "sourceHashes": [
+            "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69"
+          ],
+          "status": "no_verified_document",
+          "checkedAt": "2026-12-02T12:38:23.726580+00:00",
+          "documents": [],
+          "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "query": "Microsoft insights agent",
+          "explicitUrls": [],
+          "searchProvider": "Microsoft Learn public MCP",
+          "researchVersion": 4,
+          "errors": [],
+          "candidates": [
+            {
+              "url": "https://learn.microsoft.com/plugins/insights-agent-overview",
+              "source": "automatic_learn_search",
+              "decision": "rejected_feature_or_platform_mismatch"
+            }
+          ],
+          "searchEvidenceKey": "search:Microsoft insights agent",
+          "searchedQueries": [
+            "Microsoft insights agent"
+          ],
+          "searchSucceeded": true,
+          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+          "nextAttemptAt": "2026-12-05T12:38:26.409269+00:00"
+        }
+      }
     },
     "MC1529472": {
       "sourceHashes": [
@@ -22735,10 +22874,10 @@
     },
     "MC1538999": {
       "sourceHashes": [
-        "452e70125350147d6b1083ca1d01b5459fb69dc7f181448d538785d7231f930d"
+        "3c4d95b7fa7fe4fc7b39bf130e3688a3ea1d768c910b41b5df91d7c79101a8c4"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-05T02:30:55.689405+00:00",
+      "checkedAt": "2026-12-03T21:35:35.946150+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/api-overview",
@@ -22768,8 +22907,8 @@
             "score": 0.95,
             "articleExcerpt": "# Work IQ API overview\r\n\r\nThe Work IQ API enables developers to build agentic and AI-powered applications that securely reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls.\r\n\r\nWork IQ provides multiple protocols to interact with agents - Agent-to-Agent (A2A), Model Context Protocol (MCP), and REST - so you can choose the protocol that best fits your application or agent architecture.\r\n\r\nBy accessing or using the Microsoft Work IQ APIs, you're agreeing to the [Microsoft Work IQ APIs Terms of Use](/en-us/legal/work-iq-apis/terms-of-use?context=/microsoft-365/copilot/extensibility/context).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
-            "bodySha256": "9997d54eddff6dde657aaf6a38d21f80bd98b00bb0d449c8da11efc2189728ba",
-            "reviewedAt": "2026-11-05T02:31:03.938430+00:00"
+            "bodySha256": "2a71f06dd89d3e4845f1ad4e76065c3c1c164d2d4a8b6bad9fcc9b92c0c9f9ba",
+            "reviewedAt": "2026-12-03T21:35:41.315815+00:00"
           }
         }
       ],
@@ -22796,8 +22935,74 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-05T02:31:03.938437+00:00",
-      "variants": {}
+      "nextAttemptAt": "2027-01-02T21:35:41.315823+00:00",
+      "variants": {
+        "452e70125350147d6b1083ca1d01b5459fb69dc7f181448d538785d7231f930d": {
+          "sourceHashes": [
+            "452e70125350147d6b1083ca1d01b5459fb69dc7f181448d538785d7231f930d"
+          ],
+          "status": "verified",
+          "checkedAt": "2026-11-05T02:30:55.689405+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/api-overview",
+              "title": "Work IQ API の概要",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-05T02:31:03.938376+00:00",
+              "bodySha256": "1e4a50822ac825900174ddc00e53cff6d78ed3ad729cc44dc49c3ac1f42ed04d",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "explicit_message_link",
+              "rationale": "Explicit official article from this approved notification.",
+              "featureEvidence": {
+                "product": "copilot",
+                "matchedTerms": [
+                  "apis",
+                  "iq",
+                  "work"
+                ],
+                "requiredFeatureTerms": [
+                  "apis",
+                  "connectors",
+                  "iq",
+                  "work"
+                ],
+                "coverage": 0.75,
+                "platforms": [],
+                "score": 0.95,
+                "articleExcerpt": "# Work IQ API overview\r\n\r\nThe Work IQ API enables developers to build agentic and AI-powered applications that securely reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls.\r\n\r\nWork IQ provides multiple protocols to interact with agents - Agent-to-Agent (A2A), Model Context Protocol (MCP), and REST - so you can choose the protocol that best fits your application or agent architecture.\r\n\r\nBy accessing or using the Microsoft Work IQ APIs, you're agreeing to the [Microsoft Work IQ APIs Terms of Use](/en-us/legal/work-iq-apis/terms-of-use?context=/microsoft-365/copilot/extensibility/context).\r\n\r\n",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
+                "bodySha256": "9997d54eddff6dde657aaf6a38d21f80bd98b00bb0d449c8da11efc2189728ba",
+                "reviewedAt": "2026-11-05T02:31:03.938430+00:00"
+              }
+            }
+          ],
+          "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "query": "Microsoft copilot connectors",
+          "explicitUrls": [
+            "https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/api-overview"
+          ],
+          "searchProvider": "Microsoft Learn public MCP",
+          "researchVersion": 4,
+          "errors": [],
+          "candidates": [
+            {
+              "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/api-overview",
+              "source": "explicit_message_link",
+              "decision": "adopted",
+              "score": 0.95
+            }
+          ],
+          "searchEvidenceKey": "search:Microsoft copilot connectors",
+          "searchedQueries": [
+            "Microsoft copilot connectors",
+            "copilot connectors"
+          ],
+          "searchSucceeded": true,
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2026-12-05T02:31:03.938437+00:00"
+        }
+      }
     },
     "MC1537495": {
       "sourceHashes": [
@@ -24419,38 +24624,311 @@
       "rationale": "Articles verified against this snapshot version.",
       "nextAttemptAt": "2026-12-26T04:11:58.626587+00:00",
       "variants": {}
+    },
+    "MC1575964": {
+      "sourceHashes": [
+        "683bc9c27e8eae608b865349a41ca80a1690e68f705d8372f33d1448e1ce5a71"
+      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-03T21:35:41.602956+00:00",
+      "documents": [],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft admin center email copilot license",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [],
+      "searchEvidenceKey": "search:Microsoft admin center email copilot license",
+      "searchedQueries": [
+        "Microsoft admin center email copilot license",
+        "copilot center email license",
+        "copilot admin center email"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2026-12-06T21:35:46.519376+00:00",
+      "variants": {}
+    },
+    "MC1575960": {
+      "sourceHashes": [
+        "8dfb163d241981558d89a8149b3d60eb953174348352d338d26d267686dd2e5e"
+      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-03T21:35:46.806080+00:00",
+      "documents": [],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft analytics search",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [],
+      "searchEvidenceKey": "search:Microsoft analytics search",
+      "searchedQueries": [
+        "Microsoft analytics search"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2026-12-06T21:35:48.311128+00:00",
+      "variants": {}
+    },
+    "MC1574656": {
+      "sourceHashes": [
+        "ec8571d4f71954d9bf016297357e8e4e3f89936c0b5407fb629d23e9aef69bd6"
+      ],
+      "status": "verified",
+      "checkedAt": "2026-12-03T21:35:48.602029+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/howto-authentication-passwordless-phone",
+          "title": "Authenticator でパスワードなしのサインインを有効にする",
+          "locale": "ja-jp",
+          "checkedAt": "2026-11-15T19:57:28.348178+00:00",
+          "bodySha256": "ddddead4546e39a568842b8fcc1b38fb74071138f141496573113e188867d11f",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "automatic_learn_search",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "entra",
+            "matchedTerms": [
+              "accounts",
+              "signin"
+            ],
+            "requiredFeatureTerms": [
+              "accounts",
+              "signin"
+            ],
+            "coverage": 1.0,
+            "platforms": [],
+            "score": 1.0,
+            "articleExcerpt": "## Multiple accounts\r\n\r\nYou can enable passwordless phone sign-in for multiple accounts in Authenticator on any supported Android or iOS device. Consultants, students, and other users with multiple accounts in Microsoft Entra ID can add each account to Authenticator and use passwordless phone sign-in for all of them from the same device.\r\n\r\nThe Microsoft Entra accounts can be in the same tenant or different tenants. Guest accounts aren't supported for multiple account sign-ins from one device.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-passwordless-phone",
+            "bodySha256": "5077c81b27095a011a019b14453f3477e75e25261529a2e3e2904dd16a8367b9",
+            "reviewedAt": "2026-12-03T21:35:51.436148+00:00"
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-authentication-authenticator-app",
+          "title": "Microsoft Entra ID の認証方法 - Microsoft Authenticator アプリ",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-03T21:35:55.389506+00:00",
+          "bodySha256": "f99486d4f978b68bd79deb95ceaf3af5c28495c59190ac13a4d9c36548fa728b",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "automatic_learn_search",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "entra",
+            "matchedTerms": [
+              "accounts",
+              "signin"
+            ],
+            "requiredFeatureTerms": [
+              "accounts",
+              "signin"
+            ],
+            "coverage": 1.0,
+            "platforms": [],
+            "score": 1.0,
+            "articleExcerpt": "## MFA via notifications through mobile app\r\n\r\nThe Authenticator app can help prevent unauthorized access to accounts and stop fraudulent transactions by pushing a notification to your smartphone or tablet. Users view the notification, and if it's legitimate, select **Verify**. Otherwise, they can select **Deny**.\r\n\r\nNote\r\n\r\nStarting in August, 2023, anomalous sign-ins don't generate notifications, similarly to how sign-ins from unfamiliar locations don't generate notifications. To approve an anomalous sign-in, users can open Microsoft Authenticator, or Authenticator Lite in a relevant companion app like Outlook. Then they can either pull down to refresh or tap **Refresh**, and approve the request.\r\n\r\n![Screenshot of example web browser prompt for Authenticator app notification to complete sign-in process.](media/tutorial-enable-azure-mfa/tutorial-enable-azure-mfa-browser-prompt.png)\r\n\r\nIn China, the *Notification through mobile app* method on Android devices doesn't work because as Google play services (including push notifications) are blocked in the region. However, iOS notifications do work. For Android devices, alternate authentication methods should be made available for those users.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-authenticator-app",
+            "bodySha256": "4b21e56214e32691892fb40b09f95dc4f6aea4f3deba4a696c1669c975d1b937",
+            "reviewedAt": "2026-12-03T21:35:55.389571+00:00"
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/ja-jp/windows/security/identity-protection/microsoft-authenticator",
+          "title": "Microsoft Authenticator",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-03T21:36:09.642370+00:00",
+          "bodySha256": "86fc054020d40b51acae28dfefa60acfa5f0bf0b1a7de7e332aacc8ac9cde93b",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "automatic_learn_search",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "entra",
+            "matchedTerms": [
+              "accounts",
+              "signin"
+            ],
+            "requiredFeatureTerms": [
+              "accounts",
+              "signin"
+            ],
+            "coverage": 1.0,
+            "platforms": [],
+            "score": 1.0,
+            "articleExcerpt": "## Microsoft Authenticator at a glance\r\n\r\nThe Microsoft Authenticator app runs on iOS and Android devices. It helps keep Windows 11 users secure and productive. You can use Microsoft Authenticator with Microsoft Entra passkeys as a phish-resistant method to bootstrap Windows Hello for Business.\r\n\r\nMicrosoft Authenticator also enables easy, secure sign-in for all online accounts by using multifactor authentication, passwordless phone sign-in, or phishing-resistant authentication (passkeys). The Authenticator app binds these accounts to the device and secures them with a public/private key pair in hardware-backed storage, such as the Secure Enclave in iOS and Keystore on Android. IT admins can use different tools to nudge their users to set up the Authenticator app, provide them with extra context about where the authentication is coming from, and ensure that they're actively using it.\r\n\r\nIndividual users can see their sign-in history and security settings for Microsoft personal, work, or school accounts.\r\n\r\nBy using this secure app for authentication and authorization, people stay in control of how, where, and when their credentials are used. To keep up with an ever-changing security landscape, the app is constantly updated, and new capabilities are added to stay ahead of emerging threat vectors.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/windows/security/identity-protection/microsoft-authenticator",
+            "bodySha256": "5a8a72b0b9bae5c731ec30ab158dbdf070588a694de8618a647f060f407f7a04",
+            "reviewedAt": "2026-12-03T21:36:09.642406+00:00"
+          }
+        }
+      ],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft signin entra authenticator app",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [
+        {
+          "url": "https://learn.microsoft.com/entra/identity/authentication/howto-authentication-passwordless-phone",
+          "source": "automatic_learn_search",
+          "decision": "adopted",
+          "score": 1.0
+        },
+        {
+          "url": "https://learn.microsoft.com/entra/identity/authentication/concept-authentication-authenticator-app",
+          "source": "automatic_learn_search",
+          "decision": "adopted",
+          "score": 1.0
+        },
+        {
+          "url": "https://learn.microsoft.com/windows/security/identity-protection/microsoft-authenticator",
+          "source": "automatic_learn_search",
+          "decision": "adopted",
+          "score": 1.0
+        }
+      ],
+      "searchEvidenceKey": "search:Microsoft signin entra authenticator app",
+      "searchedQueries": [
+        "Microsoft signin entra authenticator app"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-02T21:36:09.642412+00:00",
+      "variants": {}
+    },
+    "MC1574664": {
+      "sourceHashes": [
+        "c2cb1654b6b560f81d6559f5c554f87b0346d55aaaadc5547d613fc5e1fe803c"
+      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-03T21:36:09.930615+00:00",
+      "documents": [],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft esignature recipient groups",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [],
+      "searchEvidenceKey": "search:Microsoft esignature recipient groups",
+      "searchedQueries": [
+        "Microsoft esignature recipient groups"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2026-12-06T21:36:09.936205+00:00",
+      "variants": {}
+    },
+    "MC1574657": {
+      "sourceHashes": [
+        "0c159ce831c572e751fd1bd6ac51866ee8244b7b1c94ee2cd639b40ab66e821e"
+      ],
+      "status": "verified",
+      "checkedAt": "2026-12-03T21:36:10.224986+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/kerberos-channel-binding",
+          "title": "Kerberos サインインのチャネル バインドを有効にする",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-03T21:36:17.592351+00:00",
+          "bodySha256": "46b12cb45f039ae6d55c3d889a7761211504c0a35272813d3fc2800a19993ee3",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "explicit_message_link",
+          "rationale": "Explicit official article from this approved notification.",
+          "featureEvidence": {
+            "product": "entra",
+            "matchedTerms": [
+              "binding",
+              "channel",
+              "kerberos",
+              "seamless",
+              "security",
+              "sso"
+            ],
+            "requiredFeatureTerms": [
+              "binding",
+              "channel",
+              "kerberos",
+              "seamless",
+              "security",
+              "sso",
+              "strengthening"
+            ],
+            "coverage": 0.857,
+            "platforms": [],
+            "score": 1.057,
+            "articleExcerpt": "## Prerequisites\r\n\r\nSeamless SSO is supported in the global Azure cloud, Azure Government, and Microsoft Azure operated by 21Vianet (Azure China). For the Seamless SSO domains and setup requirements for each cloud, see the following guidance:\r\n\r\n| Cloud | Guidance |\r\n| --- | --- |\r\n| Global Azure cloud | [Get started with Seamless SSO](../hybrid/connect/how-to-connect-sso-quick-start). |\r\n| Azure Government cloud | [Hybrid identity considerations for Azure Government](../hybrid/connect/reference-connect-government-cloud#single-sign-on). |\r\n| Azure China | [Get started with Seamless SSO in Azure China](https://docs.azure.cn/en-us/entra/identity/hybrid/connect/how-to-connect-sso-quick-start). |\r\n\r\nBefore you change the policy:\r\n\r\n- Identify the clients and applications that use Kerberos-based sign-in to Microsoft Entra ID. For Seamless SSO requirements, see [Get started with Seamless SSO](../hybrid/connect/how-to-connect-sso-quick-start).\r\n- Verify that the client operating system, browser, or application supports sending a valid CBT, or that fallback to cloud authentication is acceptable for your scenario. Kerberos support alone doesn't guarantee CBT support. If the client doesn't support CBT, users can still authenticate, but they might be prompted to sign in instead of receiving Seamless SSO.\r\n- Preserve end-to-end TLS between the client and the Microsoft Entra authentication service. Review any proxy, security appliance, or endpoint software that decrypts HTTPS traffic and substitutes a certificate.\r\n- Obtain an access token for Microsoft Graph with the required permissions.\r\n- Record the current `kerberosChannelBinding` value so that you can restore the previous configuration if needed.\r\n\r\nThe browser configuration in the Seamless SSO quickstart isn't a channel-binding compatibility matrix; validate each browser/OS version and network path before enforcing this policy.\r\n\r\nThe examples in this article use the Microsoft Graph `/beta` endpoint.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/kerberos-channel-binding",
+            "bodySha256": "4a526f7a48a602c01af993b37ab64485ed1fdfd878308801a414e28cb58c2e9f",
+            "reviewedAt": "2026-12-03T21:36:17.592438+00:00"
+          }
+        }
+      ],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft entra sso security channel",
+      "explicitUrls": [
+        "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding"
+      ],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [
+        {
+          "url": "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding",
+          "source": "explicit_message_link",
+          "decision": "adopted",
+          "score": 1.057
+        }
+      ],
+      "searchEvidenceKey": "search:Microsoft entra sso security channel",
+      "searchedQueries": [
+        "Microsoft entra sso security channel",
+        "entra sso security channel"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-02T21:36:17.592445+00:00",
+      "variants": {}
     }
   },
   "audit": {
-    "uniqueMessages": 180,
-    "snapshotOccurrences": 4513,
-    "snapshots": 53,
+    "uniqueMessages": 185,
+    "snapshotOccurrences": 4595,
+    "snapshots": 54,
     "publicationStart": "2025-01-22T02:03:58+00:00",
-    "publicationEnd": "2026-11-24T22:45:51+00:00",
-    "checkedAt": "2026-12-03T16:52:42.727260+00:00",
+    "publicationEnd": "2026-12-02T00:53:13+00:00",
+    "checkedAt": "2026-12-03T21:36:21.928282+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 66,
+      "no_verified_document": 69,
       "not_researched": 0,
-      "verified": 114
+      "verified": 116
     },
     "latestCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 26,
+      "no_verified_document": 27,
       "not_researched": 0,
-      "verified": 70
+      "verified": 62
     },
-    "latestTotal": 96,
-    "pendingAttempts": 3,
-    "processedThisRun": 100,
+    "latestTotal": 89,
+    "pendingAttempts": 0,
+    "processedThisRun": 12,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 161,
+      "no_verified_document": 166,
       "not_researched": 0,
-      "verified": 224
+      "verified": 228
     },
     "retrievalErrors": 0,
-    "coverage": "partial",
+    "coverage": "complete",
     "researchVersion": 4
   }
 }
