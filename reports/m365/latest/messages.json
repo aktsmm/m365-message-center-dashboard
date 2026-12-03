@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "46347138381",
-    "generatedAt": "2026-11-30T03:27:26.8127796+00:00",
+    "runId": "47207901168",
+    "generatedAt": "2026-12-03T21:33:56.8616962+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 96,
-    "majorChanges": 27,
+    "total": 89,
+    "majorChanges": 28,
     "highSeverity": 2,
-    "actionRequired": 13,
+    "actionRequired": 12,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 5
+    "updatedLast7Days": 9
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 53
+      "count": 50
     },
     {
       "name": "Microsoft Entra",
@@ -25,10 +25,291 @@
     },
     {
       "name": "Microsoft 365 Copilot Chat",
-      "count": 17
+      "count": 13
     }
   ],
   "messages": [
+    {
+      "id": "MC1538999",
+      "title": "(Updated) Microsoft 365 Copilot: Copilot connectors in Work IQ APIs",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-11-05T00:08:04.0000000+00:00",
+      "endDateTime": "2027-03-01T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-03T17:04:27.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "Updated December 3, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nCopilot connectors will extend Work IQ beyond Microsoft 365 by making data and tools from connected enterprise systems available to AI agents through Work IQ APIs. Organizations can use their existing Copilot connector investments to build richer, more context-aware agentic experiences across Microsoft 365 and enterprise systems without requiring separate connector setup or management.\nExisting administrator controls, permissions, and governance policies for Copilot connectors will continue to apply.\n[Rollout schedule]\n• General Availability (Worldwide): We will begin rolling out in early January 2027 (previously late November 2026) and expect to complete by end of January 2027 (previously late December 2026)\n[Impact on your organization]\nWho is affected\n• Organizations using Work IQ APIs and Copilot connectors\nPlatforms and services\n• Microsoft 365 Copilot, Work IQ APIs, and Copilot connectors\nWhat will happen\n• Work IQ APIs will be able to use data and tools from connected enterprise systems through Copilot connectors.\n• Organizations can use existing Copilot connector investments without separate connector setup or management.\n• Existing administrator controls, permissions, and governance policies for Copilot connectors will continue to apply.\n[Action required and recommendations]\nNo additional administrator action is required.\nData sources already connected by users in Copilot Chat will automatically become available through Work IQ APIs, subject to existing permissions and administrator controls.\nLearn more\n• Microsoft Work IQ API | Microsoft Learn\n[Compliance considerations]\nThis change introduces or modifies AI or agent capabilities that can access customer data through Work IQ APIs using Copilot connectors to access connected enterprise systems. Existing permissions and governance controls continue to apply.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft 365 Copilot connectors will extend Work IQ APIs to access data and tools from connected enterprise systems without extra setup. Rollout starts early January 2027, completing by month-end. Existing permissions, controls, and governance remain unchanged. No additional admin action is needed."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/api-overview"
+      ]
+    },
+    {
+      "id": "MC1462460",
+      "title": "(Updated) Microsoft Entra: Domain update for My Account and identity self-service experiences",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-08-26T22:27:48.0000000+00:00",
+      "endDateTime": "2027-02-26T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-02T17:08:21.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "Updated December 2, 2026: We paused rollout of this feature at this time. We will communicate via Message center when we are ready to proceed. We apologize for any inconvenience.\n[What and why]\nWe're updating the domain used for Microsoft Entra identity and access management self-service experiences. As part of this change, myaccount.microsoft.com will move to myaccount.cloud.microsoft. Experiences currently hosted on separate domains will also be consolidated under the myaccount.cloud.microsoft domain.\nThe following experiences are included in this update:\n• myaccount.microsoft.com\n• myapps.microsoft.com\n• myaccess.microsoft.com\n• mystaff.microsoft.com\nThis change provides a more consistent and unified access point for identity and access management self-service experiences while supporting ongoing improvements to our service infrastructure.\n[Rollout schedule]\n• General Availability (Worldwide): We will communicate via Message center when we are ready to proceed.\n[Impact on your organization]\nWho is affected\n• Users who access Microsoft Entra self-service identity and access management experiences\n• Administrators who manage network, proxy, firewall, or endpoint allowlists\nPlatforms and services\n• Microsoft Entra\n• Web\nWhat will happen\nFor users\n• No action is required.\n• Users accessing supported experiences will be automatically redirected to the new domain.\n• Core functionality and existing workflows will remain unchanged.\n• Over time, self-service identity and access management experiences will be available through a unified domain experience.\nFor administrators\n• Most organizations are not expected to require configuration changes.\n• Organizations that manage network, proxy, firewall, or endpoint allowlists should verify that required cloud.microsoft domains are accessible.\n• Failure to allow required domains may result in users being unable to access these experiences after the rollout.\n[Action required and recommendations]\nRecommended actions for administrators\nBefore rollout begins:\n• Review network, proxy, firewall, and endpoint policies that restrict access to Microsoft services.\n• Verify that *.cloud.microsoft is included in required allowlists where applicable.\n• Confirm that access to myaccount.cloud.microsoft is not blocked within your environment.\n• Review internal documentation or user guidance that references the existing URLs and update as needed.\nNo action is required for users.\nLearn more\n• Unified cloud.microsoft domain for Microsoft 365 apps | Microsoft 365 for enterprise | Microsoft 365 | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Entra is updating its self-service identity domains from myaccount.microsoft.com to myaccount.cloud.microsoft, consolidating related sites for a unified experience. Rollout is paused; admins should ensure *.cloud.microsoft domains are allowed in network policies. Users will be auto-redirected with no action needed."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide"
+      ]
+    },
+    {
+      "id": "MC1575964",
+      "title": "Microsoft 365 admin center: Welcome email option will be removed from Copilot license assignment",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": true,
+      "startDateTime": "2026-12-02T00:53:13.0000000+00:00",
+      "endDateTime": "2027-02-12T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-02T00:54:12.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 Copilot Chat"
+      ],
+      "tags": [
+        "Retirement",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。主要な変更として確認してください。",
+      "bodyText": "[What and why]\nWe are removing the welcome email option from the license assignment experience in the Microsoft 365 admin center. Previously, admins could use this option when assigning Copilot licenses to send welcome emails that bypassed their organization's promotional email controls.\nThis change affects only the welcome email option in the Microsoft 365 admin center license assignment experience. All other experiences remain unchanged.\n[Rollout schedule]\n• General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by early January 2027.\n[Impact on your organization]\nWho is affected\n• Admins who assign Microsoft 365 Copilot licenses through the Microsoft 365 admin center.\n• Users who receive Copilot licenses.\nPlatforms and services\n• Microsoft 365 admin center\n• Microsoft 365 Copilot\nWhat will happen\n• Admins assigning Copilot licenses through the Microsoft 365 admin center will no longer have the option to opt out of welcome emails during license assignment.\n• Users will receive up to two welcome emails introducing the Copilot capabilities available through their assigned licenses. These emails are informational and intended to help users discover and get started with Copilot, not to promote additional products or services.\n• Users assigned Copilot licenses outside the Microsoft 365 admin center will continue to receive up to two welcome emails when enabled for Copilot.\n• All subsequent emails will continue to respect organizational and user-level promotional email preferences. We will send these emails only when both the organization and the user have opted in.\n• All other experiences remain unchanged.\n[Action required and recommendations]\nWe recommend that you inform your helpdesk and support teams about this change so they can respond to user inquiries.\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "The welcome email option will be removed from Copilot license assignment in the Microsoft 365 admin center starting January 2027. Admins can no longer opt out of sending welcome emails, which introduce Copilot features. Other license assignment experiences and compliance remain unchanged. Inform support teams accordingly."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1575960",
+      "title": "We’re retiring the legacy Connector Analytics experience in the Search",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": true,
+      "startDateTime": "2026-12-02T00:48:05.0000000+00:00",
+      "endDateTime": "2027-03-01T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-02T00:51:11.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "Retirement"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
+      "bodyText": "[What and Why:]\nWe're retiring the legacy Connector Analytics experience in the Search & Intelligence section of the Microsoft 365 admin center as part of our transition to the newer analytics experience for Microsoft 365 Copilot and Search.\nStarting 12/25/2026, the legacy Connector Analytics page will begin retiring. We expect the experience to be fully unavailable by 12/31/2026.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out on late December 2026 and expect to complete by late December 2026.\nGeneral Availability (GCC): We will begin rolling out on late December 2026 and expect to complete by late December 2026.\nGeneral Availability (GCC High): We will begin rolling out on late December 2026 and expect to complete by late December 2026.\nGeneral Availability (DoD): We will begin rolling out on late December 2026 and expect to complete by late December 2026.\n[Impact on Your Organization:]\nAfter the retirement date:\n• Admins will no longer be able to access the legacy Connector Analytics page in the Search & Intelligence admin center.\n• This change applies to the legacy analytics experience only. It does not affect the operation, configuration, or ingestion of Microsoft Graph connectors.\n• Connector-related analytics scenarios will transition to the newer analytics experience for Search and Microsoft 365 Copilot, where applicable.\n[Action Required/Recommendations:]\nWe recommend that Search and Microsoft 365 administrators:\n• Identify any operational processes that currently depend on the legacy Connector Analytics page.\n• Review the newer Search/Copilot analytics capabilities and update internal documentation or workflows as needed.\n• Export or retain any information from the legacy experience that your organization requires before 12/31/2026, if applicable.\nNo action is required if your organization does not use the legacy Connector Analytics experience.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "The legacy Connector Analytics experience in the Microsoft 365 admin center will retire starting December 25, 2026, and be fully unavailable by December 31, 2026. Admins should transition to the newer analytics for Search and Microsoft 365 Copilot and export needed data before the cutoff."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1454378",
+      "title": "(Updated) Microsoft 365: The Next Generation of File & Folder Sharing",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-08-13T23:37:59.0000000+00:00",
+      "endDateTime": "2027-02-01T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-01T22:26:39.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "Updated December 1, 2026: We have updated the timeline. Thank you for your patience.\n[What and why:]\nWe're introducing the third-generation Microsoft 365 sharing experience to make collaboration simpler, smarter, and more secure by default. At the center of this update is a new hero link—a single sharing link that controls access to a file or folder.\nUsers will see one consistent sharing experience whether they copy a link, share through email, or use the browser URL. The hero link consolidates sharing controls into a single link that can be updated after it has been shared, reducing the need to create and resend new links when access requirements change.\n[Rollout schedule:]\n• General Availability (Worldwide, GCC, GCC High, DoD): Rolling out early October 2026 (previously mid-September) through end of December 2026 (previously end of November 2026)\n[Impact on your organization:]\nWho is affected: All users who share or manage files and folders in Microsoft 365.\nPlatforms and services: SharePoint, OneDrive, and Microsoft 365 file-sharing experiences.\nWhat will happen:\n• Every file and folder will have a single primary sharing link, called the hero link, displayed in the sharing dialog.\n• The hero link settings determine who can access the item beyond people who are explicitly granted access.\n• Adding people directly to a file or folder remains unchanged and continues to be the simplest way to share content.\nScreenshot - Add people screen when sharing\n• By default, the hero link is set to Only people added to the file, meaning the link itself does not grant access to anyone.\nScreenshot - Share file view with hero link\n• Users can broaden access to people in the organization with the link or, where permitted by organizational policy, to anyone with the link.\n• Users can choose whether recipients can view, edit, or view without downloading, depending on available permissions.\n• Changing the audience for the hero link updates the existing link rather than creating a new one.\n• If recipients cannot open a previously shared file, the sender can expand access on the same hero link without redistributing a new URL.\n• Existing sharing links will continue to function and will appear under Other links in the sharing dialog.\n• Effective access remains the most permissive combination of direct permissions, inherited permissions, group-based permissions, and link-based permissions.\n• Users will see a tutorial experience upon opening the new share dialog for the first time.\n[Action required/Recommendations:]\nNo action is required before rollout.\nOrganizations should consider the following preparation activities:\n• Review internal sharing guidance and end-user documentation to reflect the new single-link sharing model.\n• Communicate the updated sharing experience to users who regularly collaborate across teams and organizations.\n• Evaluate site-level default sharing settings where different sharing behaviors are required.\nLearn more:\n• Walkthrough Video: https://www.youtube.com/watch?v=3RpE0KrQmcA&t=4s\n• Announcement Blog: https://techcommunity.microsoft.com/blog/onedriveblog/simple-smart-and-secure-the-next-step-in-sharing-files-in-microsoft-365/4411655\nAdmin controls\n• Administrators can configure the default audience for the hero link at the SharePoint site collection or OneDrive level by using the DefaultMainLinkScope parameter in SharePoint PowerShell.\n• Supported values are:• OnlyPeopleAdded (default)\n• Organization\n• There is currently no tenant-wide equivalent setting for the hero link audience.\n• DefaultMainLinkScope controls only the default audience and does not prevent users from broadening access when allowed by policy.\n• Hero links start with view permissions by default.\n• Existing default sharing link settings and link expiration policies continue to apply to legacy links and do not govern hero links.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "RoadmapIds",
+          "value": "492622"
+        },
+        {
+          "name": "Summary",
+          "value": "Microsoft 365 introduces a third-generation sharing experience with a single \"hero link\" per file or folder, simplifying access control and updates. Rolling out globally from October to December 2026, it applies to SharePoint, OneDrive, and Microsoft 365. Admins can set default link audiences per site, with no tenant-wide setting."
+        },
+        {
+          "name": "Platforms",
+          "value": "Android, Desktop, iOS, Mac, Web"
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1574656",
+      "title": "Sign in Improvements for Entra accounts using Authenticator App",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-01T01:03:58.0000000+00:00",
+      "endDateTime": "2027-01-21T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-01T16:48:06.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nWe're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand how their old phone can help them sign in using their existing Authenticator credentials. This guidance supports sign-in to apps such as Microsoft Teams, Outlook, and third-party apps.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (GCC): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (GCC High): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (DoD): We will begin rolling out early December 2026 and expect to complete by early December 2026.\n[Impact on Your Organization:]\nWhen signing in to apps such as Microsoft Teams, Outlook, or third-party apps on their new iPhone, users may see a new \"Do you have your old phone?\" screen. In apps such as Teams, users begin by selecting an account from the account list. If only the account name has been restored in Authenticator and sign-in setup is incomplete, the new screen explains how Authenticator on their old phone can help them sign in on the new device, with Yes and No options.\n• For users with a passkey on their old phone, additional guidance explains how to use it: choose the option to scan a QR code on the next screen, then scan the code with the old phone to continue signing in. The guidance also notes that users without a passkey will be able to try another way.\n• This update applies to users signing in to apps such as Outlook/Teams or 3rd party apps and using Microsoft Authenticator credentials on iOS to sign in.\n[Action Required/Recommendations:]\nConsider updating your help-desk guidance and user communications to explain the new old-phone prompt. Encourage users moving to a new phone to keep their old phone available until they have completed setup and verified sign-in on the new device. Users who cannot complete sign-in should contact your organization's support team for help with available recovery options.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Starting December 2026, iOS sign-in for Entra accounts using Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names. Users should keep their old phone during setup; help-desk updates are recommended. No compliance issues noted."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1574664",
+      "title": "eSignature for Microsoft 365 - Recipient groups",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-01T01:07:27.0000000+00:00",
+      "endDateTime": "2027-02-14T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-01T01:07:33.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "New feature",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nMicrosoft 365 eSignature introduces recipient groups, available only when initiating signing requests from the Microsoft Word desktop app. Senders can assign up to 10 people to a single recipient slot, with the first person to sign fulfilling the group's signing requirement. Public Preview is scheduled for November 16, 2026, with General Availability (Worldwide) scheduled for December 7, 2026. The feature is enabled by default for tenants using Microsoft 365 eSignature, and no admin action is required.\nRecipient groups help reduce delays in signature workflows when a specific signer is unavailable. Senders can assign multiple people to one recipient slot, so any one of those people can fulfill the group's signing requirement. This capability respects existing tenant policies.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out on early December 2026 and expect to complete by mid December 2026.\nPublic Preview (Worldwide): We will begin rolling out on mid November 2026 and expect to complete by early December 2026.\n[Impact on Your Organization:]\nWho is affected\n• Users who initiate eSignature signing requests from the Microsoft Word desktop app.\n• Tenants that use Microsoft 365 eSignature.\nWhat will happen\n• Recipient groups are available only for signing requests initiated from the Microsoft Word desktop app. Senders cannot access this feature when initiating requests from other entry points.\n• Senders can assign up to 10 people to a single recipient slot.\n• The first person in the recipient group to sign fulfills the signing requirement for that group; signatures from every group member are not required.\n• The feature is enabled by default for tenants using Microsoft 365 eSignature and respects existing tenant policies.\n[Action Required/Recommendations:]\nNo admin action is required for this update.\nNotify senders that they must initiate signing requests from the Microsoft Word desktop app to use recipient groups. Explain that recipient groups are appropriate when any one of the selected recipients can fulfill the group's signing requirement, rather than when each person must sign.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "RoadmapIds",
+          "value": "560822"
+        },
+        {
+          "name": "Summary",
+          "value": "Microsoft 365 eSignature introduces recipient groups for signing requests initiated only from the Word desktop app, allowing up to 10 people per recipient slot with the first signer fulfilling the requirement. Public Preview starts November 16, 2026, and General Availability in December 2026. No admin action needed."
+        },
+        {
+          "name": "Platforms",
+          "value": "Desktop"
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1574657",
+      "title": "Microsoft Entra: Strengthening Seamless SSO security with Kerberos channel binding",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-01T01:04:33.0000000+00:00",
+      "endDateTime": "2026-12-30T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-01T01:04:43.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "[What and why]\nMicrosoft is strengthening Microsoft Entra Seamless Single Sign-On (SSO) security by introducing Kerberos channel-binding validation. This enhancement helps protect against attacks in which Kerberos authentication exchanges are intercepted and relayed to the Seamless SSO endpoint.\nChannel binding uses information derived from the HTTPS server certificate to validate that Kerberos authentication occurs over the expected Transport Layer Security (TLS) connection. Organizations using TLS inspection or clients that don't support channel binding might need to update their configurations before enabling enforcement.\n[Rollout schedule]\n• General Availability (Worldwide): Rollout begins in late November 2026 and is expected to complete by late November 2026.\n• By December 1, 2027: The Enable channel binding for Kerberos sign-in policy will be available, allowing organizations to evaluate compatibility and enable enforcement when ready.\n• After December 1, 2027: Channel-binding protection will be enabled by default for newly created tenants.\n[Impact on your organization]\nWho is affected\n• Organizations using Microsoft Entra Seamless SSO, particularly those with TLS inspection infrastructure or clients that don't support Kerberos channel binding\nPlatforms and services\n• Microsoft Entra ID\n• Microsoft Entra Seamless SSO\n• Supported browsers, operating systems, and applications using Seamless SSO\nWhat will happen\n• Organizations will be able to evaluate channel-binding compatibility in report-only mode through a Microsoft Graph policy.\n• In report-only mode, authentication won't be blocked. Microsoft Entra sign-in logs will identify attempts that would fail if enforcement were enabled.\n• When enforcement is enabled, a Kerberos Seamless SSO attempt with missing or mismatched channel-binding information is rejected. If Seamless SSO fails due to channel binding, users can still interactively sign-in with another authentication method. A successful interactive sign-in does not confirm that Seamless SSO channel binding succeeded and needs to be validated in sign-in logs.\n• TLS inspection, HTTPS interception, or other network configurations that terminate and re-encrypt traffic might cause channel-binding validation to fail.\n• Seamless SSO authentication with valid channel-binding information will continue normally.\n[Action required and recommendations]\nOrganizations using Microsoft Entra Seamless SSO should evaluate compatibility before enabling enforcement.\n• Review network configurations: Identify proxies, firewalls, secure web gateways, or other devices performing TLS inspection for the Seamless SSO endpoint. Preserve end-to-end TLS connectivity or configure an appropriate bypass.\n• Evaluate compatibility: Use report-only mode to identify authentication attempts that would fail under enforcement. In Microsoft Entra sign-in logs, review Authentication details for the message \"Kerberos channel binding: report-only; this sign-in would have been blocked.\"\n• Test representative environments: Validate browsers, operating systems, applications, network locations, VPN connections, and proxy configurations. Existing Kerberos support alone does not establish channel-binding compatibility.\n• Resolve compatibility issues: Address TLS inspection or client compatibility problems identified during testing. Repeat testing until representative Seamless SSO traffic no longer shows potential blocks.\n• Enable enforcement when ready: After validation, enable enforcement and monitor sign-in logs for authentication failures or unexpected interactive sign-in prompts.\n• Prepare support teams: Inform identity, network, and help-desk teams that users might successfully sign in interactively after a blocked Seamless SSO attempt. Successful interactive authentication doesn't confirm that channel binding succeeded.\n• Leverage CA + MFA: If enforcement can’t be enabled immediately, consider using Conditional Access with MFA as an interim measure to help reduce the risk of unauthorized access while the blocker is being addressed.\nLearn more\nFor policy configuration, prerequisites, report-only evaluation, enforcement, and troubleshooting, see Enable channel binding for Kerberos sign-in.\n[Compliance considerations]\nThis change introduces additional authentication security validation and an administrative policy for managing Kerberos channel-binding enforcement.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Entra Seamless SSO will enhance security by enforcing Kerberos channel-binding validation starting late November 2026. Organizations must evaluate compatibility, especially if using TLS inspection, before enabling enforcement. Report-only mode helps identify issues, and Conditional Access with MFA is recommended as an interim protection."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/entra/identity/authentication/kerberos-channel-binding"
+      ]
+    },
+    {
+      "id": "MC1520901",
+      "title": "(Updated) Insights Agent V2 Frontier",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-10-22T17:34:21.0000000+00:00",
+      "endDateTime": "2026-12-31T07:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-11-30T17:41:46.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "Updated November 30, 2026: We have updated the content.\nInsights Agent usage analytics and feedback are now generally available\nInsights Agent enables agent owners to review shared thumbs-up and thumbs-down ratings and comments to understand what is working and identify areas for improvement.\nIt also provides Usage Analytics, allowing agent owners, IT administrators, and business stakeholders to ask questions about active users, trends, growth, comparisons, and stickiness directly in Microsoft 365 Copilot Chat.\nTo get started, open Microsoft 365 Copilot Chat, search for Insights Agent in the agent picker, and select Add. The Insights Agent V2 (Frontier) preview has been retired and is no longer available.\nAdmin action required:\nIn the Microsoft 365 admin center, turn on Agents > Settings > Agent Feedback Sharing to allow feedback to be shared with agent owners within your tenant.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Insights Agent usage analytics and feedback are now generally available, enabling agent owners to review ratings, comments, and usage trends in Microsoft 365 Copilot Chat. The Insights Agent V2 (Frontier) preview is retired. Admins must enable Agent Feedback Sharing in the Microsoft 365 admin center."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
     {
       "id": "MC1567263",
       "title": "Microsoft 365 Copilot: New notification option when pinning Copilot to the Windows taskbar",
@@ -146,48 +427,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1519855",
-      "title": "(Updated) Microsoft Entra: Choose your own telephony provider now generally available",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-21T23:24:44.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-23T22:07:24.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "Updated November 23, 2026: Bring Your Own Telephony (BYOT) is now generally available. We've updated this post with BYOT details.\nUpdated October 30, 2026: We have updated this post with additional information as the feature is now generally available. Thank you for your patience.\n[What and why]\nChoose Your Own Telephony Provider (CYOT) and Bring Your Own Telephony Provider (BYOT) are now generally available in Microsoft Entra ID. Both connect Microsoft Entra to a telephony provider through an integration in your Azure subscription, but you purchase and deploy them differently. Microsoft Entra continues to manage the authentication experience, including one-time passcode (OTP) generation and validation, and your provider delivers the SMS messages and voice calls.\n• CYOT is the recommended option when a supported offering meets your coverage, contractual and compliance requirements. It gives you providers evaluated by Microsoft for geographic coverage and fraud protection, purchasing through Microsoft Security Store, billing through your Azure subscription and guided deployment in the Microsoft Entra admin center.\n• BYOT is for cases where an existing provider agreement or a specific requirement can't be met by the supported CYOT offerings. You get your provider's ready-to-deploy integration package, set up your account directly with the provider, and configure the integration through APIs.\nWith either option, your organization owns the Azure resources in your subscription and your telephony provider account.\nMicrosoft-provided SMS and voice authentication starts retiring on February 1, 2027. If your users need SMS or voice after that date, set up CYOT or BYOT before then.\nMicrosoft recommends phishing-resistant authentication methods, such as passkeys, instead of SMS or voice. Use a telephony provider only for user groups that have a business, regulatory or technical need for telephony-based authentication.\n[What you need to do]\nIf your organization needs to keep SMS or voice authentication:\n• Identify users who need SMS or voice. Confirm which users have a requirement that phishing-resistant methods can't meet.\n• Choose your option and provider. Review CYOT and BYOT. Use CYOT when a supported provider meets your coverage, contractual and compliance requirements. Otherwise, use BYOT.\n• Check prerequisites. You need an Azure subscription with a valid payment method to host the integration, plus the Owner role or Contributor plus Role Based Access Control Administrator. For CYOT, the subscription must also be eligible for Security Store purchases.\n• Estimate costs. Review provider pricing and Azure hosting costs.\n• Set up and roll out. Follow the setup guide for CYOT or BYOT. Start in evaluation mode, then move traffic to your provider in stages.\n• Complete your transition before February 1, 2027. Review the guidance for the retirement of Microsoft-provided SMS and voice authentication.\nLearn more\n• Choose your own telephony provider for SMS and voice authentication\n• Set up SMS and voice with your own telecom provider\n• Troubleshoot SMS and voice\n• Protect against telephony fraud\n• Plan for resiliency and high availability\n• Frequently asked questions\n• Passkeys by default and retirement of Microsoft-provided SMS and voice authentication",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra now generally supports Choose Your Own Telephony Provider (CYOT) and Bring Your Own Telephony Provider (BYOT) for SMS and voice authentication. Microsoft-provided SMS/voice retires February 1, 2027. Organizations must transition by then, prioritizing phishing-resistant methods and using telephony only when necessary."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/identity/authentication/bring-your-own-telephony-set-up",
-        "https://learn.microsoft.com/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
-        "https://learn.microsoft.com/entra/identity/authentication/choose-your-own-telephony-reliability",
-        "https://learn.microsoft.com/entra/identity/authentication/choose-your-own-telephony-set-up",
-        "https://learn.microsoft.com/entra/identity/authentication/concept-phone-providers",
-        "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
-        "https://learn.microsoft.com/entra/identity/authentication/concept-telephony-providers",
-        "https://learn.microsoft.com/entra/identity/authentication/how-to-set-up-sms-voice-api",
-        "https://learn.microsoft.com/entra/identity/authentication/phone-providers-faq",
-        "https://learn.microsoft.com/entra/identity/authentication/troubleshoot-voice-call-sms",
-        "https://learn.microsoft.com/security/store/customers/how-to-purchase-a-saas-solution-and-deploy-a-linked-solution"
-      ]
     },
     {
       "id": "MC1562269",
@@ -499,7 +738,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863709Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863713Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-11-30T03:27:31.6863715Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584123Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584125Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584126Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -677,37 +916,6 @@
       ]
     },
     {
-      "id": "MC1538999",
-      "title": "Microsoft 365 Copilot: Copilot connectors in Work IQ APIs",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-05T00:08:04.0000000+00:00",
-      "endDateTime": "2027-01-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-05T00:08:30.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and why]\nCopilot connectors will extend Work IQ beyond Microsoft 365 by making data and tools from connected enterprise systems available to AI agents through Work IQ APIs. Organizations can use their existing Copilot connector investments to build richer, more context-aware agentic experiences across Microsoft 365 and enterprise systems without requiring separate connector setup or management.\nExisting administrator controls, permissions, and governance policies for Copilot connectors will continue to apply.\n[Rollout schedule]\n• General Availability (Worldwide): We will begin rolling out in late November 2026 and expect to complete by late December 2026\n[Impact on your organization]\nWho is affected\n• Organizations using Work IQ APIs and Copilot connectors\nPlatforms and services\n• Microsoft 365 Copilot, Work IQ APIs, and Copilot connectors\nWhat will happen\n• Work IQ APIs will be able to use data and tools from connected enterprise systems through Copilot connectors.\n• Organizations can use existing Copilot connector investments without separate connector setup or management.\n• Existing administrator controls, permissions, and governance policies for Copilot connectors will continue to apply.\n[Action required and recommendations]\nNo additional administrator action is required.\nData sources already connected by users in Copilot Chat will automatically become available through Work IQ APIs, subject to existing permissions and administrator controls.\nLearn more\n• Microsoft Work IQ API | Microsoft Learn\n[Compliance considerations]\nThis change introduces or modifies AI or agent capabilities that can access customer data through Work IQ APIs using Copilot connectors to access connected enterprise systems. Existing permissions and governance controls continue to apply.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Copilot will extend Work IQ APIs to use data and tools from connected enterprise systems via Copilot connectors, enabling richer AI experiences without extra setup. Rollout starts late November 2026. Existing permissions, controls, and governance remain unchanged; no admin action is needed."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365/copilot/extensibility/work-iq/api-overview"
-      ]
-    },
-    {
       "id": "MC1537495",
       "title": "Microsoft 365 Copilot: Discover featured AI Skills Navigator playlists in Learning Agent",
       "category": "stayInformed",
@@ -865,47 +1073,6 @@
       ]
     },
     {
-      "id": "MC1187682",
-      "title": "(Updated) Microsoft Edge: Microsoft 365 Copilot will support summarization and contextual grounding",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2025-11-18T16:21:30.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-30T20:15:28.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated October 30, 2026: We have updated the content. Thank you for your patience.\n[Introduction:]\nMicrosoft Edge for Business will soon support summarization and contextual grounding with Microsoft 365 Copilot Chat. This enhancement enables users to ask Copilot questions about multiple open browser tabs, and YouTube videos directly from the Edge side pane.\nThis message is associated with Microsoft 365 Roadmap ID 496364, 499423, and 499424.\n[When this will happen:]\n• General Availability (Multiple browser tabs and YouTube videos): Currently Available\n[How this affects your organization:]\nWho is affected: Users signed in to Microsoft Edge for Business with their Entra ID and who have access to Microsoft 365 Copilot.\nWhat will happen:\n• Users will be able to ask Copilot questions about open browser tabs, and YouTube videos.\n• The feature will be off by default.\n• If Copilot is restricted from accessing page content via Data Loss Prevention (DLP) or the EdgeEntraCopilotPageContext policy, it will be suppressed to maintain DLP integrity.\n• Existing DLP and policy configurations will be respected.\n[What you can do to prepare:]\n• This rollout will happen automatically by the specified date; no admin action is required before rollout.\n• Ensure users who need this capability have access to Microsoft 365 Copilot.\n• Ensure your tenant is configured to support Microsoft 365 Copilot and that eligible users meet all licensing prerequisites, including Entra ID sign-in and applicable Microsoft 365 service plans.\n• Review your current DLP and Edge policy configurations to determine potential impact.\n• Notify users about this upcoming capability.\n• Update internal documentation if needed.\nLearn more:\n• Microsoft 365 Copilot Chat in Edge and Access to Page Content | Microsoft Edge | Microsoft Learn\n• Microsoft Edge - Policies | Microsoft Edge | Microsoft Learn\n[Compliance considerations:]\nQuestionAnswer\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. Microsoft 365 Copilot introduces contextual grounding and summarization using generative AI across browser tabs, and YouTube videos.\nDoes the change provide end users any new way of interacting with generative AI?Yes. Users can now ask Copilot questions about open browser tabs and documents directly from the Edge sidepane, enabling real-time summarization and contextual responses.\nDoes the change modify Data Loss Prevention (DLP) policies or enforcement?Yes. If DLP or the EdgeEntraCopilotPageContext policy restricts access, Copilot will be suppressed from accessing page content to maintain DLP integrity.\nDoes the change include an admin control, and can it be controlled through Entra ID group membership?Yes. Admins can manage access to Copilot’s contextual grounding capabilities via DLP settings and Edge policy configurations, which can be scoped using Entra ID group membership.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "496364,499423,499424"
-        },
-        {
-          "name": "Summary",
-          "value": "Microsoft Edge for Business now supports Microsoft 365 Copilot Chat to summarize and provide context from multiple open tabs and YouTube videos. The feature is off by default, respects existing Data Loss Prevention (DLP) policies, requires Entra ID sign-in, and is managed via Edge and DLP policies."
-        },
-        {
-          "name": "Platforms",
-          "value": "Web"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/DeployEdge/edge-learnmore-copilot-page-summary-results",
-        "https://learn.microsoft.com/deployedge/microsoft-edge-policies"
-      ]
-    },
-    {
       "id": "MC1521604",
       "title": "(Updated) Microsoft Authenticator: Usability improvements for iOS and Android",
       "category": "stayInformed",
@@ -934,39 +1101,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1518029",
-      "title": "Microsoft Entra ID: Risk-based anti-bot verification (CAPTCHA) for SMS and voice authentication",
-      "category": "preventOrFixIssue",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-20T22:57:53.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-29T16:27:01.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の問題の予防または修正に関するお知らせ",
-      "japaneseSummary": "問題の予防または修正: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "Updated October 26, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nMicrosoft Entra ID is adding safeguards to reduce automated abuse of telephony-based authentication. SMS and voice authentication options are not being removed. Some users who use SMS or voice for first-factor sign-in may be asked to complete a risk-based anti-bot verification step (CAPTCHA) before a code is sent.\n[Rollout schedule]\n• Rollout began in mid-October 2026 and is ongoing.\n• Users may see an anti-bot verification step for first-factor telephony-based authentications.\n[Impact on your organization]\nWho is affected\n• Some users who use SMS or voice as a first-factor sign-in method\nPlatforms and services\n• Microsoft Entra ID telephony-based authentication using SMS or voice for first-factor sign-in\nWhat will happen\n• Some users might see an additional risk-based anti-bot verification step (CAPTCHA) before Microsoft sends the telephony code.\n• The experience is determined based on client behaviors, so not every user or sign-in attempt will be affected.\n• If the verification experience does not load because of restrictive network or firewall settings, affected users might not be able to complete the flow until required endpoints are allowed. Endpoint guidance is included in the linked documentation below.\n[Action required and recommendations]\n• Prepare your help desk and user communications for the possibility of an anti-bot verification step before a telephony code is sent.\n• Review the linked documentation for network-readiness guidance, including any approved endpoint or allowlist requirements.\n• Continue moving users to phishing-resistant authentication methods, such as passkeys, where possible.\nLearn more\n• Understanding telephony fraud risk for Microsoft Entra multifactor authentication - Microsoft Entra ID | Microsoft Learn\n• Risk-based anti-bot verification (CAPTCHA) for telephony-based sign-in - Microsoft Entra ID | Microsoft Learn\n• Passkeys by default and retirement of Microsoft-provided SMS and voice authentication - Microsoft Entra ID | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra ID is adding risk-based CAPTCHA verification for SMS and voice first-factor sign-ins to reduce automated abuse. Rollout began mid-October 2026. Some users may encounter this step based on behavior. Organizations should prepare help desks, review network requirements, and encourage phishing-resistant methods like passkeys."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/identity/authentication/concept-mfa-telephony-fraud",
-        "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
-        "https://learn.microsoft.com/entra/identity/authentication/concept-telephony-risk-based-captcha"
-      ]
     },
     {
       "id": "MC1529472",
@@ -1334,34 +1468,6 @@
         {
           "name": "Summary",
           "value": "On November 1, 2026, certain Canadian regions will not change clocks, affecting Microsoft 365 scheduling. Admins must update Windows, Outlook time zones, review meetings, update Teams Rooms, and keep apps current. Testing and support case submission with #Canada Time-Zone are advised."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1520901",
-      "title": "Insights Agent V2 Frontier",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-22T17:34:21.0000000+00:00",
-      "endDateTime": "2027-04-30T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-22T17:34:39.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nInsights Agent V2 is now available in Frontier\nInsights Agent V2 gives M365 admins tenant-level visibility into agent adoption. M365 admins retain control over whether user feedback is shared with agent owners. Learn more: Explore user feedback with Microsoft 365 Insights Agent\n[Rollout Schedule:]\nPublic Preview (Worldwide): Roll out is completed.\n[Impact on Your Organization:]\nIf you enable feedback sharing, agent owners can use Insights Agent to review user ratings, comments, and feedback themes for agents they own. Shared feedback is limited to your tenant, and submitter identities are not shown to agent owners. You control whether feedback is shared for all agents, selected agents, or no agents.\n[Action Required/Recommendations:]\nNo action is required by default. Feedback sharing is off (“No agents”). To enable it, go to Agents > Settings > Agent feedback sharing in the Microsoft 365 admin center and select All agents or Selected agents.\n[Compliance considerations:]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Insights Agent V2 is now available in Frontier, providing M365 admins tenant-level visibility into agent adoption and control over user feedback sharing. Feedback sharing is off by default and can be enabled in the Microsoft 365 admin center. No compliance issues identified. Public preview rollout is complete."
         }
       ],
       "officialDocumentUrls": []
@@ -1845,44 +1951,6 @@
       ]
     },
     {
-      "id": "MC1454378",
-      "title": "(Updated) Microsoft 365: The Next Generation of File & Folder Sharing",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-13T23:37:59.0000000+00:00",
-      "endDateTime": "2026-12-31T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-07T22:11:19.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated October 7, 2026: We have updated the timeline. Thank you for your patience.\n[What and why:]\nWe're introducing the third-generation Microsoft 365 sharing experience to make collaboration simpler, smarter, and more secure by default. At the center of this update is a new hero link—a single sharing link that controls access to a file or folder.\nUsers will see one consistent sharing experience whether they copy a link, share through email, or use the browser URL. The hero link consolidates sharing controls into a single link that can be updated after it has been shared, reducing the need to create and resend new links when access requirements change.\n[Rollout schedule:]\n• General Availability (Worldwide, GCC, GCC High, DoD): Rolling out early October 2026 (previously mid-September) through end of November 2026 (previously late October)\n[Impact on your organization:]\nWho is affected: All users who share or manage files and folders in Microsoft 365.\nPlatforms and services: SharePoint, OneDrive, and Microsoft 365 file-sharing experiences.\nWhat will happen:\n• Every file and folder will have a single primary sharing link, called the hero link, displayed in the sharing dialog.\n• The hero link settings determine who can access the item beyond people who are explicitly granted access.\n• Adding people directly to a file or folder remains unchanged and continues to be the simplest way to share content.\nScreenshot - Add people screen when sharing\n• By default, the hero link is set to Only people added to the file, meaning the link itself does not grant access to anyone.\nScreenshot - Share file view with hero link\n• Users can broaden access to people in the organization with the link or, where permitted by organizational policy, to anyone with the link.\n• Users can choose whether recipients can view, edit, or view without downloading, depending on available permissions.\n• Changing the audience for the hero link updates the existing link rather than creating a new one.\n• If recipients cannot open a previously shared file, the sender can expand access on the same hero link without redistributing a new URL.\n• Existing sharing links will continue to function and will appear under Other links in the sharing dialog.\n• Effective access remains the most permissive combination of direct permissions, inherited permissions, group-based permissions, and link-based permissions.\n• Users will see a tutorial experience upon opening the new share dialog for the first time.\n[Action required/Recommendations:]\nNo action is required before rollout.\nOrganizations should consider the following preparation activities:\n• Review internal sharing guidance and end-user documentation to reflect the new single-link sharing model.\n• Communicate the updated sharing experience to users who regularly collaborate across teams and organizations.\n• Evaluate site-level default sharing settings where different sharing behaviors are required.\nLearn more:\n• Walkthrough Video: https://www.youtube.com/watch?v=3RpE0KrQmcA&t=4s\n• Announcement Blog: https://techcommunity.microsoft.com/blog/onedriveblog/simple-smart-and-secure-the-next-step-in-sharing-files-in-microsoft-365/4411655\nAdmin controls\n• Administrators can configure the default audience for the hero link at the SharePoint site collection or OneDrive level by using the DefaultMainLinkScope parameter in SharePoint PowerShell.\n• Supported values are:• OnlyPeopleAdded (default)\n• Organization\n• There is currently no tenant-wide equivalent setting for the hero link audience.\n• DefaultMainLinkScope controls only the default audience and does not prevent users from broadening access when allowed by policy.\n• Hero links start with view permissions by default.\n• Existing default sharing link settings and link expiration policies continue to apply to legacy links and do not govern hero links.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "492622"
-        },
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 introduces a third-generation sharing experience with a single \"hero link\" for files and folders, simplifying access control and updates. Rolling out worldwide from October to November 2026, it affects SharePoint, OneDrive, and Microsoft 365 sharing, with no required user action before rollout."
-        },
-        {
-          "name": "Platforms",
-          "value": "Android, Desktop, iOS, Mac, Web"
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1480873",
       "title": "(Updated) Connected Platforms - Agent 365 extends observability to third-party agents",
       "category": "planForChange",
@@ -2033,34 +2101,6 @@
         {
           "name": "Summary",
           "value": "Microsoft Edge for Android will retire Citrix Mobile VPN (mVPN) integration starting mid-September 2026 due to compatibility issues. Organizations using this integration must identify affected users, assess dependencies, plan migration to alternative solutions, and communicate changes before support ends. Other Edge features remain unaffected."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1478946",
-      "title": "Microsoft 365 Apps: Cloud Update - Extended rollback support for Monthly Enterprise Channel",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-24T23:19:14.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-24T23:19:25.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nCloud Update is expanding rollback options for devices on Monthly Enterprise Channel. Administrators will be able to roll back devices to a release from two versions prior, with the latest available security updates for that release, and keep devices in the rolled-back state across subsequent releases until they are ready to resume updates. This provides additional time to investigate and resolve compatibility issues while maintaining security coverage and centralized control through the Microsoft 365 Apps admin center.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in September 2026 and expect to complete by late September 2026.\n[Impact on Your Organization:]\nThis feature gives administrators an additional recovery option for Monthly Enterprise Channel devices managed by Cloud Update. If an update causes a compatibility or operational issue, administrators can roll back affected devices to a release from two versions prior, with the latest available security updates for that release. Devices can remain on the selected version across subsequent releases until the administrator chooses to resume updates. Existing update profiles and devices will not be changed or rolled back automatically.\n[Action Required/Recommendations:]\nNo action is required before rollout. The additional rollback option will become available automatically in the Microsoft 365 Apps admin center. Administrators should review their rollback and recovery procedures, identify who is authorized to initiate a rollback, and update internal support documentation as needed. Before using the feature, assess the affected devices or groups and establish a plan to resume updates after the underlying issue is resolved.\n[Compliance considerations:]\nDoes the change include an admin control and, can it be controlled through Entra ID group membership?Yes. The feature includes or affects admin controls, policies, permissions, roles, authentication, or management settings as described in this message. Review the linked documentation or admin center controls for group-based configuration support.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Apps Cloud Update will allow Monthly Enterprise Channel devices to roll back to releases from two versions prior with security updates, maintaining that state until updates resume. Rolling out worldwide in September 2026, this feature enhances recovery options without automatic changes to devices."
         }
       ],
       "officialDocumentUrls": []
@@ -2260,73 +2300,6 @@
       ]
     },
     {
-      "id": "MC1458480",
-      "title": "(Updated) Microsoft Edge: Security Update Alerts in the Edge management service",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-21T00:42:03.0000000+00:00",
-      "endDateTime": "2026-11-30T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-17T16:37:00.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated September 17, 2026: We have updated the timeline. Thank you for your patience. [What and Why:]\nAdministrators can now choose a severity threshold and receive alerts when a new Edge update includes security fixes that meet or exceed that threshold, including zero-day fixes. This helps organizations quickly identify updates that may require attention, while avoiding unnecessary notifications for routine releases.\nThis message is associated with Microsoft 365 Roadmap ID 558435\n[Rollout schedule:]\nGeneral Availability (Worldwide): We will begin rolling out mid-October 2026 (previously mid-September) and expect to complete by end of October 2026 (previously end of September).\n[Impact on your organization:]\nNo action will be taken on behalf of the administrator. By default, the existing experience that notifies admins of all new Edge updates will remain. Admins can now choose to specify when they would like to receive new update notifications.\n[Action required / Recommendations:]\nThis rollout will happen automatically by the specified date with no admin action required before the rollout.\nFor more information, see Monitoring dashboard | Microsoft Learn",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "558435"
-        },
-        {
-          "name": "Summary",
-          "value": "Microsoft Edge management service will allow admins to set severity thresholds for security update alerts, including zero-day fixes, to reduce unnecessary notifications. The feature rolls out worldwide from mid-October to end of October 2026 automatically, with no admin action required."
-        },
-        {
-          "name": "Platforms",
-          "value": "Web"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-service-monitoring-dashboard"
-      ]
-    },
-    {
-      "id": "MC1473148",
-      "title": "Microsoft 365 Usage Reporting Updates (Microsoft Browser and Visio)",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-16T22:18:37.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-16T22:19:10.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nMicrosoft is updating several Microsoft 365 usage reports to improve reporting accuracy and streamline analytics experiences. Microsoft Browser and Visio usage reports will receive metric calculation improvements. These changes help administrators access more accurate and workload-specific analytics.\n[Rollout Schedule:]\n• Microsoft Browser usage report updates: September 21, 2026\n• Visio usage report updates: September 21, 2026\n[Impact on Your Organization:]\nWho is affected:\n• Microsoft 365 tenant administrators\n• Organizations using Microsoft Browser and Visio\n• Organizations consuming Microsoft Graph Reports API browser usage metrics\nPlatforms/Services:\n• Microsoft 365 admin center\n• Microsoft Browser reporting\n• Microsoft Edge\n• Microsoft Graph Reports API (beta)\n• Microsoft Visio\nWhat will happen:\n• Microsoft Browser reporting will include additional Microsoft 365 applications such as Microsoft 365 Copilot App, OneNote, and Outlook.\n• Microsoft Browser active-user counts may increase after September 21, 2026.\n• Microsoft Visio active-user counts may increase after September 21, 2026. Visio Desktop and Web usage classifications will be updated.\n• Historical reporting data will not be recalculated.\n[Action Required / Recommendations:]\n• Review reporting and dashboards that depend on Microsoft Browser or Visio metrics.\n• Record September 21, 2026 as a reporting baseline change date.\n• Validate any Microsoft Graph Reports API integrations.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft is updating Microsoft Browser and Visio usage reports on September 21, 2026, improving metric accuracy and including more apps. Active-user counts may rise, but historical data won't change. Administrators should review reports, note the baseline change date, and validate API integrations."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1426371",
       "title": "(Updated) Microsoft Entra: Passkeys by default and retirement of Microsoft-provided SMS and voice authentication",
       "category": "planForChange",
@@ -2449,122 +2422,6 @@
       "officialDocumentUrls": []
     },
     {
-      "id": "MC1454108",
-      "title": "(Updated) Microsoft 365 Copilot app update: Simpler Copilot access",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-13T13:35:48.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-02T17:35:09.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "Deferred feature",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "Updated August 21, 2026: We have updated the timing below for the URL redirect to ensure customers have time to take action as appropriate.\n[What and Why:]\nAs part of our ongoing efforts to simplify the Copilot experience for customers, we are beginning to roll out additional updates in the coming weeks. Like other Microsoft 365 apps, Copilot is moving to a single app experience across personal and work accounts. As part of this update, users will see clearer visual indicators in the app to help distinguish which account they are logged into, the app will adopt a simpler name and icon, and the web app URL will align more closely to Copilot. Security, compliance, privacy, and enterprise controls remain unchanged.\n[Rollout Schedule:]\n• Starting mid-August 2026, worldwide rollout begins for the mobile and web apps. Opt-in early access begins for Windows and Mac apps. The copilot.cloud.microsoft URL will also be available in Frontier for testing.\n• Starting early September 2026, standard rollout of URL redirect begins.\n• Starting mid-September 2026, worldwide rollout begins for Windows and Mac apps.\n• Starting late September 2026, deferred rollout of URL redirect begins for the web app.\n[Impact on your organization:]\nWho is affected\n• All users accessing the Microsoft 365 Copilot app on web, desktop, or mobile.\n• Applies to Microsoft 365 Copilot and Copilot Chat users.\nWhat's changing\n• Users will see updated visual cues in the app that help identify whether they are in the Microsoft Entra ID (work or school) experience or the Microsoft account (personal) experience. These include a different background color for each account type and “Work” label under the user profile in the navigation pane (available in the web and desktop apps). Note: users will continue to see existing visual cues like the green data protection shield in their Microsoft Entra ID experience.\n• The Microsoft 365 Copilot app will adopt a simpler name (\"Microsoft Copilot app\") and icon.\n• If using the web app, the browser URL will transition from m365.cloud.microsoft to copilot.cloud.microsoft, and users will be automatically redirected.\n• The Windows and Mac desktop apps will receive an updated architecture, which will support future enhancements in the app.\nAdditionally, if your organization allows users to log into the app with their Microsoft accounts (personal), the following change will be relevant:\n• Users can sign into the app with their Apple or Google credentials to access their Microsoft account (personal).\n[Action Required/Recommendations:]\nWe recommend that administrators:\n• If you would like to test the updated Windows and Mac apps before their general availability in September, you will be able to deploy the updated desktop app to a test group of devices in your organization. We will share opt-in instructions later this month when available. Note: Early access through opt-in is not available for organizations in special cloud environments. We will provide an update when early access becomes available for these environments.\n• If you applied a group policy that filters the former Microsoft Copilot app from being saved in snapshots for Recall, this policy will not automatically carry over to the new Microsoft Copilot app. Review instructions here to set up Recall filters for the new Microsoft Copilot app.\n• When available later this month, consider adding a branded footer in the Microsoft Copilot app to help users more easily recognize when they are signed in with their work or school account. The branded footer is only displayed in the Microsoft Entra ID (work or school) experience. Review MC1238432 for updated rollout timing and setup instructions for this feature.\n• Inform users that they may begin seeing updated Microsoft Copilot URL, app name, and icon beginning mid-August, 2026.\n• Review and update internal user communications, training, and help materials that reference the Microsoft 365 Copilot app name and icon or m365.cloud.microsoft URL.\nPlease note that the following experiences in the app will not change:\n• The Web URL change of the enterprise Copilot experience from m365.cloud.microsoft to copilot.cloud.microsoft remains under the *.cloud.microsoft domain continuing to inherit its security, compliance and enterprise allow-listing properties. Customers who followed recommended network configurations for Microsoft 365 Copilot do not need to make additional network changes.\n• Admins can continue to limit Microsoft account (personal) access to the Copilot app using Tenant Restrictions.\n• Users will continue to switch between their Microsoft account (personal) and Microsoft Entra ID (work or school) accounts using the account switcher in the navigation pane, like today's experience.\n• Application ID is not changing. Existing policies will continue to function. Learn more.\n• No changes to enterprise security, compliance, and government controls. Data entered into the Microsoft account (personal) experience does not flow into the Microsoft Entra ID (work or school) experience, and data entered into the Microsoft Entra ID (work or school) experience does not flow into the Microsoft account (personal) experience.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Copilot app is updating to a unified app for personal and work accounts with clearer visual cues, a simpler name and icon, and a new web URL (copilot.cloud.microsoft). Rollout begins mid-August 2026, with no changes to security, compliance, or enterprise controls."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-us/entra/external-id/tenant-restrictions-v2",
-        "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-app-admin-settings",
-        "https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-requirements",
-        "https://learn.microsoft.com/en-us/windows/client-management/manage-recall"
-      ]
-    },
-    {
-      "id": "MC1311978",
-      "title": "(Updated) Classic Outlook for Windows: User-initiated insights with Copilot",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-05-15T23:14:11.0000000+00:00",
-      "endDateTime": "2026-11-30T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-01T21:43:40.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "Updated September 1, 2026: We have updated the timeline. Thank you for your patience.\n[Introduction]\nWe're introducing User Initiated Insights in Copilot for classic Outlook for Windows, enabling users to manually select text within an email and prompt Copilot to provide contextual insights. This enhancement gives users greater control over when and how Copilot assists them, improving productivity, clarity, and decision-making directly within their workflow.\nThis message is associated with Roadmap ID 508524.\n[When this will happen:]\n• Public Preview (Worldwide): We began rolling out in early May 2026 and expect to complete by late May 2026.\n• General Availability (Worldwide): We will begin rolling out in early October 2026 (previously early September) and expect to complete by end of October 2026 (previously end of September).\n[How this affects your organization:]\nWho is affected:\n• Users with Microsoft 365 Copilot capabilities\n• Organizations using classic Outlook for Windows\nWhat will happen:\n• Users will be able to highlight text in emails and invoke Copilot to generate insights.\nScreenshot: When text is highlighted in an email, an Explain This button appears to provide additional context:\n• Functionality is built into the Outlook experience and does not require a separate add-in.\n• The feature will be on by default for eligible users.\n• Existing Microsoft 365 security, compliance, and data protection policies continue to apply.\n[What you can do to prepare:]\n• If you do not want users to access this feature, remove or restrict Copilot capabilities.\n• Verify users are running the latest version of classic Outlook for Windows.\n• Inform helpdesk and support staff about this new Copilot interaction model.\n• Communicate to users how to select text and invoke Copilot for contextual insights.\nLearn more:\n• How do I enable or disable Microsoft Copilot on MS 365 Premium | Microsoft Learn\n• Instructions to turn off Copilot | Microsoft Support\n[Compliance considerations:]\nCompliance areaExplanation\nIntroduces AI/ML capabilities interacting with customer data.The feature enables Copilot to process user-selected email content to generate insights.\nProvides a new way for users to interact with generative AI.Users can invoke Copilot directly by selecting text within emails.\nAllows users to enable or disable the feature at use time.Users control invocation by choosing when to select text and engage Copilot.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "508524"
-        },
-        {
-          "name": "Summary",
-          "value": "User-initiated insights with Copilot in classic Outlook for Windows allow users to highlight email text and prompt Copilot for contextual insights. Rolling out worldwide: Public Preview in May 2026, General Availability in October 2026. Feature is on by default for eligible users and integrates seamlessly without add-ins."
-        },
-        {
-          "name": "Platforms",
-          "value": "Desktop"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/answers/questions/5791778/how-do-i-enable-or-disable-microsoft-copilot-on-ms"
-      ]
-    },
-    {
-      "id": "MC1158329",
-      "title": "(Updated) Microsoft 365 Copilot: Updates to memory and personalization",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2025-09-23T23:06:08.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-01T16:52:13.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "Updated September 1, 2026: We have updated the timeline. Thank you for your patience.\n[Introduction:]\nWe’re updating Memory in Microsoft 365 Copilot to improve personalization and enhance the user experience. With this update, Copilot will personalize responses using chat history, helping users receive more relevant and contextual replies. We’re also introducing refreshed user controls in Copilot settings to make it easier to view and manage Saved Memory. This will be available to all Copilot Chat users.\nControl over personalization using chat history is also available, with details for users via the settings screen.\n[When this will happen:]\n• Public Preview (Frontier): Begins rolling out mid-November 2025.\n• General Availability: Begins mid-September 2026 (previously early January) and is expected to complete by late October 2026 (previously late July).\n[How this affects your organization:]\nAll users of Microsoft 365 Copilot in tenants where Memory is enabled.\nWhat will happen:\n• Copilot will use chat history to personalize responses, making interactions more tailored and helpful:\n• Users will see a redesigned Memory settings page that improves visibility and control over what Copilot remembers.\n• Existing admin and user-level Memory settings are respected. If Memory is toggled off, it will remain off.\n• No changes to admin controls or policy enforcement.\n[What you can do to prepare:]\n• Review the updated Memory settings experience with your users once available.\n• No admin action is required unless you wish to update internal documentation or training materials.\nLearn more:\n• Enhanced personalization control overview | Microsoft Graph | Microsoft Learn\n• enhancedPersonalizationSetting resource type | Microsoft Graph | Microsoft Learn\n[Compliance considerations:]\nDoes the change alter how existing customer data is processed, stored, or accessed (e.g. documents, emails, chats, etc.)?Yes. Copilot will now use chat history to personalize responses, which changes how existing customer data is processed to generate contextual replies.\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. This update enhances Copilot’s personalization model by incorporating chat history, allowing it to generate more tailored responses.\nDoes the change provide end users any new way of interacting with generative AI?Yes. Users will receive more personalized and contextual responses from Copilot based on their prior chat interactions.\nDoes the change allow a user to enable and disable the feature themselves?Yes. Users can manage what Copilot remembers through the updated Memory settings page in Copilot settings.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "503955"
-        },
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Copilot updates Memory to personalize responses using chat history, with refreshed user controls for managing Saved Memory. Public preview starts mid-November 2025; general availability begins mid-September 2026. Existing admin settings remain unchanged, and users can control personalization via updated settings."
-        },
-        {
-          "name": "Platforms",
-          "value": "Android, Desktop, iOS, Mac, Web"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/graph/api/resources/enhancedpersonalizationsetting?view=graph-rest-beta",
-        "https://learn.microsoft.com/graph/control-enhanced-personalization-privacy"
-      ]
-    },
-    {
       "id": "MC1462922",
       "title": "Admin app retiring in Teams, Outlook and Microsoft365.com",
       "category": "planForChange",
@@ -2592,67 +2449,6 @@
       ],
       "officialDocumentUrls": [
         "https://learn.microsoft.com/en-gb/microsoft-365/copilot/copilot-ai-admin-agent"
-      ]
-    },
-    {
-      "id": "MC1462460",
-      "title": "Microsoft Entra: Domain update for My Account and identity self-service experiences",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-26T22:27:48.0000000+00:00",
-      "endDateTime": "2026-12-24T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-26T22:28:01.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "[What and why]\nWe're updating the domain used for Microsoft Entra identity and access management self-service experiences. As part of this change, myaccount.microsoft.com will move to myaccount.cloud.microsoft. Experiences currently hosted on separate domains will also be consolidated under the myaccount.cloud.microsoft domain.\nThe following experiences are included in this update:\n• myaccount.microsoft.com\n• myapps.microsoft.com\n• myaccess.microsoft.com\n• mystaff.microsoft.com\nThis change provides a more consistent and unified access point for identity and access management self-service experiences while supporting ongoing improvements to our service infrastructure.\n[Rollout schedule]\n• General Availability (Worldwide): Beginning in late November 2026 and expected to complete in late November 2026\n[Impact on your organization]\nWho is affected\n• Users who access Microsoft Entra self-service identity and access management experiences\n• Administrators who manage network, proxy, firewall, or endpoint allowlists\nPlatforms and services\n• Microsoft Entra\n• Web\nWhat will happen\nFor users\n• No action is required.\n• Users accessing supported experiences will be automatically redirected to the new domain.\n• Core functionality and existing workflows will remain unchanged.\n• Over time, self-service identity and access management experiences will be available through a unified domain experience.\nFor administrators\n• Most organizations are not expected to require configuration changes.\n• Organizations that manage network, proxy, firewall, or endpoint allowlists should verify that required cloud.microsoft domains are accessible.\n• Failure to allow required domains may result in users being unable to access these experiences after the rollout.\n[Action required and recommendations]\nRecommended actions for administrators\nBefore rollout begins:\n• Review network, proxy, firewall, and endpoint policies that restrict access to Microsoft services.\n• Verify that *.cloud.microsoft is included in required allowlists where applicable.\n• Confirm that access to myaccount.cloud.microsoft is not blocked within your environment.\n• Review internal documentation or user guidance that references the existing URLs and update as needed.\nNo action is required for users.\nLearn more\n• Unified cloud.microsoft domain for Microsoft 365 apps | Microsoft 365 for enterprise | Microsoft 365 | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra is updating its self-service identity management domain from myaccount.microsoft.com to myaccount.cloud.microsoft, consolidating related sites for a unified experience. The change rolls out worldwide in late November 2026. Users need no action; administrators should ensure *.cloud.microsoft domains are allowed in network policies."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365/enterprise/cloud-microsoft-domain?view=o365-worldwide"
-      ]
-    },
-    {
-      "id": "MC1454386",
-      "title": "Simplified access to Copilot Chat on the Microsoft 365 Copilot mobile app",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-14T00:01:16.0000000+00:00",
-      "endDateTime": "2026-11-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-26T21:42:47.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nWe’re simplifying access to Copilot Chat in\nthe Microsoft 365 Copilot mobile app (iOS and Android). With this update, two\nlegacy mobile-only controls will no longer restrict Copilot Chat access in the\nmobile app: the Intune policy \"com.microsoft.office.officemobile.BingChatEnterprise.IsAllowed\" and Privacy\ncontrol \"Analyze content\".\nThis change helps provide a more consistent\nCopilot Chat experience across mobile, web, and desktop for users who are\nalready allowed to access Copilot Chat.\n[Rollout Schedule:]\nGeneral Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out on mid-August 2026 and expect to complete by late September 2026.\n[Impact on your organization:]\nThe following controls will no longer\nrestrict Copilot Chat access in the Microsoft 365 Copilot mobile app:\n• The Intune policy “com.microsoft.office.officemobile.BingChatEnterprise.IsAllowed”.\n• The “Analyze content” privacy control.\nWith this, affected users will regain\naccess to Copilot Chat in the Microsoft 365 Copilot mobile app, consistent with\ntheir access on web and desktop apps. This change is on by default. No action\nis required from users.\n[Action Required/Recommendations:]\nNo admin action is required for this\nchange.\nYou may want to:\n• Review whether your organization currently relies on the Intune\napp configuration key\ncom.microsoft.office.officemobile.BingChatEnterprise.IsAllowed or the “Analyze\ncontent” privacy control to restrict Copilot Chat on the Microsoft 365\nCopilot mobile app. Review the updated Learn article to learn more about\nthese controls.\n• Inform your helpdesk or support teams so they can respond to\nquestions from users who regain access to Copilot Chat on the Microsoft\n365 Copilot mobile app.\n• Update internal documentation that references these controls as\na way to restrict Copilot Chat access on mobile.\n• If your organization needs to restrict Copilot Chat on the\nMicrosoft 365 Copilot mobile app, review available administrative options,\nincluding using Integrated Apps settings to block Copilot across web,\ndesktop, and mobile, or blocking the Microsoft 365 Copilot mobile app to\nrestrict mobile access.\nDocumentation links:\nManage Microsoft 365\nCopilot Chat | Microsoft Learn",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Access to Copilot Chat on the Microsoft 365 Copilot mobile app will be simplified by removing restrictions from the Intune policy and \"Analyze content\" privacy control. This change, rolling out August to September 2026, requires no admin action but may affect organizational controls and documentation."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-us/copilot/manage"
       ]
     },
     {
@@ -2724,37 +2520,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1449170",
-      "title": "Microsoft Edge: Retirement of default unload event support",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-08-06T22:47:52.0000000+00:00",
-      "endDateTime": "2026-12-01T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-06T22:48:08.0000000+00:00",
-      "actionRequiredByDateTime": "2026-09-05T07:00:00.0000000+00:00",
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年9月5日 です。",
-      "bodyText": "If your websites or applications do not use unload event handlers (unload), the impact described below does not apply and no action is required.\n[What and why]\nMicrosoft Edge is changing the default behavior of the web platform unload event as part of the ongoing retirement of unload event handlers.\nToday, unload event handlers are allowed by default. As this change rolls out, pages will no longer run unload event handlers unless the site explicitly permits them through Permissions Policy. Organizations should work with application owners to migrate their applications to modern lifecycle events and APIs designed for these scenarios.\nThe unload event is not a reliable way to save data, perform cleanup operations, or indicate that a user session has ended because browsers and operating systems can suspend or terminate pages without firing it. It can also prevent pages from using the back/forward cache, which may affect navigation performance.\n[Rollout schedule]\n• Worldwide, GCC, GCC High, DoD: Beginning in early September 2026 and expected to complete in October 2026\n[Impact on your organization]\nWho is affected\nOrganizations may be affected if internal websites, public websites, or third-party web applications that users depend on use unload event handlers to provide required functionality.\nUsers are affected only when a website or application depends on unload event handlers and does not provide an alternative implementation.\nPlatforms and services\n• Microsoft Edge\n• Websites and web applications opened in Microsoft Edge\n• WebView2-based applications\n• Managed Microsoft Edge environments\nWhat will happen\nWebsites and applications that rely on unload event handlers may experience functional changes when the handlers no longer run by default.\nCommon scenarios include applications that use unload handlers to:\n• Save user data\n• Release resources\n• Send analytics or telemetry\n• Notify services that a session has ended\nOrganizations can temporarily preserve the current behavior while applications are updated by enabling the ForcePermissionPolicyUnloadDefaultEnabled Microsoft Edge policy. This policy is intended only as a migration aid while application owners update affected applications. A website can still apply a more restrictive Permissions Policy configuration.\n[Action required and recommendations]\nComplete the following actions by September 6,2026:\n• Identify internal and business-critical web applications that register unload event handlers, including handlers introduced through third-party libraries.\n• Validate application behavior without relying on unload event handlers.\n• Use Microsoft Edge DevTools to identify pages that are blocked from using the back/forward cache because of unload listeners.\n• Migrate data-saving scenarios to the visibilitychange event and use transitions to the hidden state as the final reliable opportunity to preserve application state.\n• Use the pagehide event when code must respond to navigation away from a page while remaining compatible with the back/forward cache.\n• Update internal development standards, support documentation, and testing guidance.\n• Notify application owners, support teams, and affected users of any application-specific changes.\nIf an application cannot be updated before rollout completion, site owners can temporarily enable unload support through Permissions Policy. Administrators can also use the ForcePermissionPolicyUnloadDefaultEnabled Microsoft Edge policy to retain the previous default behavior while migration work is completed. These controls are intended to provide migration time and should not be considered permanent solutions. A website can still apply a more restrictive Permissions Policy configuration.\nLearn more\n• ForcePermissionPolicyUnloadDefaultEnabled | Microsoft Edge | Microsoft Learn\n• Document: visibilitychange event | Mozilla\n• Window: pagehide event | Mozilla\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Edge will stop running unload event handlers by default starting September 2026, requiring sites to explicitly permit them via Permissions Policy. Organizations should migrate to modern lifecycle events like visibilitychange and pagehide, update applications, and use provided policies temporarily during transition."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/deployedge/microsoft-edge-policies/forcepermissionpolicyunloaddefaultenabled"
-      ]
     },
     {
       "id": "MC1325414",
@@ -2846,34 +2611,6 @@
         {
           "name": "Summary",
           "value": "Microsoft Entra ID is retiring Custom Controls in Conditional Access by May 2027, replacing them with External MFA for standardized third-party MFA integration. Administrators must migrate policies by September 2026, updating Conditional Access to use External MFA to ensure continued support and security."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1282571",
-      "title": "Copilot entry point changes in Excel",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-04-16T21:20:17.0000000+00:00",
-      "endDateTime": "2026-12-01T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-04-16T21:20:23.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Feature update",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[Introduction]\nWe’re updating how users access Copilot in Excel to provide a clearer, more consistent, and more intuitive experience across Microsoft 365 apps. These changes consolidate multiple Copilot entry points into a single, predictable location and establish Excel Edit Mode in the right-side chat pane as the primary Copilot interface. This update improves discoverability, simplifies user workflows, and aligns the Excel Copilot experience with other Microsoft 365 applications.\n[When this will happen:]\n• General Availability (Worldwide): Rollout begins in late April 2026 and is expected to complete by early June 2026.\n• General Availability (GCC, GCC High, and DoD): Rollout begins in early October 2026 and is expected to complete by late October 2026.\n[How this affects your organization:]\nWho is affected:\n• All users of Microsoft 365 apps for Excel on Windows, macOS, and the web with Copilot enabled.\n• A Microsoft 365 Copilot (Premium) license is required to use this feature.\nWhat will happen:\n• Some Copilot entry points that appear when selecting a cell or opening the right-click menu will be removed.\n• A single, consolidated Copilot entry point will appear in a consistent corner location within Excel.\nScreenshot: Updated Excel entry point:\n• The Excel Agent in the right-side chat pane becomes the primary interface for Copilot prompts and responses.\n• Copilot availability, licensing, and existing admin policies remain unchanged.\n• The feature is on by default for users who already have Copilot access.\n[What you can do to prepare:]\nNo action is required.\nYou may optionally:\n• Inform users about the updated Copilot entry points and chat-based experience in Excel.\n• Update internal documentation or training materials if you reference specific Copilot buttons or menus.\n• Notify helpdesk teams to prepare for user questions during rollout.\n[Compliance considerations:]\nCompliance area\nExplanation\nDoes the change provide end users a new way of interacting with generative AI?\nUsers will primarily interact with Copilot through the right-side chat pane instead of multiple in-context entry points within Excel.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Excel's Copilot entry points are being consolidated into a single, consistent location with the right-side chat pane as the primary interface. Rollout starts late April 2026 (worldwide) and October 2026 (GCC). No action is required; the feature remains on by default for licensed users."
         }
       ],
       "officialDocumentUrls": []
