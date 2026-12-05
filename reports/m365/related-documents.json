@@ -22942,14 +22942,14 @@
             "452e70125350147d6b1083ca1d01b5459fb69dc7f181448d538785d7231f930d"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-05T02:30:55.689405+00:00",
+          "checkedAt": "2026-12-05T11:06:10.643198+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/extensibility/work-iq/api-overview",
               "title": "Work IQ API の概要",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-05T02:31:03.938376+00:00",
-              "bodySha256": "1e4a50822ac825900174ddc00e53cff6d78ed3ad729cc44dc49c3ac1f42ed04d",
+              "checkedAt": "2026-12-05T11:06:12.953942+00:00",
+              "bodySha256": "66fc1aefdac3c4788af06f30ebb65ee038bd186978c9729cbffb05aa5c14894d",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
@@ -22972,8 +22972,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Work IQ API overview\r\n\r\nThe Work IQ API enables developers to build agentic and AI-powered applications that securely reason over Microsoft 365 data while preserving existing permissions, compliance, and governance controls.\r\n\r\nWork IQ provides multiple protocols to interact with agents - Agent-to-Agent (A2A), Model Context Protocol (MCP), and REST - so you can choose the protocol that best fits your application or agent architecture.\r\n\r\nBy accessing or using the Microsoft Work IQ APIs, you're agreeing to the [Microsoft Work IQ APIs Terms of Use](/en-us/legal/work-iq-apis/terms-of-use?context=/microsoft-365/copilot/extensibility/context).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq/api-overview",
-                "bodySha256": "9997d54eddff6dde657aaf6a38d21f80bd98b00bb0d449c8da11efc2189728ba",
-                "reviewedAt": "2026-11-05T02:31:03.938430+00:00"
+                "bodySha256": "2a71f06dd89d3e4845f1ad4e76065c3c1c164d2d4a8b6bad9fcc9b92c0c9f9ba",
+                "reviewedAt": "2026-12-05T11:06:12.953996+00:00"
               }
             }
           ],
@@ -23000,7 +23000,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-05T02:31:03.938437+00:00"
+          "nextAttemptAt": "2027-01-04T11:06:12.954002+00:00"
         }
       }
     },
@@ -23009,14 +23009,14 @@
         "49b67adcce417ef53828bd4106ea57a654b821ea0dda311d9e39969feffe0a52"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-05T02:31:04.085864+00:00",
+      "checkedAt": "2026-12-05T11:06:13.229183+00:00",
       "documents": [
         {
-          "url": "https://learn.microsoft.com/ja-jp/viva/learning/manage-ai-skills-navigator",
-          "title": "AI スキル ナビゲーターの管理",
+          "url": "https://learn.microsoft.com/ja-jp/viva/learning/learning-agent-overview",
+          "title": "ラーニング エージェントの概要",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-05T02:31:09.403739+00:00",
-          "bodySha256": "bf573032f33edebc76a7b13928dcb73ebe8fccd62708b20318c3e8e802ae2ce3",
+          "checkedAt": "2026-12-05T11:06:20.307880+00:00",
+          "bodySha256": "cc7ab3d85cf4f58efdca29eb601eb9684043fcf0027adeed360d78cb07e815e2",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -23044,10 +23044,10 @@
             "coverage": 0.75,
             "platforms": [],
             "score": 0.95,
-            "articleExcerpt": "## Overview\r\n\r\nAI Skills Navigator brings Microsoft's curated AI and Copilot learning content into Learning Agent. Learners can discover Microsoft Learn courses, videos, skilling sessions, and credentials alongside your organization's learning content.\r\n\r\nAI Skills Navigator is enabled by default when you set up Learning Agent. Administrators can choose whether credentials and Microsoft YouTube videos appear, or turn off AI Skills Navigator for the organization.\r\n\r\nThis article explains how to manage these settings.\r\n\r\n",
-            "canonicalArticle": "https://learn.microsoft.com/en-us/viva/learning/manage-ai-skills-navigator",
-            "bodySha256": "b1e7922fc56ce3ff5863ce930b72c4497bf597d18c531bad46b4074bae030923",
-            "reviewedAt": "2026-11-05T02:31:09.403808+00:00"
+            "articleExcerpt": "## Introduction\r\n\r\nLearning Agent is an AI-powered learning experience in Microsoft Copilot that helps learners build skills in the flow of work. Users can discover role specific Copilot and AI learning recommendations and skill based learning from enterprise content that helps to build skills that matter. The experiences make learning more timely, practical, and easier to apply, helping organizations turn everyday work into continuous skill building.\r\n\r\nAI Skills Navigator (Preview) brings Microsoft AI skilling content into Learning Agent, including learning paths, skilling sessions, credentials, and curated content that help users explore AI and Copilot learning opportunities in one place.\r\n\r\nLearning Agent provides wide range of experiences designed to support AI skilling and workforce transformation at scale. Users can discover personalized recommendations, learn through real tasks with in-context guidance, and practice important workplace conversations through AI-powered role play. They can also take assessments to understand strengths and gaps, follow structured learning plans tailored to their goals, and receive targeted microlearning based on relevant content and work context. The experiences are personalized through role information, skills signals, and task inferencing, helping surface learning that is more relevant to the user’s work. Together, these capabilities help organizations build AI fluency, support role-based upskilling, and make skill development a more natural part of the daily work.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/viva/learning/learning-agent-overview",
+            "bodySha256": "4706317c5e8fad5fc18043a3c136e9869b822cf829583cafcebb1e1cf6cc917a",
+            "reviewedAt": "2026-12-05T11:06:20.307918+00:00"
           }
         }
       ],
@@ -23059,7 +23059,7 @@
       "errors": [],
       "candidates": [
         {
-          "url": "https://learn.microsoft.com/viva/learning/manage-ai-skills-navigator",
+          "url": "https://learn.microsoft.com/viva/learning/learning-agent-overview",
           "source": "automatic_learn_search",
           "decision": "adopted",
           "score": 0.95
@@ -23067,11 +23067,12 @@
       ],
       "searchEvidenceKey": "search:Microsoft copilot ai skills agent",
       "searchedQueries": [
-        "Microsoft copilot ai skills agent"
+        "Microsoft copilot ai skills agent",
+        "copilot ai skills agent"
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-05T02:31:09.403815+00:00",
+      "nextAttemptAt": "2027-01-04T11:06:20.307925+00:00",
       "variants": {}
     },
     "MC1536057": {
@@ -23102,45 +23103,45 @@
         "1e6502effddf834a38b5b0e5ae248a7f751cb613e8c0c2de1c32685df9669cb5"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-05T02:31:11.272898+00:00",
+      "checkedAt": "2026-12-05T11:06:20.552834+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-phone-providers",
-          "title": "SMS および音声認証用のテレフォニー プロバイダーを選択する",
+          "title": "SMS と音声による認証用に任意のテレフォニー プロバイダーを選択する",
           "locale": "ja-jp",
-          "checkedAt": "2026-10-22T00:43:47.101706+00:00",
-          "bodySha256": "83ec253a56a82222dde9352b5982fb64c74264fbaf8d0ad1dfaf4bf39c850adc",
+          "checkedAt": "2026-11-21T10:09:32.516185+00:00",
+          "bodySha256": "31b6366c0bd6da5b8cb703c995680f9f0459e21387e8ada75d8c806ba669afaf",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-phone-providers",
-            "bodySha256": "026ac67e0d0c2c322a42a2bade197511c496d906c7edee06ddcd7e17a54e462c",
-            "reviewedAt": "2026-11-05T02:31:14.140432+00:00"
+            "bodySha256": "b01205ecbb2c08d7c5c0f8066dd171625e9abeb4dea31651a9e2b5fd13d354f6",
+            "reviewedAt": "2026-12-05T11:06:21.987579+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-sms-voice-retirement",
           "title": "既定でのパスキーと、Microsoftが提供する SMS および音声認証の廃止",
           "locale": "ja-jp",
-          "checkedAt": "2026-10-22T00:43:51.140481+00:00",
-          "bodySha256": "065e40588dae2ff7ec7f6dd578d03180d34e4c6e384f459b3bc2d7385849e5b9",
+          "checkedAt": "2026-11-21T10:09:34.946962+00:00",
+          "bodySha256": "b8bd0b958b2a8b3ad716062fd0e731dc97a05fe84a2b17762a45bbe186102c9b",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
-            "bodySha256": "d7df995ad5f4b8f334445ecea4cfc66a0301c17a0d165e62701b75933b44b658",
-            "reviewedAt": "2026-11-05T02:31:15.325558+00:00"
+            "bodySha256": "510db97ebdaef81a37ac0ddbd8c7933f96f3d8e2d10f9bf848b989a0b3567fe4",
+            "reviewedAt": "2026-12-05T11:06:21.989335+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-sspr-howitworks",
           "title": "しくみ: Microsoft Entra のセルフサービス パスワード リセット",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-05T02:31:18.274803+00:00",
+          "checkedAt": "2026-12-05T11:06:25.219279+00:00",
           "bodySha256": "448816d98fdecffd3a20a2e114a1d33bf1a1e40c3095c255bbd579bc999dbaae",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -23175,8 +23176,8 @@
             "score": 1.0,
             "articleExcerpt": "## Authentication methods\r\n\r\nWhen a user is enabled for SSPR, they must register at least one authentication method. We highly recommend that you choose two or more authentication methods so that your users have more flexibility in case they're unable to access one method when they need it. For more information, see [What are authentication methods?](overview-authentication).\r\n\r\nThe following authentication methods are available for SSPR:\r\n\r\n- [Microsoft Authenticator push notifications](concept-authentication-authenticator-app#mfa-via-notifications-through-mobile-app)\r\n- [Hardware OATH tokens (preview)](concept-authentication-oath-tokens#hardware-oath-tokens-preview)\r\n- [Software OATH tokens](concept-authentication-oath-tokens#software-oath-tokens)\r\n- [Short Message Service (SMS) sign-in](howto-authentication-sms-signin)\r\n- [Voice call](concept-authentication-phone-options)\r\n- Email OTP\r\n\r\nUsers can only reset their password if they register an authentication method that the administrator has enabled.\r\n\r\nWarning\r\n\r\nAccounts assigned Azure *administrator* roles are required to use methods as defined in the section [Administrator reset policy differences](concept-sspr-policy#administrator-reset-policy-differences).\r\n\r\n![Screenshot of the Authentication methods policy for Microsoft Entra ID.](media/concept-sspr-howitworks/authentication-methods.png)\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sspr-howitworks",
-            "bodySha256": "b525ede002a51f75da3209a990959199dff4f6e0c9a97c5b2c2f331efacf9491",
-            "reviewedAt": "2026-11-05T02:31:18.274884+00:00"
+            "bodySha256": "a3bb475577f9bc46c0408fce6431820066d993f2b4b3dcd9af6264ea9d95885b",
+            "reviewedAt": "2026-12-05T11:06:25.219372+00:00"
           }
         }
       ],
@@ -23214,7 +23215,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-05T02:31:18.274891+00:00",
+      "nextAttemptAt": "2027-01-04T11:06:25.219380+00:00",
       "variants": {}
     },
     "MC1542066": {
@@ -24901,11 +24902,11 @@
   },
   "audit": {
     "uniqueMessages": 185,
-    "snapshotOccurrences": 4684,
-    "snapshots": 55,
+    "snapshotOccurrences": 4773,
+    "snapshots": 56,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-02T00:53:13+00:00",
-    "checkedAt": "2026-12-04T22:08:54.254182+00:00",
+    "checkedAt": "2026-12-05T11:06:25.602631+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 69,
@@ -24920,7 +24921,7 @@
     },
     "latestTotal": 89,
     "pendingAttempts": 0,
-    "processedThisRun": 0,
+    "processedThisRun": 3,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 166,
