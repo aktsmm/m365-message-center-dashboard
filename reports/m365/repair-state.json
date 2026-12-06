@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-05T21:56:38.4811454+00:00",
+  "observedAt": "2026-12-06T03:19:50.9564343+00:00",
   "snapshotGeneratedAt": "2026-12-03T21:33:56.8616962+00:00",
   "summary": {
     "status": "current",
     "reason": ""
   },
   "translations": {
-    "current": 89,
     "total": 89,
+    "current": 89,
     "pending": 0
   },
   "attempts": {
@@ -24,8 +24,8 @@
     }
   },
   "action": {
+    "status": "not_needed",
     "lane": null,
-    "workflow": null,
-    "status": "not_needed"
+    "workflow": null
   }
 }
