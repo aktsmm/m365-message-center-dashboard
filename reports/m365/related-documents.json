@@ -19651,10 +19651,10 @@
     },
     "MC1480873": {
       "sourceHashes": [
-        "05b479feafd2c32ae28c921e69254393e67b1eef38da87b7b7d5a929fce80422"
+        "d0e43f12219ffa74c556d266d727f5303bdcc8284639c69c5f0c24d5d0ebfe85"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:16:01.012652+00:00",
+      "checkedAt": "2026-12-07T03:33:23.453544+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/third-party-agent-observability",
@@ -19689,7 +19689,7 @@
             "articleExcerpt": "# Third-party agent observability with Microsoft Agent 365 (Frontier)\r\n\r\nImportant\r\n\r\n- This is a preview feature.\r\n- Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so that customers can get early access and provide feedback.\r\n\r\nImportant\r\n\r\nThis feature is part of [Frontier preview program](https://adoption.microsoft.com/copilot/frontier-program/). Frontier connects you directly with Microsoft’s latest AI innovations. Frontier previews are subject to the existing preview terms of your customer agreements. As these features are still in development, their availability and capabilities may change over time.\r\n\r\nAfter you connect a supported third-party platform and synchronize its agents into the Microsoft 365 agent registry, Microsoft Agent 365 can collect available activity telemetry and present it in a common monitoring experience.\r\n\r\nUse this capability to:\r\n\r\n- View third-party agents alongside Microsoft agents.\r\n- Review sessions and executions.\r\n- Investigate exceptions and runtime behavior.\r\n- Analyze operational trends.\r\n- Review available tool and execution activity.\r\n\r\nFor platform-specific permissions and telemetry setup, see the relevant [Connected platforms](connected-platforms) configuration guide.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/third-party-agent-observability",
             "bodySha256": "a108dc73227d69e596a885fe72d7de99625db8d11854af837b958a7d8fd5f945",
-            "reviewedAt": "2026-11-16T02:16:01.018570+00:00"
+            "reviewedAt": "2026-12-07T03:33:26.101542+00:00"
           }
         },
         {
@@ -19725,7 +19725,7 @@
             "articleExcerpt": "# Connected platforms in Microsoft Agent 365\r\n\r\nUse the **Connected platforms** page to connect supported third-party agent platforms to Microsoft Agent 365. After you create a connection, Agent 365 can discover supported agents and add them to the Microsoft 365 agent registry. Synchronization, management, and observability capabilities vary by platform.\r\n\r\nSetting up a connection is a shared task:\r\n\r\n- The **Agent 365 AI administrator** creates and manages the connection in the Microsoft 365 admin center.\r\n- The **platform administrator** creates the source-platform credentials, grants the required permissions, and enables platform-side telemetry when applicable.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms",
             "bodySha256": "81cb1c091ea2b9b85dfbc346781b11f228c33fa4593857b33568ff897ebcefb3",
-            "reviewedAt": "2026-11-16T02:16:01.021353+00:00"
+            "reviewedAt": "2026-12-07T03:33:27.263268+00:00"
           }
         }
       ],
@@ -19755,7 +19755,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:16:01.021363+00:00",
+      "nextAttemptAt": "2027-01-06T03:33:27.263281+00:00",
       "variants": {
         "5192d82c459ac8056e5f46f35b0857f0c0c3b3da496c733bcec54379d5ffac31": {
           "sourceHashes": [
@@ -19864,6 +19864,114 @@
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
           "nextAttemptAt": "2026-12-15T19:56:06.683610+00:00"
+        },
+        "05b479feafd2c32ae28c921e69254393e67b1eef38da87b7b7d5a929fce80422": {
+          "sourceHashes": [
+            "05b479feafd2c32ae28c921e69254393e67b1eef38da87b7b7d5a929fce80422"
+          ],
+          "status": "verified",
+          "checkedAt": "2026-11-16T02:16:01.012652+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/third-party-agent-observability",
+              "title": "Microsoft Agent 365 (Frontier)によるサードパーティエージェントの可観測性",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-15T19:56:03.142145+00:00",
+              "bodySha256": "f2d5553e295be85c99fbd8fbad6017d287884acbc0ce45db8e1f8751dcb6f69d",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "reviewed_candidate",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "agent365",
+                "matchedTerms": [
+                  "connected",
+                  "observability",
+                  "party",
+                  "platforms",
+                  "third"
+                ],
+                "requiredFeatureTerms": [
+                  "connected",
+                  "extends",
+                  "observability",
+                  "party",
+                  "platforms",
+                  "third"
+                ],
+                "coverage": 0.833,
+                "platforms": [],
+                "score": 1.033,
+                "articleExcerpt": "# Third-party agent observability with Microsoft Agent 365 (Frontier)\r\n\r\nImportant\r\n\r\n- This is a preview feature.\r\n- Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so that customers can get early access and provide feedback.\r\n\r\nImportant\r\n\r\nThis feature is part of [Frontier preview program](https://adoption.microsoft.com/copilot/frontier-program/). Frontier connects you directly with Microsoft’s latest AI innovations. Frontier previews are subject to the existing preview terms of your customer agreements. As these features are still in development, their availability and capabilities may change over time.\r\n\r\nAfter you connect a supported third-party platform and synchronize its agents into the Microsoft 365 agent registry, Microsoft Agent 365 can collect available activity telemetry and present it in a common monitoring experience.\r\n\r\nUse this capability to:\r\n\r\n- View third-party agents alongside Microsoft agents.\r\n- Review sessions and executions.\r\n- Investigate exceptions and runtime behavior.\r\n- Analyze operational trends.\r\n- Review available tool and execution activity.\r\n\r\nFor platform-specific permissions and telemetry setup, see the relevant [Connected platforms](connected-platforms) configuration guide.\r\n\r\n",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/third-party-agent-observability",
+                "bodySha256": "a108dc73227d69e596a885fe72d7de99625db8d11854af837b958a7d8fd5f945",
+                "reviewedAt": "2026-11-16T02:16:01.018570+00:00"
+              }
+            },
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/connected-platforms",
+              "title": "Microsoft Agent 365における接続プラットフォーム",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-15T19:56:06.683534+00:00",
+              "bodySha256": "b3aabd65a5eef075822169a5f0367d80a8ff691164580f033af56d47faf1932a",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "automatic_learn_search",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "agent365",
+                "matchedTerms": [
+                  "connected",
+                  "observability",
+                  "party",
+                  "platforms",
+                  "third"
+                ],
+                "requiredFeatureTerms": [
+                  "connected",
+                  "extends",
+                  "observability",
+                  "party",
+                  "platforms",
+                  "third"
+                ],
+                "coverage": 0.833,
+                "platforms": [],
+                "score": 1.033,
+                "articleExcerpt": "# Connected platforms in Microsoft Agent 365\r\n\r\nUse the **Connected platforms** page to connect supported third-party agent platforms to Microsoft Agent 365. After you create a connection, Agent 365 can discover supported agents and add them to the Microsoft 365 agent registry. Synchronization, management, and observability capabilities vary by platform.\r\n\r\nSetting up a connection is a shared task:\r\n\r\n- The **Agent 365 AI administrator** creates and manages the connection in the Microsoft 365 admin center.\r\n- The **platform administrator** creates the source-platform credentials, grants the required permissions, and enables platform-side telemetry when applicable.\r\n\r\n",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms",
+                "bodySha256": "81cb1c091ea2b9b85dfbc346781b11f228c33fa4593857b33568ff897ebcefb3",
+                "reviewedAt": "2026-11-16T02:16:01.021353+00:00"
+              }
+            }
+          ],
+          "reviewHash": "b53bb51cb707b6386836e9b02b2d1d51c48a1bc03a61b908c19c7626232355ee",
+          "query": "Microsoft agent connected platforms agents observability",
+          "explicitUrls": [],
+          "searchProvider": "Microsoft Learn public MCP",
+          "researchVersion": 4,
+          "errors": [],
+          "candidates": [
+            {
+              "url": "https://learn.microsoft.com/microsoft-agent-365/admin/third-party-agent-observability",
+              "source": "reviewed_candidate",
+              "decision": "adopted",
+              "score": 1.033
+            },
+            {
+              "url": "https://learn.microsoft.com/microsoft-agent-365/admin/connected-platforms",
+              "source": "automatic_learn_search",
+              "decision": "adopted",
+              "score": 1.033
+            }
+          ],
+          "searchEvidenceKey": "search:Microsoft agent connected platforms agents observability",
+          "searchedQueries": [
+            "Microsoft agent connected platforms agents observability"
+          ],
+          "searchSucceeded": true,
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2026-12-16T02:16:01.021363+00:00"
         }
       }
     },
@@ -24902,11 +25010,11 @@
   },
   "audit": {
     "uniqueMessages": 185,
-    "snapshotOccurrences": 4773,
-    "snapshots": 56,
+    "snapshotOccurrences": 4860,
+    "snapshots": 57,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-02T00:53:13+00:00",
-    "checkedAt": "2026-12-07T01:39:49.990270+00:00",
+    "checkedAt": "2026-12-07T03:33:27.715169+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 69,
@@ -24915,18 +25023,18 @@
     },
     "latestCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 27,
+      "no_verified_document": 26,
       "not_researched": 0,
       "verified": 62
     },
-    "latestTotal": 89,
+    "latestTotal": 88,
     "pendingAttempts": 0,
-    "processedThisRun": 8,
+    "processedThisRun": 1,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 166,
       "not_researched": 0,
-      "verified": 228
+      "verified": 229
     },
     "retrievalErrors": 0,
     "coverage": "complete",
