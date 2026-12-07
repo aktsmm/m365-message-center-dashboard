@@ -12,6 +12,8 @@ param(
     [long]$RetrySkippedRunId = 0,
     [ValidateRange(2, 168)][int]$CooldownHours = 3,
     [ValidateRange(0, 60)][int]$RetryDelaySeconds = 10,
+    [string]$LiveUrl,
+    [string]$LiveSnapshotJson,
     [switch]$Apply
 )
 
@@ -59,12 +61,33 @@ $plan = [ordered]@{
     snapshotGeneratedAt = $document.meta.generatedAt
     summary = @{ status = $summaryStatus; reason = $validation.reason }
     translations = @{ total = @($document.messages).Count; current = $currentCount; pending = @($document.messages).Count - $currentCount }
+    live = @{ status = 'unchecked' }
     attempts = $previous.attempts
     action = @{ status = 'not_needed'; lane = $null; workflow = $null }
 }
-$lane = if ($summaryStatus -ne 'current') { 'core' } elseif ($plan.translations.pending -gt 0) { 'translations' } else { $null }
+# The published site can lag the repository (e.g. a Pages deploy failed after the data was saved).
+# Compare the embedded snapshot time and translated-fact count; unknown never triggers a repair.
+$liveState = @{ status = 'unchecked' }
+if ($LiveUrl -or $LiveSnapshotJson) {
+    try {
+        $liveHtml = if ($LiveSnapshotJson) { [IO.File]::ReadAllText($LiveSnapshotJson) } else {
+            (Invoke-WebRequest -Uri $LiveUrl -UseBasicParsing -TimeoutSec 30).Content
+        }
+        $liveTime = [regex]::Match($liveHtml, '"generatedAt"\s*:\s*"([^"]+)"').Groups[1].Value
+        $liveFacts = [regex]::Matches($liveHtml, '"japaneseFacts"').Count
+        if (-not $liveTime) { throw 'The live page does not embed a snapshot time.' }
+        $repoFacts = @($translations.Values | Where-Object { (Get-M365ContentProperty $_ 'japaneseFacts') }).Count
+        $same = ([DateTimeOffset]$liveTime).UtcDateTime -eq ([DateTimeOffset]$document.meta.generatedAt).UtcDateTime
+        $stale = (-not $same) -or ($liveFacts -lt $repoFacts)
+        $liveState = @{ status = if ($stale) { 'stale' } else { 'current' }; liveSnapshot = $liveTime; liveFacts = $liveFacts; repoFacts = $repoFacts }
+    } catch {
+        $liveState = @{ status = 'unknown'; reason = 'The live site could not be read; no repair is requested.' }
+    }
+}
+$plan.live = $liveState
+$lane = if ($summaryStatus -ne 'current') { 'core' } elseif ($plan.translations.pending -gt 0) { 'translations' } elseif ($liveState.status -eq 'stale') { 'publish' } else { $null }
 if ($lane) {
-    $workflow = if ($lane -eq 'core') { 'm365-weekly-insights.lock.yml' } else { 'm365-weekly-translations.lock.yml' }
+    $workflow = switch ($lane) { 'core' { 'm365-weekly-insights.lock.yml' } 'publish' { 'm365-related-documents.yml' } default { 'm365-weekly-translations.lock.yml' } }
     $plan.action = @{ status = 'planned'; lane = $lane; workflow = $workflow }
     $attempt = $plan.attempts[$lane]
     if ($attempt -and $attempt.status -ne 'dispatch_failed' -and ($ReferenceTime - [DateTimeOffset]$attempt.requestedAt).TotalHours -lt $CooldownHours) {
