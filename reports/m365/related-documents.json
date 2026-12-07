@@ -25014,7 +25014,7 @@
     "snapshots": 57,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-02T00:53:13+00:00",
-    "checkedAt": "2026-12-07T03:33:27.715169+00:00",
+    "checkedAt": "2026-12-07T03:43:52.196744+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 69,
@@ -25029,7 +25029,7 @@
     },
     "latestTotal": 88,
     "pendingAttempts": 0,
-    "processedThisRun": 1,
+    "processedThisRun": 0,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 166,
