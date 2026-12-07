@@ -2908,7 +2908,7 @@
             "f404f7d9f67fb290cc33acff4bf2d488d472b4a44c4019a325954ea4dd6e2912"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-03T21:36:17.881232+00:00",
+          "checkedAt": "2026-12-07T01:39:46.163431+00:00",
           "documents": [],
           "reviewHash": "fc0da954ca44c21670ac464acbd8c2d76e1acf2d79db77724856bcbeb53d6081",
           "query": "Microsoft entra passkey fido2 authentication policy properties",
@@ -2929,7 +2929,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-06T21:36:17.887733+00:00"
+          "nextAttemptAt": "2026-12-10T01:39:46.168541+00:00"
         },
         "3710612508f97bcd2a2ff008293e25a325b95580315608eadca1c1526c40e1a7": {
           "sourceHashes": [
@@ -4786,7 +4786,7 @@
             "6065bb8c7ed90c3fb4b83def3293c1d04b1be5b00da69df5455432c0bcffddf8"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-03T21:36:21.459333+00:00",
+          "checkedAt": "2026-12-07T01:39:49.612723+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4807,14 +4807,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-06T21:36:21.465255+00:00"
+          "nextAttemptAt": "2026-12-10T01:39:49.617520+00:00"
         },
         "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea": {
           "sourceHashes": [
             "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-03T21:36:18.178041+00:00",
+          "checkedAt": "2026-12-07T01:39:46.413334+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4835,7 +4835,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-06T21:36:21.169396+00:00"
+          "nextAttemptAt": "2026-12-10T01:39:49.370726+00:00"
         }
       }
     },
@@ -14925,7 +14925,7 @@
         "9ca6b2f3c41d29762e6fed2f1d708f86d93be57af7a675a1502d7d4fd4953110"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T21:35:29.939281+00:00",
+      "checkedAt": "2026-12-07T01:39:38.561841+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft folder sharing",
@@ -14940,7 +14940,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T21:35:29.946625+00:00",
+      "nextAttemptAt": "2026-12-10T01:39:38.566624+00:00",
       "variants": {
         "f27bd5b768c844d60549ffc39319426ec9b1c41a4dfa971d5116a7dcb1050653": {
           "sourceHashes": [
@@ -22174,7 +22174,7 @@
         "4540bca4b5789cc72af196998777333fda4df445d6be9f582ad5a819f3d29237"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T21:35:35.655585+00:00",
+      "checkedAt": "2026-12-07T01:39:38.812711+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft insights agent",
@@ -22195,7 +22195,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T21:35:35.661013+00:00",
+      "nextAttemptAt": "2026-12-10T01:39:38.817112+00:00",
       "variants": {
         "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69": {
           "sourceHashes": [
@@ -24631,7 +24631,7 @@
         "683bc9c27e8eae608b865349a41ca80a1690e68f705d8372f33d1448e1ce5a71"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T21:35:41.602956+00:00",
+      "checkedAt": "2026-12-07T01:39:39.135225+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center email copilot license",
@@ -24648,7 +24648,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T21:35:46.519376+00:00",
+      "nextAttemptAt": "2026-12-10T01:39:43.963414+00:00",
       "variants": {}
     },
     "MC1575960": {
@@ -24656,7 +24656,7 @@
         "8dfb163d241981558d89a8149b3d60eb953174348352d338d26d267686dd2e5e"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T21:35:46.806080+00:00",
+      "checkedAt": "2026-12-07T01:39:44.206408+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft analytics search",
@@ -24671,7 +24671,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T21:35:48.311128+00:00",
+      "nextAttemptAt": "2026-12-10T01:39:45.674728+00:00",
       "variants": {}
     },
     "MC1574656": {
@@ -24809,7 +24809,7 @@
         "c2cb1654b6b560f81d6559f5c554f87b0346d55aaaadc5547d613fc5e1fe803c"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-03T21:36:09.930615+00:00",
+      "checkedAt": "2026-12-07T01:39:45.917653+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft esignature recipient groups",
@@ -24824,7 +24824,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-06T21:36:09.936205+00:00",
+      "nextAttemptAt": "2026-12-10T01:39:45.921991+00:00",
       "variants": {}
     },
     "MC1574657": {
@@ -24906,7 +24906,7 @@
     "snapshots": 56,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-02T00:53:13+00:00",
-    "checkedAt": "2026-12-06T22:05:37.660466+00:00",
+    "checkedAt": "2026-12-07T01:39:49.990270+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 69,
@@ -24920,8 +24920,8 @@
       "verified": 62
     },
     "latestTotal": 89,
-    "pendingAttempts": 8,
-    "processedThisRun": 100,
+    "pendingAttempts": 0,
+    "processedThisRun": 8,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 166,
@@ -24929,7 +24929,7 @@
       "verified": 228
     },
     "retrievalErrors": 0,
-    "coverage": "partial",
+    "coverage": "complete",
     "researchVersion": 4
   }
 }
