@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "47207901168",
-    "generatedAt": "2026-12-03T21:33:56.8616962+00:00",
+    "runId": "47742975022",
+    "generatedAt": "2026-12-07T03:31:55.8105459+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 89,
+    "total": 88,
     "majorChanges": 28,
     "highSeverity": 2,
     "actionRequired": 12,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 9
+    "updatedLast7Days": 10
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 50
+      "count": 49
     },
     {
       "name": "Microsoft Entra",
@@ -29,6 +29,35 @@
     }
   ],
   "messages": [
+    {
+      "id": "MC1480873",
+      "title": "(Updated) Connected Platforms - Agent 365 extends observability to third-party agents",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-09-28T15:58:16.0000000+00:00",
+      "endDateTime": "2027-05-03T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-03T22:20:41.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "Updated December 3, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why:]\nMicrosoft will roll out third-party agent observability in Microsoft Agent 365 to tenants. This lets you monitor the agents you sync from Amazon Bedrock, Google Vertex AI, and Anthropic Claude through Connected platforms in the same place as your Microsoft agents.\nAdministrators can see runs, sessions, tool calls, and exceptions on each agent’s Activity tab. The result: a more consistent way to understand agent usage and investigate issues across supported platforms without treating every environment as a separate monitoring exercise.\n[Rollout Schedule:]\nPublic Preview (Worldwide): We will begin rolling out early December 2026 (previously late October) and expect to complete early December 2026 (previously late October).\nGeneral Availability (Worldwide): We will begin rolling out March 2027 (previously late November 2026) and expect to complete March 2027 (previously late November 2026).\n[Impact on Your Organization:]\nWho is affected\n• Administrators using Microsoft Agent 365 and Connected platforms\n• Organizations synchronizing agents from Amazon Bedrock Classic, Amazon Bedrock AgentCore, Google Vertex AI, or Anthropic Claude Managed Agents (preview)\nPlatforms/Services\n• Microsoft Agent 365\n• Connected platforms\n• Amazon Bedrock Classic\n• Amazon Bedrock AgentCore\n• Google Vertex AI\n• Anthropic Claude Managed Agents (preview)\nWhat will happen\n• Agent 365 can collect observability data from supported third-party agent platforms.\n• Collected activity appears on each synchronized agent's Activity tab.\n• Runs, sessions, tool calls, and exceptions are mapped to the Agent 365 observability model.\n• Existing connections continue syncing agents as they do today.\n• Collection remains disabled for existing connections until an administrator enables it.\n• A new Collect agent observability data setting is available when creating or editing a supported connection.\n• The setting is enabled by default for new connections.\n• Agent 365 reads activity using existing connection credentials and does not execute agents.\n• Third-party providers may charge for tracing, storage, logging, or query services.\n• The Users metric is unavailable for synchronized third-party agents because Microsoft Entra identities are not provided by supported platforms.\n[Action Required/Recommendations:]\n• No action is required for existing connections.\n• Enable Collect agent observability data on existing connections if observability is desired.\n• Validate source platform permissions and telemetry configuration.\n• Clear the Collect agent observability data option during setup if collection is not desired for a new connection.\nPlatform Requirements\n• Amazon Bedrock Classic: Enable trace capture to Amazon S3 and grant read access to the activity bucket.\n• Amazon Bedrock AgentCore: Enable CloudWatch Transaction Search and grant access to query CloudWatch log groups.\n• Google Vertex AI: Assign required BigQuery, Monitoring, and Cloud Trace roles; enable APIs; enable telemetry collection and Trace Analytics BigQuery export.\n• Anthropic Claude Managed Agents (preview): No additional setup required.\n[Compliance considerations:]\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. The feature uses AI/ML or agent capabilities with Microsoft 365 content, prompts, or service data as described in this message.\nDoes the change introduce or significantly modify any capability that enables users to automate workflows through AI or bot agents?Yes. The feature introduces or updates agent-related AI capabilities as described in this message.\nDoes the change include an admin control and, can it be controlled through Entra ID group membership?Yes. The feature includes or affects admin controls, policies, permissions, roles, authentication, or management settings as described in this message. Review the linked documentation or admin center controls for group-based configuration support.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, enabling unified monitoring of runs, sessions, tool calls, and exceptions. Rollout begins December 2026 (preview) and March 2027 (general availability), with admin controls and platform-specific setup required."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
     {
       "id": "MC1538999",
       "title": "(Updated) Microsoft 365 Copilot: Copilot connectors in Work IQ APIs",
@@ -370,36 +399,6 @@
       ]
     },
     {
-      "id": "MC1478957",
-      "title": "(Updated) Microsoft 365 profile card: View dotted-line managers in the organization panel",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-24T23:36:27.0000000+00:00",
-      "endDateTime": "2026-12-04T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-24T17:20:28.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Feature update",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated November 24, 2026: We have decided not to move forward with this change at this time. We apologize for any inconvenience.\n[What and why]\nThe dotted-line manager feature announced in MC1478957 has been postponed indefinitely. We are prioritizing improvements to the profile experience in Microsoft 365 Copilot and do not have a revised rollout date to share.\n[When this will happen]\nThe previously communicated October 2026 rollout timeline no longer applies. We will update this Message Center post when we have further information about future availability.\n[How this affects your organization]\nYour organization should not plan on availability of this feature based on the earlier announcement. We recognize that the previous timeline caused confusion and led some customers to spend time investigating why dotted-line manager information was not appearing. We apologize for the inconvenience.\n[What you need to do to prepare]\nNo action is required to prepare for this postponed rollout. Please update any internal rollout plans or communications that reference the previous timeline.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "The dotted-line manager feature in Microsoft 365 profile cards has been postponed indefinitely, with no new rollout date. Organizations should not expect this feature soon and need to update any related plans or communications accordingly. No preparation is required at this time."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1530595",
       "title": "(Updated) Microsoft Copilot Feedback UX update",
       "category": "stayInformed",
@@ -738,7 +737,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584123Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584125Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-03T21:34:01.4584126Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.6912655Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.6912658Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.691266Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1949,35 +1948,6 @@
         "https://learn.microsoft.com/microsoft-365/admin/manage/configure-release-options",
         "https://learn.microsoft.com/microsoft-365/admin/manage/targeted-release-retirement"
       ]
-    },
-    {
-      "id": "MC1480873",
-      "title": "(Updated) Connected Platforms - Agent 365 extends observability to third-party agents",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-28T15:58:16.0000000+00:00",
-      "endDateTime": "2026-12-31T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-06T19:56:23.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated October 6, 2026: We have updated the timeline and content. Thank you for your patience.\n[What and Why:]\nMicrosoft will roll out third-party agent observability in Microsoft Agent 365 to tenants. This lets you monitor the agents you sync from Amazon Bedrock, Google Vertex AI, and Anthropic Claude through Connected platforms in the same place as your Microsoft agents.\nAdministrators can see runs, sessions, tool calls, and exceptions on each agent’s Activity tab. The result: a more consistent way to understand agent usage and investigate issues across supported platforms without treating every environment as a separate monitoring exercise.\n[Rollout Schedule:]\nPublic Preview (Worldwide): We will begin rolling out on late October 2026 (previously late September) and expect to complete by late October 2026 (previously late September).\nGeneral Availability (Worldwide): We will begin rolling out late November 2026 (previously late October) and expect to complete by late November 2026.\n[Impact on Your Organization:]\nWho is affected\n• Administrators using Microsoft Agent 365 and Connected platforms\n• Organizations synchronizing agents from Amazon Bedrock Classic, Amazon Bedrock AgentCore, Google Vertex AI, or Anthropic Claude Managed Agents (preview)\nPlatforms/Services\n• Microsoft Agent 365\n• Connected platforms\n• Amazon Bedrock Classic\n• Amazon Bedrock AgentCore\n• Google Vertex AI\n• Anthropic Claude Managed Agents (preview)\nWhat will happen\n• Agent 365 can collect observability data from supported third-party agent platforms.\n• Collected activity appears on each synchronized agent's Activity tab.\n• Runs, sessions, tool calls, and exceptions are mapped to the Agent 365 observability model.\n• Existing connections continue syncing agents as they do today.\n• Collection remains disabled for existing connections until an administrator enables it.\n• A new Collect agent observability data setting is available when creating or editing a supported connection.\n• The setting is enabled by default for new connections.\n• Agent 365 reads activity using existing connection credentials and does not execute agents.\n• Third-party providers may charge for tracing, storage, logging, or query services.\n• The Users metric is unavailable for synchronized third-party agents because Microsoft Entra identities are not provided by supported platforms.\n[Action Required/Recommendations:]\n• No action is required for existing connections.\n• Enable Collect agent observability data on existing connections if observability is desired.\n• Validate source platform permissions and telemetry configuration.\n• Clear the Collect agent observability data option during setup if collection is not desired for a new connection.\nPlatform Requirements\n• Amazon Bedrock Classic: Enable trace capture to Amazon S3 and grant read access to the activity bucket.\n• Amazon Bedrock AgentCore: Enable CloudWatch Transaction Search and grant access to query CloudWatch log groups.\n• Google Vertex AI: Assign required BigQuery, Monitoring, and Cloud Trace roles; enable APIs; enable telemetry collection and Trace Analytics BigQuery export.\n• Anthropic Claude Managed Agents (preview): No additional setup required.\n[Compliance considerations:]\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. The feature uses AI/ML or agent capabilities with Microsoft 365 content, prompts, or service data as described in this message.\nDoes the change introduce or significantly modify any capability that enables users to automate workflows through AI or bot agents?Yes. The feature introduces or updates agent-related AI capabilities as described in this message.\nDoes the change include an admin control and, can it be controlled through Entra ID group membership?Yes. The feature includes or affects admin controls, policies, permissions, roles, authentication, or management settings as described in this message. Review the linked documentation or admin center controls for group-based configuration support.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Agent 365 will support observability for third-party agents from Amazon Bedrock, Google Vertex AI, and Anthropic Claude, enabling unified monitoring of runs, sessions, and exceptions. Rollout begins late October 2026 with admin controls for enabling data collection and platform-specific setup requirements."
-        }
-      ],
-      "officialDocumentUrls": []
     },
     {
       "id": "MC1485054",
