@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:37:21.4034679+00:00",
+  "generatedAt": "2026-12-07T03:42:02.7841199+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
   "headline": "Entra SMS/音声認証の2027年2月退職とSSPR移行、Targeted Release廃止が最優先",
   "executiveSummary": "今週の主要論点は認証基盤とリリース管理です。(1) Microsoft提供のSMS/音声認証は2027年2月1日から退職開始(MC1528000)。SSPRでも利用不可となり、各テナントへの展開後50日で移行期間が終了します(MC1536049)。(2) Targeted Releaseは2027年1月に廃止され、Frontier/Standard/Deferredへ移行します(MC1490899)。統合されたリリース設定画面も展開中です(MC1556082)。(3) Office LTSC 2021は2026年10月13日にサポート終了済みで、更新が必要です(MC1509797)。(4) Entraでは既定ユーザーがエージェントブループリントを作成可能になる変更が11月から展開(MC1506733)。Seamless SSOのKerberosチャネルバインディング強化はTLS検査環境に影響する可能性があります(MC1574657)。(5) カナダのタイムゾーン変更により、Outlook/Exchangeの既存予定は自動移行されません(MC1526468)。なおMy Account等のドメイン変更は展開が一時停止中です(MC1462460)。抜粋に含まれない展開時期・要件は不明として扱い、推測していません。",
@@ -1295,22 +1295,6 @@
       "validatedAt": "2026-11-12T23:46:49.5811831+00:00"
     },
     {
-      "id": "MC1480873",
-      "japaneseTitle": "Agent 365 がサードパーティ製エージェントの可観測性に対応",
-      "japaneseFacts": {
-        "change": "Agent 365 が Bedrock、Vertex AI、Claude の同期済みエージェントの可観測性データを収集し Activity タブに表示します。",
-        "impact": "Agent 365 と Connected platforms を使う管理者、および対象プラットフォームからエージェントを同期する組織です。",
-        "timing": "パブリックプレビューは2026年10月下旬、一般提供は2026年11月下旬に展開されます。",
-        "action": "既存接続への対応は不要です。収集を使う場合は既存接続で設定を有効化します(以降の記載は切り詰め)。"
-      },
-      "japaneseDetailedSummary": "Microsoft Agent 365 に、Connected platforms 経由で同期した Amazon Bedrock、Google Vertex AI、Anthropic Claude のエージェントの可観測性機能が追加されます。管理者は各エージェントの Activity タブで実行、セッション、ツール呼び出し、例外を確認できます。タイムライン更新により、パブリックプレビューは 2026年10月下旬、一般提供は 2026年11月下旬の開始予定です。既存接続では管理者が有効化するまで収集は無効です。新規接続では「Collect agent observability data」設定が既定で有効です。既存の接続資格情報で活動を読み取り、エージェントは実行しません。サードパーティ側でトレース、保存、ログ、クエリの料金が発生する可能性があります。Users メトリックは利用できません。推奨アクションの全文は切り詰められています。",
-      "japaneseBodyTranslation": "2026年10月6日更新:タイムラインと内容を更新しました。\n【内容と理由】Microsoft は Microsoft Agent 365 のサードパーティ製エージェント可観測性をテナントに展開します。Connected platforms 経由で同期した Amazon Bedrock、Google Vertex AI、Anthropic Claude のエージェントを、Microsoft のエージェントと同じ場所で監視できます。管理者は各エージェントの Activity タブで実行、セッション、ツール呼び出し、例外を確認できます。\n【展開スケジュール】パブリックプレビュー(全世界):2026年10月下旬に開始(従来は9月下旬)、10月下旬に完了予定(従来は9月下旬)。一般提供(全世界):2026年11月下旬に開始(従来は10月下旬)、11月下旬に完了予定。\n【組織への影響】対象:Microsoft Agent 365 と Connected platforms を使う管理者、Amazon Bedrock Classic、Amazon Bedrock AgentCore、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)からエージェントを同期している組織。\n動作:Agent 365 が対応サードパーティ製プラットフォームから可観測性データを収集可能になり、同期済みエージェントの Activity タブに表示されます。実行、セッション、ツール呼び出し、例外は Agent 365 の可観測性モデルにマッピングされます。既存接続は従来どおり同期を続け、管理者が有効化するまで収集は無効のままです。接続の作成・編集時に新しい「Collect agent observability data」設定が使え、新規接続では既定で有効です。Agent 365 は既存の接続資格情報で活動を読み取り、エージェントは実行しません。サードパーティ事業者がトレース、ストレージ、ログ、クエリで課金する場合があります。対応プラットフォームは Microsoft Entra ID を提供しないため、Users メトリックは利用できません。\n【必要な対応/推奨事項】既存接続に対する対応は不要です。既存の接続で Collect agent observability data を有効化...(以降は原文が切り詰められています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "c805b3fa3d3ed5d255944f4f8c654e93024d4c1a9d11a51c97a70cda84201c2b",
-      "validatedAt": "2026-10-23T11:54:13.7764688+00:00"
-    },
-    {
       "id": "MC1481309",
       "japaneseTitle": "Entra IDサインインにCSP追加、外部スクリプト注入をブロック",
       "japaneseFacts": {
@@ -2045,9 +2029,25 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
+    },
+    {
+      "id": "MC1480873",
+      "japaneseTitle": "Agent 365がサードパーティ製エージェントの可観測性に対応",
+      "japaneseFacts": {
+        "change": "Agent 365の接続プラットフォーム経由で同期したAmazon Bedrock、Google Vertex AI、Anthropic Claudeのエージェントの実行、セッション、ツール呼び出し、例外をActivityタブで確認できます。",
+        "impact": "Agent 365と接続プラットフォームを使う管理者、および対象プラットフォームからエージェントを同期している組織が対象です。",
+        "timing": "パブリックプレビューは2026年12月上旬(従来は10月下旬)、一般提供は2027年3月(従来は2026年11月下旬)に展開します。",
+        "action": "既存接続では対応不要です。収集を使う場合は既存接続で「Collect agent observability data」を有効化します。以降の推奨事項は原文に記載なし。"
+      },
+      "japaneseDetailedSummary": "2026年12月3日にスケジュールが更新されました。Microsoft Agent 365が、接続プラットフォームで同期したAmazon Bedrock(Classic/AgentCore)、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)のエージェントについて、実行、セッション、ツール呼び出し、例外をActivityタブに表示できるようになります。既存接続は従来どおり同期を続けますが、可観測性データの収集は管理者が有効化するまで無効です。新規接続では新設の「Collect agent observability data」設定が既定で有効です。Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。サードパーティ側でトレース、保存、ログ、クエリの料金が発生する場合があります。Entra IDが提供されないため、同期されたエージェントではUsersメトリックは利用できません。展開はパブリックプレビューが2026年12月上旬、一般提供が2027年3月です。既存接続では対応不要です。",
+      "japaneseBodyTranslation": "2026年12月3日更新:タイムラインを更新しました。ご理解に感謝します。\n[内容と理由]\nMicrosoftは、Microsoft Agent 365でのサードパーティ製エージェントの可観測性をテナントに展開します。接続プラットフォーム経由でAmazon Bedrock、Google Vertex AI、Anthropic Claudeから同期したエージェントを、Microsoftのエージェントと同じ場所で監視できます。管理者は各エージェントのActivityタブで実行、セッション、ツール呼び出し、例外を確認できます。\n[展開スケジュール]\nパブリックプレビュー(全世界):2026年12月上旬に展開開始(従来は10月下旬)、同月上旬に完了予定(従来は10月下旬)。\n一般提供(全世界):2027年3月に展開開始(従来は2026年11月下旬)、同月に完了予定。\n[組織への影響]\n対象:Microsoft Agent 365と接続プラットフォームを使う管理者。Amazon Bedrock Classic、Amazon Bedrock AgentCore、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)からエージェントを同期している組織。\n動作:\n• Agent 365が対応するサードパーティ製プラットフォームから可観測性データを収集できます。\n• 収集したアクティビティは同期済みエージェントのActivityタブに表示されます。\n• 実行、セッション、ツール呼び出し、例外はAgent 365の可観測性モデルにマッピングされます。\n• 既存の接続は従来どおりエージェントを同期します。\n• 既存接続では管理者が有効化するまで収集は無効のままです。\n• 対応する接続の作成・編集時に新しい「Collect agent observability data」設定が利用できます。\n• 新規接続では既定で有効です。\n• Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。\n• サードパーティプロバイダーがトレース、保存、ログ、クエリに課金する場合があります。\n• 対応プラットフォームはMicrosoft Entra IDを提供しないため、同期されたサードパーティ製エージェントではUsersメトリックは利用できません。\n[必要な対応/推奨事項]\n• 既存接続では対応不要です。\n• 既存の接続で「Collect agent observability data」を有効化...(原文はここで途切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "f5136f45c6776c4c2694aba4535192c5392befae57242435877686ed26ae1ec9",
+      "validatedAt": "2026-12-07T03:42:02.7768381+00:00"
     }
   ],
-  "summarySourceHash": "ae95c6782b58aec9187ac5a58b2804400bbb522f366764801975725bd051d532",
   "summaryGeneratedAt": "2026-12-07T03:37:21.1674813+00:00",
+  "summarySourceHash": "ae95c6782b58aec9187ac5a58b2804400bbb522f366764801975725bd051d532",
   "sourceAgentRunId": "47743096053"
 }
