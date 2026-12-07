@@ -121,6 +121,23 @@ try {
     if ($healthy.action.status -ne 'not_needed' -or $healthy.translations.pending) {
         throw 'Healthy content must not dispatch more agent work.'
     }
+    $liveFile = Join-Path $temporary 'live.html'
+    $stamp = $document.meta.generatedAt
+    $factsMarks = ($insights.messageTranslations | ConvertTo-Json -Depth 6 -Compress)
+    [IO.File]::WriteAllText($liveFile, "{""generatedAt"":""$stamp""} $factsMarks")
+    $current = & $repair @later -LiveSnapshotJson $liveFile | ConvertFrom-Json
+    if ($current.live.status -ne 'current' -or $current.action.status -ne 'not_needed') {
+        throw 'A live site that matches the repository must not trigger a publish repair.'
+    }
+    [IO.File]::WriteAllText($liveFile, '{"generatedAt":"2020-01-01T00:00:00+00:00"} ')
+    $lagging = & $repair @later -LiveSnapshotJson $liveFile | ConvertFrom-Json
+    if ($lagging.live.status -ne 'stale' -or $lagging.action.lane -ne 'publish' -or $lagging.action.workflow -ne 'm365-related-documents.yml') {
+        throw 'A live site older than the repository must plan a Pages-only publish repair.'
+    }
+    $unreadable = & $repair @later -LiveSnapshotJson (Join-Path $temporary 'missing.html') | ConvertFrom-Json
+    if ($unreadable.live.status -ne 'unknown' -or $unreadable.action.status -ne 'not_needed') {
+        throw 'An unreadable live site must never trigger a repair.'
+    }
     $accepted = Join-Path $temporary 'accepted.json'
     Copy-Item -LiteralPath $messagesPath -Destination $accepted
     Assert-M365SnapshotCurrent -AcceptedJson $accepted -CurrentJson $messagesPath

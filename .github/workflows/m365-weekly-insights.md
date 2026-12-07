@@ -167,7 +167,19 @@ safe-outputs:
             include-hidden-files: true
 
         - name: Deploy Pages site
+          id: first_deployment
+          continue-on-error: true
+          uses: actions/deploy-pages@v5
+
+        # Pages sometimes fails on a transient GitHub API error; one delayed retry clears it.
+        - name: Wait before the Pages deploy retry
+          if: steps.first_deployment.outcome == 'failure'
+          shell: bash
+          run: sleep 60
+
+        - name: Retry Pages deploy
           id: deployment
+          if: steps.first_deployment.outcome == 'failure'
           uses: actions/deploy-pages@v5
 ---
 

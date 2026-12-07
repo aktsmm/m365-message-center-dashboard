@@ -32,7 +32,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RETRY_SKIPPED_RUN_ID: ${{ inputs.retry_skipped_run_id }}
         run: |
-          $parameters = @{ Repository = $env:GITHUB_REPOSITORY; Apply = $true; TrustedAutomationApproved = $true }
+          $owner, $repo = $env:GITHUB_REPOSITORY -split '/'
+          $parameters = @{ Repository = $env:GITHUB_REPOSITORY; Apply = $true; TrustedAutomationApproved = $true
+            LiveUrl = "https://$owner.github.io/$repo/?repair=$env:GITHUB_RUN_ID" }
           if ($env:RETRY_SKIPPED_RUN_ID) {
             if ($env:RETRY_SKIPPED_RUN_ID -notmatch '^\d+$') { throw 'Invalid skipped run ID.' }
             $parameters.RetrySkippedRunId = [long]$env:RETRY_SKIPPED_RUN_ID
