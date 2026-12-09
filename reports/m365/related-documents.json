@@ -23331,13 +23331,13 @@
         "1366c9a23127ac467864457e5236720bf759a2326fff09c951e01870bcf94e9a"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-09T01:46:10.193801+00:00",
+      "checkedAt": "2026-12-09T15:23:22.966849+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/import/import-orgdata",
           "title": ".csv ファイルを使用して組織データをインポートして管理する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-09T01:46:17.002300+00:00",
+          "checkedAt": "2026-12-09T15:23:28.212249+00:00",
           "bodySha256": "eab78cd4f2c54a1c6aeec35ac1daff112a0b03d4829c07a4e93496d2f11552ef",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -23346,14 +23346,14 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/org-data-service/import/import-orgdata",
             "bodySha256": "034618fb782de87f7af5830422903862266e9e4db95979ac424fab1afa97b12d",
-            "reviewedAt": "2026-11-09T01:46:17.002383+00:00"
+            "reviewedAt": "2026-12-09T15:23:28.212315+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/org-data-service/organizational-data",
           "title": "Microsoft 365 組織データ サービスの概要",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-09T01:46:21.179847+00:00",
+          "checkedAt": "2026-12-09T15:23:33.427876+00:00",
           "bodySha256": "1486c2c25745153a82859f5540ef90d008bd881376bb14bc3762c89367610a44",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -23362,15 +23362,15 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/org-data-service/organizational-data",
             "bodySha256": "01d2397112676fdc3f0bb338a3bb22c95bd51645edfc6eb06e18b972ec13fa2d",
-            "reviewedAt": "2026-11-09T01:46:21.179891+00:00"
+            "reviewedAt": "2026-12-09T15:23:33.427915+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/manage/workforce-insights-agent",
           "title": "Workforce Insights エージェント",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-09T01:46:26.282729+00:00",
-          "bodySha256": "6e0ef285427dd61aa60a3816d18b0e9c7e956e26aa6ae796f2d1e1f712291131",
+          "checkedAt": "2026-12-09T15:23:38.226067+00:00",
+          "bodySha256": "a60efa57646a0f17d82e55d51beb3507ef4071ad924fbe7c621da8222e330693",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -23393,8 +23393,8 @@
             "score": 0.95,
             "articleExcerpt": "# Workforce Insights agent\r\n\r\nImportant\r\n\r\nThe Workforce Insights agent is in the Microsoft Frontier program and subject to change. For more information, see [Get started with the Microsoft Frontier program](/en-us/microsoft-365/admin/manage/get-started-frontier).\r\n\r\nThe Workforce Insights agent helps organizational leaders and their specified delegates:\r\n\r\n- Understand organization composition and landscape of users of key attributes within their organizations.\r\n- Perform and summarize guidance and best practices for workforce planning based on skills.\r\n- Identify skills and suggest improvements to organizational structure.\r\n- Find team members in your organization and filter by attributes such as level, location, title, etc.\r\n\r\nThe Workforce Insights agent uses information from:\r\n\r\n- [Organizational Data](/en-us/viva/organizational-data)\r\n    - Organizational data describes the users in your organization.\r\n- Custom attributes sent to Workforce Insights\r\n- [People Skills data](people-skills-overview)\r\n\r\nImportant\r\n\r\nYou can only search for information that's available to you about your team. Responses are based on your role, and policies set by your admin and organization.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/workforce-insights-agent",
-            "bodySha256": "cce2a80a7e87b1d9ea2c4deb0e09f00f5be7c6178fa585611f9d39f2cdbb2276",
-            "reviewedAt": "2026-11-09T01:46:26.282862+00:00"
+            "bodySha256": "eed3d8c1c7a0781698083077e52c6fd5b822528d3d2b506dee5ec094eec03ac2",
+            "reviewedAt": "2026-12-09T15:23:38.226169+00:00"
           }
         }
       ],
@@ -23428,12 +23428,11 @@
       ],
       "searchEvidenceKey": "search:Microsoft copilot custom organizational data insights",
       "searchedQueries": [
-        "Microsoft copilot custom organizational data insights",
-        "copilot custom organizational data insights"
+        "Microsoft copilot custom organizational data insights"
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-09T01:46:26.282870+00:00",
+      "nextAttemptAt": "2027-01-08T15:23:38.226177+00:00",
       "variants": {}
     },
     "MC1546411": {
@@ -25014,7 +25013,7 @@
     "snapshots": 57,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-02T00:53:13+00:00",
-    "checkedAt": "2026-12-09T00:56:19.946681+00:00",
+    "checkedAt": "2026-12-09T15:23:38.530681+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 69,
@@ -25029,7 +25028,7 @@
     },
     "latestTotal": 88,
     "pendingAttempts": 0,
-    "processedThisRun": 12,
+    "processedThisRun": 1,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 166,
