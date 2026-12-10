@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "47742975022",
-    "generatedAt": "2026-12-07T03:31:55.8105459+00:00",
+    "runId": "48524904238",
+    "generatedAt": "2026-12-10T10:26:18.8030474+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 88,
-    "majorChanges": 28,
+    "total": 89,
+    "majorChanges": 27,
     "highSeverity": 2,
     "actionRequired": 12,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 10
+    "updatedLast7Days": 9
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 49
+      "count": 51
     },
     {
       "name": "Microsoft Entra",
@@ -25,10 +25,219 @@
     },
     {
       "name": "Microsoft 365 Copilot Chat",
-      "count": 13
+      "count": 12
     }
   ],
   "messages": [
+    {
+      "id": "MC1585918",
+      "title": "Updated All settings experience for Copilot settings",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-09T23:27:58.0000000+00:00",
+      "endDateTime": "2027-01-09T23:27:58.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-09T23:28:06.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "Feature update"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nThe View all page in Copilot settings in the Microsoft 365 admin center is being renamed All settings and updated to make settings easier to find and manage. Admins will see these changes:\nRenamed tab: The View all tab is now All settings.\nExperience filters: New filters at the top of the page narrow the list to settings for Chat, Cowork, Code, or Autopilot. Each filter shows how many settings apply to that experience.\nCategories: Each setting is assigned to one of five categories, shown in a new Category column and available as filters:\n• User and data access: Who can access Copilot capabilities and which data Copilot can use.\n• User experiences: How users discover, interact with, and give feedback on Copilot.\n• Automation and extensibility: Agents, agent orchestration, package uploads, and automated actions.\n• AI providers and models: Which AI providers and models are available to users.\n• Other: Links to settings managed in other admin centers, and settings that don't fit the other categories.\nUpdated Applies to column: The Applies to column lists the specific Copilot experiences each setting affects, instead of a general Microsoft Copilot label.\nSearch: A search box makes it faster to find a specific setting.\nExisting setting configurations aren't affected. This update only changes how settings are organized and displayed. No admin action is required.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out on late November 2026 and expect to complete by late November 2026.\nGeneral Availability (GCC): We will begin rolling out on late November 2026 and expect to complete by mid December 2026.\nGeneral Availability (GCC High): We will begin rolling out on late November 2026 and expect to complete by mid December 2026.\n[Impact on Your Organization:]\nAdmins who manage Copilot settings in the Microsoft 365 admin center will find the full list of settings on the All settings tab, which replaces the View all tab. Settings can be filtered by Copilot experience (Chat, Cowork, Code, or Autopilot) and by category. The Applies to column shows the specific experiences each setting affects.\nThis change affects only how settings are organized and displayed. Existing setting configurations, defaults, and user experiences in Copilot are not affected.\n[Action Required/Recommendations:]\nNo action is required. Admins may want to:\n• Review the All settings tab in Copilot > Settings to become familiar with the new filters and categories.\n• Share the change with the teams that manage Copilot settings.\n• Update any internal documentation or training materials that refer to the View all tab.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "The Copilot settings page in Microsoft 365 admin center is renamed to \"All settings\" with new filters for Chat, Cowork, Code, and Autopilot, plus five categorized setting groups. The Applies to column now specifies affected experiences. Existing settings remain unchanged; no admin action is required."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1585913",
+      "title": "Reminder: Deprecation for Manifest V2 (MV2) browser extensions support in Microsoft Edge",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-09T23:21:24.0000000+00:00",
+      "endDateTime": "2027-01-09T23:21:24.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-09T23:21:24.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Retirement"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nThis is a reminder that Microsoft Edge is retiring support for Manifest V2 (MV2) browser extensions and is moving fully to Manifest V3 (MV3). MV2 will no longer run in Microsoft Edge after enterprise deprecation completes. Enterprise deprecation is currently planned to start by the end of January 2027, with completion targeted for the end of April 2027.\nFor more information see MC1467356.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in early January 2027 and expect to complete by late April 2027.\nGeneral Availability (GCC): We will begin rolling out in early January 2027 and expect to complete by late April 2027.\nGeneral Availability (GCC High): We will begin rolling out in early January 2027 and expect to complete by late April 2027.\nGeneral Availability (DoD): We will begin rolling out in early January 2027 and expect to complete by late April 2027.\n[Impact on Your Organization:]\nFor more information see MC1467356.\n[Action Required/Recommendations:]\nFor more information see MC1467356.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Edge will retire support for Manifest V2 browser extensions, fully transitioning to Manifest V3 by April 2027. The rollout starts in January 2027 across all environments. No compliance issues identified; organizations should review and prepare accordingly. For details, see MC1467356."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1584665",
+      "title": "Microsoft 365 Archive: Archive Teams shared and private channel sites with automatic channel archival",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-08T23:29:07.0000000+00:00",
+      "endDateTime": "2027-03-19T07:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-08T23:29:10.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "Feature update",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and why]\nWe are extending Microsoft 365 Archive support to Microsoft Teams shared and private channel SharePoint sites. This update helps organizations reduce active storage costs and meet compliance requirements for inactive channel content while keeping it discoverable and protected from unauthorized access.\nWith this update:\n• PowerShell support: SharePoint admins can archive and reactivate shared and private channel sites using the Set-SPOSiteArchiveState cmdlet.\n• Automatic channel archival: When a Global admin, or an admin with both the Teams admin and SharePoint admin roles, archives or reactivates a channel SharePoint site, Teams automatically archives or reactivates the connected channel.\n[Rollout schedule]\n• Public Preview (Worldwide): Rollout began in late November 2026 and is expected to complete by mid-December 2026.\n• General Availability (Worldwide): Rollout will begin in late January 2027 and is expected to complete by mid-February 2027.\n[Impact on your organization]\nWho is affected\n• Organizations using Microsoft 365 Archive to manage Microsoft Teams shared and private channel SharePoint sites.\n• SharePoint admins who manage site archival and reactivation.\n• Global admins and admins with both the Teams admin and SharePoint admin roles who manage channel archival.\n• Users who access archived channel sites or their associated channels in Teams.\nPlatforms and services\n• Microsoft 365 Archive\n• Microsoft Teams\n• SharePoint Online\n• SharePoint Online Management Shell (PowerShell)\nWhat will happen\nArchive and reactivate channel sites using PowerShell\n• SharePoint admins can archive shared and private channel sites using the Set-SPOSiteArchiveState -Identity <Channel's SharePoint site URL> -ArchiveState Archived command.\n• To reactivate a channel site, use Set-SPOSiteArchiveState -Identity <Channel's SharePoint site URL> -ArchiveState Active.\n• Teams and their associated channel sites are archived individually.\n• To archive a team and its channels, archive the channel sites first, followed by the team site.\n• To reactivate a team and its channels, reactivate the team site first, followed by the channel sites.\n• You can archive a team site that has shared or private channels using PowerShell, but not through the SharePoint admin center.\n• Users cannot open archived sites until an admin reactivates them. Reactivation is immediate within seven days of archival. After seven days, reactivation can take up to 24 hours.\nAutomatic channel archival in Teams\n• When an administrator with the required roles archives or reactivates a shared or private channel SharePoint site, Teams automatically archives or reactivates the connected channel.\n• If an admin with only the SharePoint admin role archives a channel site, Teams does not automatically archive the connected channel.\n• When an admin with the required roles reactivates an archived channel site, Teams automatically reactivates the connected channel.\nUser experience\n• When users open an archived channel site in a browser or access the channel's Shared tab in Teams, they will see a message indicating that the content is archived.\nBilling\n• Archived storage is billed at Microsoft 365 Archive pay-as-you-go rates.\n• Archive storage charges apply only when tenant storage exceeds the licensed storage quota.\n[Action required and recommendations]\nWe recommend that you:\n• Ensure Microsoft 365 Archive is configured for your tenant with a pay-as-you-go billing subscription.\n• Review which administrators have the Global admin role or both the Teams admin and SharePoint admin roles. When these administrators archive channel sites in SharePoint, Teams will automatically archive the connected channels.\n• Update your internal documentation to reflect the new archival and reactivation capabilities.\n• Inform your helpdesk about the changes to channel archival, reactivation, and the user experience.\n[Learn more]\nWe will update this post with new documentation.\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft 365 Archive now supports archiving Teams shared and private channel SharePoint sites with PowerShell and automatic channel archival. Rollout starts late 2026. Admins with proper roles can archive/reactivate sites and channels, reducing storage costs while keeping content discoverable and protected. Users see archive messages when accessing archived content."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1325414",
+      "title": "(Updated) Microsoft Entra ID SSPR will require registered authentication methods starting November 9, 2026",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": true,
+      "startDateTime": "2026-05-28T21:33:16.0000000+00:00",
+      "endDateTime": "2027-05-03T07:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-08T18:28:34.0000000+00:00",
+      "actionRequiredByDateTime": "2026-11-06T07:00:00.0000000+00:00",
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年11月6日 です。",
+      "bodyText": "Updated December 8, 2026: We have updated the timeline and content. Thank you for your patience.\n[What and Why]\nYou’re receiving this message because your organization uses Microsoft Entra ID Self-Service Password Reset (SSPR).\nCurrently, SSPR may allow users to verify their identity using contact information stored in directory attributes such as mobile phone, business phone, and alternate email, even if those values were never explicitly registered as authentication methods.\nTo strengthen identity security, SSPR will require explicitly registered authentication methods for verification. This change is part of Microsoft’s Secure Future Initiative and ensures password reset verification is based on trusted, user-validated methods rather than directory-sourced attributes.\n[Rollout Schedule]\n• March, 2027: Enforcement begins. SSPR will no longer accept directory-sourced contact information for verification.\n• General Availability (Worldwide, GCC, GCC High): March 2027 (previously early November through mid-November 2026)\n[Impact on Your Organization]\nWho is affected\n• All users (including administrators) in tenants with SSPR enabled\n• Applies to Public cloud and US Government clouds (GCC, GCC High, DoD)\nPlatforms/Services\n• Microsoft Entra ID\n• Self-Service Password Reset (SSPR)\n• Web and admin portal experiences\nWhat will happen\n• Only explicitly registered authentication methods will be accepted for SSPR verification.\n• Directory attributes (such as mobilePhone, businessPhone, otherMails) will no longer be valid unless registered.\n• Approximately 86% of SSPR verifications already use registered methods today.\n• Users without registered methods at enforcement will be:• Unable to complete password resets\n• Prompted to register methods or contact an administrator\n[Action Required / Recommendations]\nAction is required before March 2027.\n• Review authentication method registration coverage:• Go to Microsoft Entra admin center → Authentication methods → User registration details\n• Ensure all users (including admins) have at least one registered authentication method that satisfies your SSPR policy.\n• Allow or enable the SSPR registration campaign to prompt users automatically.\n• Plan fallback processes:• Helpdesk-assisted registration\n• Alternative onboarding scenarios for users unable to self-register\n• Communicate this change to:• IT admins and helpdesk teams\n• Users (encourage registration via My Security Info)\nLearn more:\n• Manage user authentication methods | Entra admin center\n• Microsoft Q&A for Entra ID | Microsoft Security | Microsoft Entra | Microsoft Entra ID | Microsoft Learn\n• Password policies and account restrictions in Microsoft Entra ID | Authentication | Microsoft Entra ID | Microsoft Entra | Microsoft Learn\n• Prepopulate user authentication contact information for Microsoft Entra self-service password reset (SSPR) | Authentication | Microsoft Entra ID | Microsoft Entra | Microsoft Learn\n• Register security information (My Security Info)\n• Secure Future Initiative | Microsoft\n[Compliance Considerations]\nQuestionAnswer\nDoes the change alter how existing customer data is processed, stored, or accessed?Yes. Directory attributes (such as phone/email) will no longer be used for SSPR unless explicitly registered as authentication methods.\nDoes the change alter admin monitoring/reporting?Yes. Admins can monitor registration coverage via updated reporting in the Entra admin center.\nDoes the change include admin controls?Yes. Admins control SSPR policies and registration requirements.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Starting March 2027, Microsoft Entra ID SSPR will require users to verify identity only with explicitly registered authentication methods, no longer accepting directory-sourced contact info. Organizations must ensure all users register methods before enforcement to avoid password reset issues. This applies to public and US government clouds."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/answers/tags/455/microsoft-security-entra-entra-id",
+        "https://learn.microsoft.com/entra/identity/authentication/howto-sspr-authenticationdata"
+      ]
+    },
+    {
+      "id": "MC1583195",
+      "title": "Restrict External Email sharing for Copilot",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-07T22:57:40.0000000+00:00",
+      "endDateTime": "2027-01-25T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-07T22:57:43.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nCopilot Cowork can send, reply to, and forward email for users, both inside and outside your organization, and it asks for the user's approval before sending, so nothing goes out without their OK. Scheduled tasks carry over the approvals users give when they set them up, so recurring emails run on their own. If your organization wants more control, a new admin setting lets you require user approval for every external email, even from scheduled tasks, or block external sends entirely.\n[Rollout Schedule:]\nFrontier (Worldwide): We will begin rolling out in early December 2026 and expect to complete by early December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.\n[Impact on Your Organization:]\n• In the Microsoft 365 admin center, a new control will be available under Copilot > Settings for Allow Copilot to send external emails on behalf of the user. It has three options:\n• Allow (default): Copilot asks the user to confirm before any email leaves your organization. For a recurring task, the user can approve once so the task doesn't stop on every run. That approval applies only to that task, and the user can revoke it at any time.\n• Require approval: The same review, but one-time approval for recurring tasks is turned off. Every external send needs its own confirmation, including every run of a recurring task.\n• Restrict: Cowork doesn't send email outside your organization. It writes the message, saves it to the user's Outlook drafts and tells the user why. The user can then review it and send it themselves.\n• If you choose Restrict, you can list external domains that Cowork can still email on behalf of the user. For that list you can choose Allow or Require approval.\n• What counts as external: Any address whose domain isn't one of your tenant's accepted domains, which is the same definition Exchange uses. The rules cover sends, replies, reply-alls and forwards. Drafts are always allowed.\n• When a message has several recipients: The strictest rule wins. If any recipient is blocked, the whole message is blocked. Cowork never quietly drops a recipient.\n• How it works with scheduled tasks: Under Require approval, the task completes every step up to the send and then waits for approval. The task owner gets a notification that the email is ready for review and shows the recipients, subject, body and attachments in the Cowork session, and can approve, edit or deny the send. Cowork never sends automatically when an approval times out; the email is saved as a draft and the task is marked \"Needs attention.\"\n[Action Required/Recommendations:]\n• Cowork's default behavior allows users to send emails, including for automated/scheduled tasks.\n• If the default behavior doesn't meets your organization's compliance needs, explore which setting (Require approval or Restrict) is applicable.\n• If you choose Restrict, list any partner domains Cowork still needs to email.\n• Tell users that scheduled tasks may pause for approval and that blocked email will be saved to their drafts.\n• Check your existing Exchange domain lists so you understand how your organization has already defined internal domains.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1574656",
+      "title": "(Updated) Sign in Improvements for Entra accounts using Authenticator App",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-01T01:03:58.0000000+00:00",
+      "endDateTime": "2027-02-01T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-07T22:23:17.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "Updated December 7, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why:]\nWe're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand how their old phone can help them sign in using their existing Authenticator credentials. This guidance supports sign-in to apps such as Microsoft Teams, Outlook, and third-party apps.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by end of December 2026 (previously early December).\nGeneral Availability (GCC): We will begin rolling out early December 2026 and expect to complete by end of December 2026 (previously early December).\nGeneral Availability (GCC High): We will begin rolling out early December 2026 and expect to complete by end of December 2026 (previously early December).\nGeneral Availability (DoD): We will begin rolling out early December 2026 and expect to complete by end of December 2026 (previously early December).\n[Impact on Your Organization:]\nWhen signing in to apps such as Microsoft Teams, Outlook, or third-party apps on their new iPhone, users may see a new \"Do you have your old phone?\" screen. In apps such as Teams, users begin by selecting an account from the account list. If only the account name has been restored in Authenticator and sign-in setup is incomplete, the new screen explains how Authenticator on their old phone can help them sign in on the new device, with Yes and No options.\n• For users with a passkey on their old phone, additional guidance explains how to use it: choose the option to scan a QR code on the next screen, then scan the code with the old phone to continue signing in. The guidance also notes that users without a passkey will be able to try another way.\n• This update applies to users signing in to apps such as Outlook/Teams or 3rd party apps and using Microsoft Authenticator credentials on iOS to sign in.\n<<IMAGE1>>\n[Action Required/Recommendations:]\nConsider updating your help-desk guidance and user communications to explain the new old-phone prompt. Encourage users moving to a new phone to keep their old phone available until they have completed setup and verified sign-in on the new device. Users who cannot complete sign-in should contact your organization's support team for help with available recovery options.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Starting December 2026, iOS sign-in with Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names but not credentials. Users should keep their old phone during setup. Update help-desk guidance accordingly; no compliance issues noted."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1485054",
+      "title": "(Updated) Microsoft Entra App Gallery: Self-service onboarding for new applications",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-10-01T21:40:24.0000000+00:00",
+      "endDateTime": "2027-03-29T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-07T17:49:04.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "Updated December 7, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nWe are introducing a self-service onboarding experience for new applications submitted to the Microsoft Entra App Gallery. This experience helps independent software vendors (ISVs) validate supported single sign-on (SSO) and user provisioning integrations before submission, identify and resolve common configuration issues earlier in the process, and track submission status through a guided workflow in the Microsoft Entra admin center. By enabling publishers to validate integrations and manage submissions directly, this experience streamlines the publishing process.\n[Rollout schedule]\n• Public Preview: Available now\n• General Availability (Worldwide): Beginning in February 2027 (previously mid-November 2026) and expected to complete by end of February 2027 (previously late December 2026)\n[Impact on your organization]\nWho is affected\n• Independent software vendors (ISVs) and developers submitting new applications to the Microsoft Entra App Gallery\n• Administrators responsible for publishing applications to the Microsoft Entra App Gallery\nPlatforms and services\n• Microsoft Entra admin center\n• Microsoft Entra App Gallery\nWhat will happen\n• Publishers can validate supported OpenID Connect (OIDC), SAML, and user provisioning integrations before application submission.\n• Publishers can create and manage App Gallery submissions through a guided workflow in the Microsoft Entra admin center.\n• Validation results can be associated with application submissions.\n• Publishers can provide required application information and supporting documentation during onboarding.\n• Applications can be submitted directly to Microsoft for review.\n• Publishers can track submission status and respond to reviewer feedback.\n• Public Preview currently supports new Microsoft Entra App Gallery application submissions only.\n• Existing applications already published in the Microsoft Entra App Gallery will continue to use the current update and removal process.\n• No impact is expected for organizations that do not publish applications to the Microsoft Entra App Gallery.\n• This experience does not change how users access applications.\n[Action Required and recommendations]\nNo action is required.\nOrganizations that publish applications to the Microsoft Entra App Gallery should review the new onboarding experience and prepare application publishing teams for the updated submission workflow.\nLearn more\nMicrosoft Entra Blog: Public preview of self-service onboarding for new Microsoft Entra App Gallery applications\nMicrosoft Learn documentation for validating and publishing applications to the Microsoft Entra App Gallery:\n• Prerequisites to validate and publish your app - Microsoft Entra ID | Microsoft Learn\n• SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• Publish your app to Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• Update or remove your app from the Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Entra App Gallery introduces self-service onboarding for new applications, enabling ISVs to validate SSO and provisioning integrations, manage submissions, and track status via the Microsoft Entra admin center. Public preview is available now; general availability begins February 2027. No action required for non-publishers."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-sso-requirements",
+        "https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-user-provisioning-requirements",
+        "https://learn.microsoft.com/entra/identity/enterprise-apps/publish-app-gallery",
+        "https://learn.microsoft.com/entra/identity/enterprise-apps/update-or-remove-app-gallery",
+        "https://learn.microsoft.com/entra/identity/enterprise-apps/v2-howto-app-gallery-listing"
+      ]
+    },
     {
       "id": "MC1480873",
       "title": "(Updated) Connected Platforms - Agent 365 extends observability to third-party agents",
@@ -216,34 +425,6 @@
       "officialDocumentUrls": []
     },
     {
-      "id": "MC1574656",
-      "title": "Sign in Improvements for Entra accounts using Authenticator App",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-12-01T01:03:58.0000000+00:00",
-      "endDateTime": "2027-01-21T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-12-01T16:48:06.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nWe're improving the sign-in experience on iOS for users setting up a new iPhone with restored Microsoft Authenticator account names. For work or school accounts, only account names are restored; Authenticator credentials are never restored. Clearer guidance will help users understand how their old phone can help them sign in using their existing Authenticator credentials. This guidance supports sign-in to apps such as Microsoft Teams, Outlook, and third-party apps.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (GCC): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (GCC High): We will begin rolling out early December 2026 and expect to complete by early December 2026.\nGeneral Availability (DoD): We will begin rolling out early December 2026 and expect to complete by early December 2026.\n[Impact on Your Organization:]\nWhen signing in to apps such as Microsoft Teams, Outlook, or third-party apps on their new iPhone, users may see a new \"Do you have your old phone?\" screen. In apps such as Teams, users begin by selecting an account from the account list. If only the account name has been restored in Authenticator and sign-in setup is incomplete, the new screen explains how Authenticator on their old phone can help them sign in on the new device, with Yes and No options.\n• For users with a passkey on their old phone, additional guidance explains how to use it: choose the option to scan a QR code on the next screen, then scan the code with the old phone to continue signing in. The guidance also notes that users without a passkey will be able to try another way.\n• This update applies to users signing in to apps such as Outlook/Teams or 3rd party apps and using Microsoft Authenticator credentials on iOS to sign in.\n[Action Required/Recommendations:]\nConsider updating your help-desk guidance and user communications to explain the new old-phone prompt. Encourage users moving to a new phone to keep their old phone available until they have completed setup and verified sign-in on the new device. Users who cannot complete sign-in should contact your organization's support team for help with available recovery options.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Starting December 2026, iOS sign-in for Entra accounts using Microsoft Authenticator will show a new \"Do you have your old phone?\" prompt to guide users restoring account names. Users should keep their old phone during setup; help-desk updates are recommended. No compliance issues noted."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1574664",
       "title": "eSignature for Microsoft 365 - Recipient groups",
       "category": "stayInformed",
@@ -367,36 +548,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1567262",
-      "title": "Microsoft 365 Backup: Up to 10-year recovery windows for SharePoint and OneDrive",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-24T22:45:20.0000000+00:00",
-      "endDateTime": "2026-12-10T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-24T22:45:25.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Feature update"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and why]\nMicrosoft 365 Backup now supports configurable recovery windows of up to 10 years for SharePoint sites and OneDrive accounts, extending the previous maximum of two years. This update gives organizations greater flexibility to configure how long backup recovery points are retained.\n[Rollout schedule]\n• General Availability (Worldwide): Available now\n[Impact on your organization]\nWho is affected\n• Organizations using Microsoft 365 Backup for SharePoint and OneDrive\nPlatforms and services\n• Microsoft 365 Backup\n• SharePoint Online\n• OneDrive for Business\nWhat will happen\n• Administrators can configure recovery windows of 3 months, 6 months, 1 year, 2 years, 3 years, 4 years, 5 years, 6 years, 7 years, 8 years, 9 years, or 10 years for SharePoint and OneDrive backup policies.\n• Exchange backup policies are unchanged. Supported recovery windows remain 3 months, 6 months, 1 year, or 2 years.\n• The existing one-year default recovery window remains unchanged. Longer recovery windows must be configured on the applicable backup policies.\n• Weekly SharePoint and OneDrive recovery points beyond the previous 52-week horizon continue through the configured recovery window, up to 10 years.\n• Configuring a longer recovery window does not make 10 years of backup history immediately available.\n[Action required and recommendations]\nNo action is required if your organization wants to keep its current recovery-window settings.\nTo configure a longer recovery window:\n• In the Microsoft 365 admin center, go to Settings > Microsoft 365 Backup.\n• Create a SharePoint or OneDrive backup policy and configure the Recovery window on the Backup Settings page or open an existing active policy and update its recovery window.\n• Select a supported recovery window of up to 10 years.\n• Review your settings and select Create policy or Update policy, as applicable.\nWe recommend that you:\n• Review your organization's SharePoint and OneDrive backup requirements to determine whether longer recovery windows are needed.\n• Notify your backup administrators about the additional recovery-window options.\n• Update your internal documentation as appropriate.\nLearn more\n• Create, view, and edit backup policies in Microsoft 365 Backup | Microsoft Learn\n• Overview of Microsoft 365 Backup | Microsoft Learn\n[Compliance considerations]\nThis update introduces longer configurable recovery windows for SharePoint and OneDrive backup policies. Organizations should review their applicable backup, data retention, and compliance requirements before configuring longer recovery windows.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Backup now allows configurable recovery windows up to 10 years for SharePoint and OneDrive, extending from the previous 2 years. Administrators can set recovery periods from 3 months to 10 years, while Exchange backup windows remain unchanged. No action is needed unless longer retention is desired."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365/backup/backup-overview?view=o365-worldwide",
-        "https://learn.microsoft.com/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide"
-      ]
     },
     {
       "id": "MC1530595",
@@ -737,7 +888,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.6912655Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.6912658Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-07T03:32:01.691266Z\",\"LatestRing\":\"StandardRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698434Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698436Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698437Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -854,33 +1005,6 @@
         "https://learn.microsoft.com/DeployEdge/edge-learnmore-copilot-page-summary-results",
         "https://learn.microsoft.com/deployedge/microsoft-edge-browser-policies/composeinlineenabled"
       ]
-    },
-    {
-      "id": "MC1545695",
-      "title": "App Blocks in M365 Copilot",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-09T14:41:25.0000000+00:00",
-      "endDateTime": "2026-12-07T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-09T14:41:17.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "New feature"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nApp Blocks enables M365 Copilot Chat users to turn their requests and data into rich, interactive experiences directly within the conversation, including calculators, dashboards, forms, planners, visualizations, simulations, comparison tools, and other interactive apps. It helps users move beyond static responses to explore data, adjust inputs, visualize outcomes, and simulate workflows in place, while supporting grounded scenarios where current information can be retrieved and then rendered into an interactive experience.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in late October 2026 and expect to complete by early November 2026.\n[Impact on Your Organization:]\nWho is affected:\n• Users of Microsoft 365 Copilot (Premium) and Copilot Chat (Basic).\nPlatforms/Services:\n• Microsoft 365 Copilot Chat\nWhat will happen:\n• App Blocks will render directly within Copilot conversations.\n• Users can preview apps without opening a separate app canvas.\n• The update streamlines the Copilot experience by keeping generated content and previews within the conversation flow.\n• Existing Copilot workflows and prompts continue to work as expected.\n[Action Required/Recommendations:]\nNo action is required. You may want to notify your users about this experience update and update any internal training or adoption materials that reference the side-by-side app canvas experience.\n[Compliance considerations:]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "App Blocks in M365 Copilot enables interactive apps like calculators and dashboards within Copilot Chat conversations, enhancing user experience without leaving the chat. It rolls out worldwide from late October to early November 2026, affecting Microsoft 365 Copilot users, with no action or compliance issues required."
-        }
-      ],
-      "officialDocumentUrls": []
     },
     {
       "id": "MC1542066",
@@ -1950,41 +2074,6 @@
       ]
     },
     {
-      "id": "MC1485054",
-      "title": "Microsoft Entra App Gallery: Self-service onboarding for new applications",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-01T21:40:24.0000000+00:00",
-      "endDateTime": "2027-01-31T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-01T21:40:33.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "[What and why]\nWe are introducing a self-service onboarding experience for new applications submitted to the Microsoft Entra App Gallery. This experience helps independent software vendors (ISVs) validate supported single sign-on (SSO) and user provisioning integrations before submission, identify and resolve common configuration issues earlier in the process, and track submission status through a guided workflow in the Microsoft Entra admin center. By enabling publishers to validate integrations and manage submissions directly, this experience streamlines the publishing process.\n[Rollout schedule]\n• Public Preview: Available now\n• General Availability (Worldwide): Beginning in mid-November 2026 and expected to complete by late December 2026\n[Impact on your organization]\nWho is affected\n• Independent software vendors (ISVs) and developers submitting new applications to the Microsoft Entra App Gallery\n• Administrators responsible for publishing applications to the Microsoft Entra App Gallery\nPlatforms and services\n• Microsoft Entra admin center\n• Microsoft Entra App Gallery\nWhat will happen\n• Publishers can validate supported OpenID Connect (OIDC), SAML, and user provisioning integrations before application submission.\n• Publishers can create and manage App Gallery submissions through a guided workflow in the Microsoft Entra admin center.\n• Validation results can be associated with application submissions.\n• Publishers can provide required application information and supporting documentation during onboarding.\n• Applications can be submitted directly to Microsoft for review.\n• Publishers can track submission status and respond to reviewer feedback.\n• Public Preview currently supports new Microsoft Entra App Gallery application submissions only.\n• Existing applications already published in the Microsoft Entra App Gallery will continue to use the current update and removal process.\n• No impact is expected for organizations that do not publish applications to the Microsoft Entra App Gallery.\n• This experience does not change how users access applications.\n[Action Required and recommendations]\nNo action is required.\nOrganizations that publish applications to the Microsoft Entra App Gallery should review the new onboarding experience and prepare application publishing teams for the updated submission workflow.\nLearn more\nMicrosoft Entra Blog: Public preview of self-service onboarding for new Microsoft Entra App Gallery applications\nMicrosoft Learn documentation for validating and publishing applications to the Microsoft Entra App Gallery:\n• Prerequisites to validate and publish your app - Microsoft Entra ID | Microsoft Learn\n• SSO requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• User provisioning requirements for Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• Publish your app to Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n• Update or remove your app from the Microsoft Entra App Gallery - Microsoft Entra ID | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra App Gallery introduces self-service onboarding for new applications, allowing ISVs to validate SSO and provisioning integrations, manage submissions, and track status via the Microsoft Entra admin center. Public preview is available now; general availability begins mid-November 2026. No action required."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-sso-requirements",
-        "https://learn.microsoft.com/entra/identity/enterprise-apps/app-gallery-user-provisioning-requirements",
-        "https://learn.microsoft.com/entra/identity/enterprise-apps/publish-app-gallery",
-        "https://learn.microsoft.com/entra/identity/enterprise-apps/update-or-remove-app-gallery",
-        "https://learn.microsoft.com/entra/identity/enterprise-apps/v2-howto-app-gallery-listing"
-      ]
-    },
-    {
       "id": "MC1454397",
       "title": "(Updated) Updates to Tenant External Recipient Rate Limit (TERRL) Quotas for New, Trial, and Education Tenants",
       "category": "stayInformed",
@@ -2492,38 +2581,6 @@
       "officialDocumentUrls": []
     },
     {
-      "id": "MC1325414",
-      "title": "(Updated) Microsoft Entra ID SSPR will require registered authentication methods starting November 9, 2026",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-05-28T21:33:16.0000000+00:00",
-      "endDateTime": "2026-12-21T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-04T16:34:28.0000000+00:00",
-      "actionRequiredByDateTime": "2026-11-06T07:00:00.0000000+00:00",
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年11月6日 です。",
-      "bodyText": "Updated August 4, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why]\nYou’re receiving this message because your organization uses Microsoft Entra ID Self-Service Password Reset (SSPR).\nCurrently, SSPR may allow users to verify their identity using contact information stored in directory attributes such as mobile phone, business phone, and alternate email, even if those values were never explicitly registered as authentication methods.\nTo strengthen identity security, SSPR will require explicitly registered authentication methods for verification. This change is part of Microsoft’s Secure Future Initiative and ensures password reset verification is based on trusted, user-validated methods rather than directory-sourced attributes.\n[Rollout Schedule]\n• October 5, 2026: SSPR registration campaign begins prompting users and administrators to register authentication methods if SSPR setting requires registration and users do not have enough methods.\n• November 7, 2026: Enforcement begins. SSPR will no longer accept directory-sourced contact information for verification.\n• General Availability (Worldwide, GCC, GCC High): Early November 2026 (previously Early September) through mid-November 2026 (previously mid-September)\n[Impact on Your Organization]\nWho is affected\n• All users (including administrators) in tenants with SSPR enabled\n• Applies to Public cloud and US Government clouds (GCC, GCC High, DoD)\nPlatforms/Services\n• Microsoft Entra ID\n• Self-Service Password Reset (SSPR)\n• Web and admin portal experiences\nWhat will happen\n• Only explicitly registered authentication methods will be accepted for SSPR verification.\n• Directory attributes (such as mobilePhone, businessPhone, otherMails) will no longer be valid unless registered.\n• Approximately 86% of SSPR verifications already use registered methods today.\n• Users without registered methods at enforcement will be:• Unable to complete password resets\n• Prompted to register methods or contact an administrator\n• The registration campaign will proactively prompt affected users starting October 5, 2026.\n[Action Required / Recommendations]\nAction is required before November 9, 2026.\n• Review authentication method registration coverage:• Go to Microsoft Entra admin center → Authentication methods → User registration details\n• Ensure all users (including admins) have at least one registered authentication method that satisfies your SSPR policy.\n• Allow or enable the SSPR registration campaign to prompt users automatically.\n• Plan fallback processes:• Helpdesk-assisted registration\n• Alternative onboarding scenarios for users unable to self-register\n• Communicate this change to:• IT admins and helpdesk teams\n• Users (encourage registration via My Security Info)\nLearn more:\n• Manage user authentication methods | Entra admin center\n• Microsoft Q&A for Entra ID | Microsoft Security | Microsoft Entra | Microsoft Entra ID | Microsoft Learn\n• Password policies and account restrictions in Microsoft Entra ID | Authentication | Microsoft Entra ID | Microsoft Entra | Microsoft Learn\n• Prepopulate user authentication contact information for Microsoft Entra self-service password reset (SSPR) | Authentication | Microsoft Entra ID | Microsoft Entra | Microsoft Learn\n• Register security information (My Security Info)\n• Secure Future Initiative | Microsoft\n[Compliance Considerations]\nQuestionAnswer\nDoes the change alter how existing customer data is processed, stored, or accessed?Yes. Directory attributes (such as phone/email) will no longer be used for SSPR unless explicitly registered as authentication methods.\nDoes the change alter admin monitoring/reporting?Yes. Admins can monitor registration coverage via updated reporting in the Entra admin center.\nDoes the change include admin controls?Yes. Admins control SSPR policies and registration requirements.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Starting November 9, 2026, Microsoft Entra ID SSPR will require explicitly registered authentication methods for password reset verification, disallowing directory-sourced contact info unless registered. A registration campaign begins October 5, 2026. Organizations must ensure users register methods to avoid reset failures."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/answers/tags/455/microsoft-security-entra-entra-id",
-        "https://learn.microsoft.com/entra/identity/authentication/howto-sspr-authenticationdata"
-      ]
-    },
-    {
       "id": "MC1435782",
       "title": "Microsoft Entra ID: Retirement of custom CSS positioning properties in custom branding",
       "category": "planForChange",
@@ -2646,37 +2703,6 @@
       "officialDocumentUrls": [
         "https://learn.microsoft.com/lifecycle/faq/fixed-policy",
         "https://learn.microsoft.com/lifecycle/faq/modern-policy"
-      ]
-    },
-    {
-      "id": "MC1215070",
-      "title": "Microsoft 365 admin center multifactor authentication enforcement",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-01-08T00:50:22.0000000+00:00",
-      "endDateTime": "2026-12-09T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-01-08T01:19:45.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
-      "bodyText": "If you have already set up multi-factor authentication, thank you. No further action is needed at this time. If you have not, please read on.\nAs part of our ongoing commitment to advancing cybersecurity across our company and products, last year, starting February 2025, Microsoft began requiring all users to use multi-factor authentication (MFA) when signing into the Microsoft 365 admin center. Starting February 9th 2026, Microsoft will continue to ramp up enforcement, and users will be unable to sign in to the Microsoft 365 admin center without successfully completing MFA.\nImplementing MFA in the Microsoft 365 admin center significantly reduces the risk of account compromise, prevents unauthorized access, and safeguards sensitive data. By adding an extra layer of protection beyond standard username and password authentication, MFA makes it harder for attackers to steal data and prevents unauthorized access from phishing, credential stuffing, brute force, or password reuse attacks.\nTake action now\nGlobal admins: To set up MFA in your organization now, visit the MFA setup guide at aka.ms/MFAWizard or refer to Set up multifactor authentication for Microsoft 365\nUsers accessing the Microsoft 365 admin center: Check your verification methods and add one if needed by going to aka.ms/mfasetup.\nHow this will affect your organization\nMFA will need to be enabled for your tenant to ensure admins are able to sign-in to the Microsoft 365 admin center. Note that the following Microsoft 365 admin center URLs are impacted by this change:\n• https://portal.office.com/adminportal/home\n• https://admin.cloud.microsoft\n• https://admin.microsoft.com\nWhat to do to prepare\n• If you have not already, set up MFA as soon as possible to avoid sign-in issues once mandatory MFA enforcement is rolled out to your organization.\n• If you have already set up MFA, no action is required. It is recommended that you verify that all users accessing the Microsoft 365 admin center have added a verification method to their account (such as a Microsoft Authenticator).\n• Global admins: To set up MFA in your organization now, visit the MFA setup guide at aka.ms/MFAWizard or refer to Set up multifactor authentication for Microsoft 365.\n• Users accessing the Microsoft 365 admin center: Check your verification methods and add one if needed by going to aka.ms/mfasetup.\nFor more information, refer to the FAQs in the blog post here.\nAdditional info URL (i.e., link to relevant support doc):\nhttps://aka.ms/mfasetup\nMultifactor authentication for Microsoft 365 - Microsoft 365 admin | Microsoft Learn\nSet up multifactor authentication for users - Microsoft 365 admin | Microsoft Learn",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Starting February 9, 2026, Microsoft will enforce mandatory multi-factor authentication (MFA) for all users signing into the Microsoft 365 admin center to enhance security. Admins should set up MFA now to avoid access issues; users must verify or add their MFA methods."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365/admin/security-and-compliance/multi-factor-authentication-microsoft-365?view=o365-worldwide",
-        "https://learn.microsoft.com/microsoft-365/admin/security-and-compliance/set-up-multi-factor-authentication?view=o365-worldwide"
       ]
     },
     {
