@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-09T21:23:13.9185462+00:00",
-  "snapshotGeneratedAt": "2026-12-07T03:31:55.8105459+00:00",
+  "observedAt": "2026-12-11T05:59:33.4930301+00:00",
+  "snapshotGeneratedAt": "2026-12-10T10:26:18.8030474+00:00",
   "summary": {
-    "status": "current",
+    "status": "stale",
     "reason": ""
   },
   "translations": {
-    "current": 88,
-    "pending": 0,
-    "total": 88
+    "pending": 7,
+    "total": 89,
+    "current": 82
   },
   "live": {
-    "status": "current",
-    "liveSnapshot": "2026-12-07T03:31:55.8105459+00:00",
+    "liveFacts": 88,
+    "liveSnapshot": "2026-12-10T10:26:18.8030474+00:00",
     "repoFacts": 88,
-    "liveFacts": 88
+    "status": "current"
   },
   "attempts": {
     "translations": {
       "workflow": "m365-weekly-translations.lock.yml",
-      "requestedAt": "2026-12-05T13:29:41.894353+00:00",
-      "status": "dispatched"
+      "status": "following_core",
+      "requestedAt": "2026-12-11T05:59:33.4930301+00:00"
     },
     "core": {
       "workflow": "m365-weekly-insights.lock.yml",
-      "requestedAt": "2026-12-04T11:06:21.2063188+00:00",
-      "status": "dispatched"
+      "status": "dispatched",
+      "requestedAt": "2026-12-11T05:59:33.4930301+00:00"
     }
   },
   "action": {
-    "status": "not_needed",
-    "workflow": null,
-    "lane": null
+    "workflow": "m365-weekly-insights.lock.yml",
+    "lane": "core",
+    "status": "dispatched"
   }
 }
