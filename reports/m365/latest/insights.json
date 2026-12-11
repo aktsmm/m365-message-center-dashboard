@@ -1,23 +1,24 @@
 {
-  "generatedAt": "2026-12-07T03:42:02.7841199+00:00",
+  "generatedAt": "2026-12-11T06:03:08.3527676+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
-  "headline": "Entra SMS/音声認証の2027年2月退職とSSPR移行、Targeted Release廃止が最優先",
-  "executiveSummary": "今週の主要論点は認証基盤とリリース管理です。(1) Microsoft提供のSMS/音声認証は2027年2月1日から退職開始(MC1528000)。SSPRでも利用不可となり、各テナントへの展開後50日で移行期間が終了します(MC1536049)。(2) Targeted Releaseは2027年1月に廃止され、Frontier/Standard/Deferredへ移行します(MC1490899)。統合されたリリース設定画面も展開中です(MC1556082)。(3) Office LTSC 2021は2026年10月13日にサポート終了済みで、更新が必要です(MC1509797)。(4) Entraでは既定ユーザーがエージェントブループリントを作成可能になる変更が11月から展開(MC1506733)。Seamless SSOのKerberosチャネルバインディング強化はTLS検査環境に影響する可能性があります(MC1574657)。(5) カナダのタイムゾーン変更により、Outlook/Exchangeの既存予定は自動移行されません(MC1526468)。なおMy Account等のドメイン変更は展開が一時停止中です(MC1462460)。抜粋に含まれない展開時期・要件は不明として扱い、推測していません。",
-  "thisWeek": "MC1528000: SMS/音声を認証に使うユーザーを特定し、パスキー等への移行またはCYOT構成を計画する\nMC1536049: SSPRの回復手段として SMS/音声のみのユーザーを洗い出し、代替手段の登録状況を確認する\nMC1490899: Targeted Release登録ユーザーを確認し、希望するリリース設定を選定する\nMC1506733: 「Users can create agent blueprints」設定を確認し、既定許可が不要なら無効化する\nMC1509797: Office LTSC 2021およびVisio/Project LTSC 2021の残存端末を棚卸しする\nMC1526468: カナダ(BC/AB/MB等)に関わる予定・Teams Roomsの影響を確認する",
-  "thisMonth": "MC1574657: TLS検査利用やチャネルバインディング非対応クライアントの有無を確認し、構成変更を準備する\nMC1556082: 統合リリース設定(Settings > Org settings > Release preferences)での運用手順を整備する\nMC1528000: ヘルプデスク向け周知とユーザー向け移行案内を準備する",
-  "watch": "MC1462460: myaccount.cloud.microsoftへのドメイン変更は展開一時停止中。再開の案内をMessage Centerで監視する\nMC1480873: Agent 365のサードパーティエージェント可観測性はPublic Preview 2026年12月初旬、GA 2027年3月に更新されたため動向を確認する",
-  "customerQuestions": "SMS/音声認証に依存しているユーザーや管理者はどの程度いますか。パスキーやCYOTへの移行計画はありますか。\nSSPRの回復手段がSMS/音声のみのユーザーは把握できていますか。\nTargeted Releaseに登録中のユーザーは誰で、移行後はStandard、Deferred、Frontierのどれを希望しますか。\nOffice LTSC 2021が残る端末はありますか。サポート版への移行期限は決まっていますか。\nエージェントブループリントの作成を一般ユーザーに許可してよいですか。ガバナンス方針はありますか。\nSeamless SSOの環境でTLS検査を使っていますか。\nカナダの対象地域に拠点、ユーザー、Teams Roomsはありますか。",
+  "headline": "Entra認証方式の変更(SSPR・SMS/音声)とCopilot管理設定、Edge MV2廃止への備えが今週の焦点",
+  "executiveSummary": "今回のスナップショットは89件。Entra関連の認証変更が最重要です。MC1325414(重要変更)では、2026年12月8日にタイムラインが更新され、SSPRが2027年3月から、ディレクトリ属性由来の連絡先ではなく明示的に登録された認証方式を必須とします(抜粋ベース)。MC1536049はSMS/音声認証のSSPR向け廃止、MC1528000・MC1474104はMicrosoft提供のSMS/音声認証およびSMS第一要素サインインからの移行を扱い、メタデータ上の対応期限は2027年2月1日または2027年3月22日です(詳細な要件は抜粋外のため未確認)。Copilot関連では、MC1583195でCopilot Coworkの外部メール送信を制御する新しい管理設定(既定は許可)が2026年12月中旬から下旬にGA予定、MC1585918でCopilot設定の「All settings」画面刷新が通知されています。Edgeでは、MC1585913/MC1467356によりMV2拡張機能が2027年1月末から企業向け廃止が始まり、4月末完了予定です。",
+  "thisWeek": "MC1325414: SSPRで登録済み認証方式が必須になる件(2027年3月施行)について、更新されたタイムラインを確認し、連絡先属性のみに依存しているユーザー数を把握する",
+  "thisMonth": "MC1583195: Copilot設定の「外部メール送信」制御(既定は許可)のポリシーを決定し、Cowork予定タスクの扱いを整理する\nMC1536049, MC1528000, MC1474104: Microsoft提供のSMS/音声認証の利用状況を棚卸しし、パスキー等への移行計画を作成する(期限は2027年2月1日/3月22日)\nMC1585913, MC1467356: Edgeで使用中のMV2拡張機能を洗い出し、MV3版への移行を計画する",
+  "watch": "MC1585918: Copilot設定のAll settings画面の変更に伴い、管理者向け手順書の更新が必要か監視する\nMC1574656: Authenticatorのサインイン改善の展開が2026年12月末に延期されており、サポート問い合わせへの影響を監視する\nMC1480873, MC1538999: GA時期がそれぞれ2027年3月、2027年1月に更新されているため、今後の変更を継続監視する",
+  "customerQuestions": "ディレクトリ属性(携帯電話・代替メール)のみでSSPRを利用しているユーザーはどの程度いますか?\nMicrosoft提供のSMS/音声認証にMFAまたはSSPRで依存しているユーザーはいますか?移行先の認証方式は決まっていますか?\nCopilot Coworkによる外部宛メール送信は許可、承認必須、ブロックのどれが貴社ポリシーに合いますか?\n業務で利用中のEdge MV2拡張機能はありますか?MV3版は提供されていますか?\nCopilot設定の変更を管理者や運用チームにどう周知していますか?",
   "referencedIds": [
-    "MC1462460",
+    "MC1325414",
+    "MC1467356",
+    "MC1474104",
     "MC1480873",
-    "MC1490899",
-    "MC1506733",
-    "MC1509797",
-    "MC1526468",
     "MC1528000",
     "MC1536049",
-    "MC1556082",
-    "MC1574657"
+    "MC1538999",
+    "MC1574656",
+    "MC1583195",
+    "MC1585913",
+    "MC1585918"
   ],
   "messageUpdates": [
     {
@@ -50,13 +51,6 @@
     },
     {
       "id": "MC1192661",
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1215070",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
       "messageUrl": null,
@@ -525,13 +519,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1545695",
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1546411",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
@@ -581,13 +568,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1567262",
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1567263",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
@@ -626,6 +606,34 @@
       "id": "MC1575964",
       "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ（主要な変更）",
       "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。主要な変更として確認してください。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1583195",
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1584665",
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1585913",
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1585918",
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -717,22 +725,6 @@
       "sourceTruncated": false,
       "sourceHash": "0429a912dee93f2ddf69709cba74ffb2eb9981f97cf36df867e51a97d0a3da6b",
       "validatedAt": "2026-10-21T21:54:34.8618831+00:00"
-    },
-    {
-      "id": "MC1215070",
-      "japaneseTitle": "Microsoft 365 管理センターで MFA が必須化(2026年2月9日〜)",
-      "japaneseFacts": {
-        "change": "Microsoft 365 管理センターへのサインインで、MFA の完了が必須となる強制を拡大します。",
-        "impact": "MFA を完了できないユーザーは管理センターにサインインできません。対象は portal.office.com/adminportal/home、admin.cloud.microsoft、admin.microsoft.com です。",
-        "timing": "2026年2月9日から強制を拡大します。2025年2月から段階的に要求されています。",
-        "action": "グローバル管理者は aka.ms/MFAWizard で設定し、ユーザーは aka.ms/mfasetup で認証方法を確認・追加してください。"
-      },
-      "japaneseDetailedSummary": "Microsoft は2025年2月から Microsoft 365 管理センターへのサインインに MFA を要求しており、2026年2月9日からは強制をさらに拡大し、MFA を完了しないとサインインできなくなります。対象 URL は portal.office.com/adminportal/home、admin.cloud.microsoft、admin.microsoft.com です。既に MFA を設定済みの場合は追加対応不要ですが、管理センターにアクセスする全ユーザーが Microsoft Authenticator などの認証方法を登録しているか確認することが推奨されています。未設定の場合、グローバル管理者は aka.ms/MFAWizard、ユーザーは aka.ms/mfasetup から設定します。本文は途中で切れており、以降の追加情報URLなどは提供されていません。",
-      "japaneseBodyTranslation": "既に多要素認証(MFA)を設定済みの場合は、ありがとうございます。現時点で追加の対応は不要です。未設定の場合は、以下をお読みください。\n社内および製品全体のサイバーセキュリティ強化への継続的な取り組みの一環として、昨年の2025年2月から、Microsoft は Microsoft 365 管理センターへのサインイン時に全ユーザーへ MFA を要求し始めました。2026年2月9日から、Microsoft は強制をさらに拡大し、MFA を正常に完了しないと Microsoft 365 管理センターにサインインできなくなります。\nMicrosoft 365 管理センターでの MFA の導入は、アカウント侵害のリスクを大幅に低減し、不正アクセスを防ぎ、機密データを保護します。ユーザー名とパスワードに加えた保護層により、フィッシング、クレデンシャルスタッフィング、ブルートフォース、パスワード使い回し攻撃によるデータ窃取や不正アクセスを困難にします。\n今すぐ対応してください\nグローバル管理者:組織で MFA を設定するには、aka.ms/MFAWizard の MFA セットアップガイド、または「Microsoft 365 の多要素認証を設定する」を参照してください。\nMicrosoft 365 管理センターにアクセスするユーザー:aka.ms/mfasetup で確認方法を確認し、必要に応じて追加してください。\n組織への影響\n管理者が Microsoft 365 管理センターにサインインできるようにするには、テナントで MFA を有効にする必要があります。この変更の影響を受ける管理センターの URL は次のとおりです。\n• (portal.office.com/redacted)\n• (admin.cloud.microsoft/redacted)\n• (admin.microsoft.com/redacted)\n準備のために\n• 未設定の場合は、組織で MFA の必須強制が展開された際のサインイン問題を避けるため、できるだけ早く MFA を設定してください。\n• 設定済みの場合、対応は不要です。管理センターにアクセスする全ユーザーが、Microsoft Authenticator などの確認方法をアカウントに追加していることの確認を推奨します。\n• グローバル管理者:aka.ms/MFAWizard の MFA セットアップガイド、または「Microsoft 365 の多要素認証を設定する」を参照してください。\n• ユーザー:aka.ms/mfasetup で確認方法を確認し、必要に応じて追加してください。\n詳細については、ブログ記事の FAQ を参照してください。\n追加情報URL(関連サポートドキュメントへのリンク):\n(aka.ms/redacted)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "52c887d1946c16bab8a97e1bd48462c3ce3f417bbab08139ce3354f38d1ae2bc",
-      "validatedAt": "2026-10-21T21:54:34.8571461+00:00"
     },
     {
       "id": "MC1221452",
@@ -1295,6 +1287,22 @@
       "validatedAt": "2026-11-12T23:46:49.5811831+00:00"
     },
     {
+      "id": "MC1480873",
+      "japaneseTitle": "Agent 365がサードパーティ製エージェントの可観測性に対応",
+      "japaneseFacts": {
+        "change": "Agent 365の接続プラットフォーム経由で同期したAmazon Bedrock、Google Vertex AI、Anthropic Claudeのエージェントの実行、セッション、ツール呼び出し、例外をActivityタブで確認できます。",
+        "impact": "Agent 365と接続プラットフォームを使う管理者、および対象プラットフォームからエージェントを同期している組織が対象です。",
+        "timing": "パブリックプレビューは2026年12月上旬(従来は10月下旬)、一般提供は2027年3月(従来は2026年11月下旬)に展開します。",
+        "action": "既存接続では対応不要です。収集を使う場合は既存接続で「Collect agent observability data」を有効化します。以降の推奨事項は原文に記載なし。"
+      },
+      "japaneseDetailedSummary": "2026年12月3日にスケジュールが更新されました。Microsoft Agent 365が、接続プラットフォームで同期したAmazon Bedrock(Classic/AgentCore)、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)のエージェントについて、実行、セッション、ツール呼び出し、例外をActivityタブに表示できるようになります。既存接続は従来どおり同期を続けますが、可観測性データの収集は管理者が有効化するまで無効です。新規接続では新設の「Collect agent observability data」設定が既定で有効です。Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。サードパーティ側でトレース、保存、ログ、クエリの料金が発生する場合があります。Entra IDが提供されないため、同期されたエージェントではUsersメトリックは利用できません。展開はパブリックプレビューが2026年12月上旬、一般提供が2027年3月です。既存接続では対応不要です。",
+      "japaneseBodyTranslation": "2026年12月3日更新:タイムラインを更新しました。ご理解に感謝します。\n[内容と理由]\nMicrosoftは、Microsoft Agent 365でのサードパーティ製エージェントの可観測性をテナントに展開します。接続プラットフォーム経由でAmazon Bedrock、Google Vertex AI、Anthropic Claudeから同期したエージェントを、Microsoftのエージェントと同じ場所で監視できます。管理者は各エージェントのActivityタブで実行、セッション、ツール呼び出し、例外を確認できます。\n[展開スケジュール]\nパブリックプレビュー(全世界):2026年12月上旬に展開開始(従来は10月下旬)、同月上旬に完了予定(従来は10月下旬)。\n一般提供(全世界):2027年3月に展開開始(従来は2026年11月下旬)、同月に完了予定。\n[組織への影響]\n対象:Microsoft Agent 365と接続プラットフォームを使う管理者。Amazon Bedrock Classic、Amazon Bedrock AgentCore、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)からエージェントを同期している組織。\n動作:\n• Agent 365が対応するサードパーティ製プラットフォームから可観測性データを収集できます。\n• 収集したアクティビティは同期済みエージェントのActivityタブに表示されます。\n• 実行、セッション、ツール呼び出し、例外はAgent 365の可観測性モデルにマッピングされます。\n• 既存の接続は従来どおりエージェントを同期します。\n• 既存接続では管理者が有効化するまで収集は無効のままです。\n• 対応する接続の作成・編集時に新しい「Collect agent observability data」設定が利用できます。\n• 新規接続では既定で有効です。\n• Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。\n• サードパーティプロバイダーがトレース、保存、ログ、クエリに課金する場合があります。\n• 対応プラットフォームはMicrosoft Entra IDを提供しないため、同期されたサードパーティ製エージェントではUsersメトリックは利用できません。\n[必要な対応/推奨事項]\n• 既存接続では対応不要です。\n• 既存の接続で「Collect agent observability data」を有効化...(原文はここで途切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "f5136f45c6776c4c2694aba4535192c5392befae57242435877686ed26ae1ec9",
+      "validatedAt": "2026-12-07T03:42:02.7768381+00:00"
+    },
+    {
       "id": "MC1481309",
       "japaneseTitle": "Entra IDサインインにCSP追加、外部スクリプト注入をブロック",
       "japaneseFacts": {
@@ -1775,22 +1783,6 @@
       "validatedAt": "2026-11-23T02:59:17.2458912+00:00"
     },
     {
-      "id": "MC1545695",
-      "japaneseTitle": "M365 Copilot Chatで対話内にインタラクティブなApp Blocksを表示",
-      "japaneseFacts": {
-        "change": "Copilot Chatの会話内でインタラクティブなApp Blocksが直接表示され、別のアプリキャンバスなしでプレビューできます。",
-        "impact": "Microsoft 365 Copilot(Premium)とCopilot Chat(Basic)のユーザーが対象です。",
-        "timing": "全世界で2026年10月下旬に展開開始、2026年11月上旬に完了予定です。",
-        "action": "必須の対応なし。ユーザーへの周知と、サイドバイサイドのアプリキャンバスに言及する社内資料の更新を推奨します。"
-      },
-      "japaneseDetailedSummary": "M365 Copilot Chatに「App Blocks」が追加され、電卓、ダッシュボード、フォーム、プランナー、可視化、シミュレーション、比較ツールなどのインタラクティブな体験を会話内で直接利用できるようになります。ユーザーは別のアプリキャンバスを開かずにプレビューでき、入力の調整や結果の可視化、ワークフローのシミュレーションをその場で行えます。最新情報を取得してから描画する場面にも対応します。対象はMicrosoft 365 Copilot(Premium)およびCopilot Chat(Basic)のユーザーです。全世界で2026年10月下旬から展開が始まり、2026年11月上旬に完了予定です。既存のワークフローやプロンプトは従来どおり動作し、必須の対応はありません。ユーザーへの周知と、サイドバイサイドのアプリキャンバスに言及する社内資料の更新が推奨されています。",
-      "japaneseBodyTranslation": "[内容と理由:]\nApp Blocksにより、M365 Copilot Chatのユーザーは、リクエストやデータを、電卓、ダッシュボード、フォーム、プランナー、可視化、シミュレーション、比較ツールなどのリッチでインタラクティブな体験に、会話内で直接変換できます。静的な応答を超えて、データの探索、入力の調整、結果の可視化、ワークフローのシミュレーションをその場で行えます。最新情報を取得してインタラクティブな体験として表示する、グラウンディングされたシナリオにも対応します。\n[展開スケジュール:]\n一般提供(全世界):2026年10月下旬に展開を開始し、2026年11月上旬に完了する予定です。\n[組織への影響:]\n影響を受けるユーザー:\n• Microsoft 365 Copilot(Premium)およびCopilot Chat(Basic)のユーザー。\nプラットフォーム/サービス:\n• Microsoft 365 Copilot Chat\n発生する内容:\n• App BlocksがCopilotの会話内で直接表示されます。\n• ユーザーは別のアプリキャンバスを開かずにアプリをプレビューできます。\n• 生成コンテンツとプレビューを会話の流れの中に保つことで、Copilot体験が効率化されます。\n• 既存のCopilotのワークフローとプロンプトは引き続き想定どおり動作します。\n[必要なアクション/推奨事項:]\n必要なアクションはありません。ユーザーにこの体験の更新を通知し、サイドバイサイドのアプリキャンバス体験に言及している社内のトレーニングや導入資料を更新することをお勧めします。\n[コンプライアンスに関する考慮事項:]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
-      "sourceCharacterCount": 1541,
-      "sourceTruncated": false,
-      "sourceHash": "bceace85794161f4b0b1fa577d4aeceb42b9280e8cc83e3d3dec0b99ef17e5d2",
-      "validatedAt": "2026-11-13T07:01:10.2969842+00:00"
-    },
-    {
       "id": "MC1546411",
       "japaneseTitle": "Viva Learning使用状況レポートとViva Insights傾向グラフの廃止",
       "japaneseFacts": {
@@ -1903,22 +1895,6 @@
       "validatedAt": "2026-11-23T02:59:17.2419225+00:00"
     },
     {
-      "id": "MC1567262",
-      "japaneseTitle": "Microsoft 365 Backupの復旧期間が最長10年に拡張",
-      "japaneseFacts": {
-        "change": "SharePointサイトとOneDriveアカウントのバックアップ復旧期間を、従来の最長2年から最長10年まで設定可能になりました。",
-        "impact": "SharePointとOneDriveでMicrosoft 365 Backupを利用する組織が対象で、Exchangeのポリシーは変更ありません。",
-        "timing": "全世界で一般提供済み(今すぐ利用可能)です。",
-        "action": "現行設定を維持するなら対応不要です。延長するには管理センターでバックアップポリシーの復旧期間を更新します。"
-      },
-      "japaneseDetailedSummary": "Microsoft 365 Backupで、SharePointサイトとOneDriveアカウントの復旧期間を最長10年まで構成できるようになりました(従来は最長2年)。選択肢は3か月、6か月、1年から10年までの各年です。Exchangeは従来どおり3か月、6か月、1年、2年のままで、既定の1年も変わりません。長い期間は該当ポリシーで設定する必要があり、設定しても10年分の履歴がすぐ利用可能になるわけではありません。設定は管理センターの「設定>Microsoft 365 Backup」でポリシーを作成または更新して行います。要件を確認し、バックアップ管理者への周知や社内文書の更新が推奨されています。展開は全世界で一般提供済みです。",
-      "japaneseBodyTranslation": "[概要と目的]\nMicrosoft 365 Backupは、SharePointサイトとOneDriveアカウントについて、最長10年(従来の最大2年から拡張)の復旧期間の構成をサポートします。これにより、バックアップ復旧ポイントの保持期間をより柔軟に設定できます。\n[展開スケジュール]\n• 一般提供(全世界):今すぐ利用可能\n[組織への影響]\n影響を受ける対象\n• SharePointとOneDriveでMicrosoft 365 Backupを使用する組織\nプラットフォームとサービス\n• Microsoft 365 Backup、SharePoint Online、OneDrive for Business\n動作\n• 管理者は、SharePointとOneDriveのバックアップポリシーに対し、3か月、6か月、1年から10年までの復旧期間を設定できます。\n• Exchangeのバックアップポリシーは変更ありません。復旧期間は3か月、6か月、1年、2年のままです。\n• 既定の1年の復旧期間は変わりません。より長い期間は該当ポリシーで構成する必要があります。\n• 従来の52週を超える週次の復旧ポイントは、構成した復旧期間(最長10年)まで継続されます。\n• 長い復旧期間を構成しても、10年分のバックアップ履歴がすぐ利用可能になるわけではありません。\n[必要な対応と推奨事項]\n現在の設定を維持する場合、対応は不要です。\n長い復旧期間の構成手順:\n• Microsoft 365管理センターで「設定>Microsoft 365 Backup」に移動します。\n• SharePointまたはOneDriveのバックアップポリシーを作成し、バックアップ設定ページで復旧期間を構成するか、既存の有効なポリシーを開いて更新します。\n• 最長10年までのサポートされる期間を選択します。\n• 設定を確認し、「ポリシーの作成」または「ポリシーの更新」を選択します。\n推奨事項:\n• SharePointとOneDriveのバックアップ要件を確認し、長い復旧期間が必要か判断する。\n• バックアップ管理者に追加の選択肢を周知する。\n• 必要に応じて社内文書を更新する。\n詳細:Microsoft Learnの「Microsoft 365 Backupでのバックアップポリシーの作成、表示、編集」「Microsoft 365 Backupの概要」\n[コンプライアンスに関する考慮事項]\nこの更新により、SharePointとOneDriveのバックアップポリシーでより長い復旧期間を構成できます。組織は該当するバックアップ、データ...(原文はここで途切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "4507d2c8e07f91643ea3d52939476253761048aff3dd519d31079494616d70d4",
-      "validatedAt": "2026-11-26T04:21:54.9037+00:00"
-    },
-    {
       "id": "MC1567263",
       "japaneseTitle": "Copilotのタスクバー固定時にユーザー通知を送信可能に",
       "japaneseFacts": {
@@ -2029,25 +2005,9 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
-    },
-    {
-      "id": "MC1480873",
-      "japaneseTitle": "Agent 365がサードパーティ製エージェントの可観測性に対応",
-      "japaneseFacts": {
-        "change": "Agent 365の接続プラットフォーム経由で同期したAmazon Bedrock、Google Vertex AI、Anthropic Claudeのエージェントの実行、セッション、ツール呼び出し、例外をActivityタブで確認できます。",
-        "impact": "Agent 365と接続プラットフォームを使う管理者、および対象プラットフォームからエージェントを同期している組織が対象です。",
-        "timing": "パブリックプレビューは2026年12月上旬(従来は10月下旬)、一般提供は2027年3月(従来は2026年11月下旬)に展開します。",
-        "action": "既存接続では対応不要です。収集を使う場合は既存接続で「Collect agent observability data」を有効化します。以降の推奨事項は原文に記載なし。"
-      },
-      "japaneseDetailedSummary": "2026年12月3日にスケジュールが更新されました。Microsoft Agent 365が、接続プラットフォームで同期したAmazon Bedrock(Classic/AgentCore)、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)のエージェントについて、実行、セッション、ツール呼び出し、例外をActivityタブに表示できるようになります。既存接続は従来どおり同期を続けますが、可観測性データの収集は管理者が有効化するまで無効です。新規接続では新設の「Collect agent observability data」設定が既定で有効です。Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。サードパーティ側でトレース、保存、ログ、クエリの料金が発生する場合があります。Entra IDが提供されないため、同期されたエージェントではUsersメトリックは利用できません。展開はパブリックプレビューが2026年12月上旬、一般提供が2027年3月です。既存接続では対応不要です。",
-      "japaneseBodyTranslation": "2026年12月3日更新:タイムラインを更新しました。ご理解に感謝します。\n[内容と理由]\nMicrosoftは、Microsoft Agent 365でのサードパーティ製エージェントの可観測性をテナントに展開します。接続プラットフォーム経由でAmazon Bedrock、Google Vertex AI、Anthropic Claudeから同期したエージェントを、Microsoftのエージェントと同じ場所で監視できます。管理者は各エージェントのActivityタブで実行、セッション、ツール呼び出し、例外を確認できます。\n[展開スケジュール]\nパブリックプレビュー(全世界):2026年12月上旬に展開開始(従来は10月下旬)、同月上旬に完了予定(従来は10月下旬)。\n一般提供(全世界):2027年3月に展開開始(従来は2026年11月下旬)、同月に完了予定。\n[組織への影響]\n対象:Microsoft Agent 365と接続プラットフォームを使う管理者。Amazon Bedrock Classic、Amazon Bedrock AgentCore、Google Vertex AI、Anthropic Claude Managed Agents(プレビュー)からエージェントを同期している組織。\n動作:\n• Agent 365が対応するサードパーティ製プラットフォームから可観測性データを収集できます。\n• 収集したアクティビティは同期済みエージェントのActivityタブに表示されます。\n• 実行、セッション、ツール呼び出し、例外はAgent 365の可観測性モデルにマッピングされます。\n• 既存の接続は従来どおりエージェントを同期します。\n• 既存接続では管理者が有効化するまで収集は無効のままです。\n• 対応する接続の作成・編集時に新しい「Collect agent observability data」設定が利用できます。\n• 新規接続では既定で有効です。\n• Agent 365は既存の接続資格情報でアクティビティを読み取り、エージェントは実行しません。\n• サードパーティプロバイダーがトレース、保存、ログ、クエリに課金する場合があります。\n• 対応プラットフォームはMicrosoft Entra IDを提供しないため、同期されたサードパーティ製エージェントではUsersメトリックは利用できません。\n[必要な対応/推奨事項]\n• 既存接続では対応不要です。\n• 既存の接続で「Collect agent observability data」を有効化...(原文はここで途切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "f5136f45c6776c4c2694aba4535192c5392befae57242435877686ed26ae1ec9",
-      "validatedAt": "2026-12-07T03:42:02.7768381+00:00"
     }
   ],
-  "summaryGeneratedAt": "2026-12-07T03:37:21.1674813+00:00",
-  "summarySourceHash": "ae95c6782b58aec9187ac5a58b2804400bbb522f366764801975725bd051d532",
-  "sourceAgentRunId": "47743096053"
+  "summarySourceHash": "f3f0346970913a687261e4e3f3fd0fce796156aea4c46f61a303fc1ce88adc8e",
+  "summaryGeneratedAt": "2026-12-11T06:03:08.1923855+00:00",
+  "sourceAgentRunId": "48724808392"
 }
