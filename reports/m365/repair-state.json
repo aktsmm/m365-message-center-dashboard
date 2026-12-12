@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-11T23:45:19.4513580+00:00",
+  "observedAt": "2026-12-12T14:55:31.6719084+00:00",
   "snapshotGeneratedAt": "2026-12-10T10:26:18.8030474+00:00",
   "summary": {
     "status": "current",
     "reason": ""
   },
   "translations": {
-    "current": 82,
-    "pending": 7,
+    "current": 85,
+    "pending": 4,
     "total": 89
   },
   "live": {
-    "liveFacts": 85,
-    "repoFacts": 85,
     "liveSnapshot": "2026-12-10T10:26:18.8030474+00:00",
+    "liveFacts": 87,
+    "repoFacts": 87,
     "status": "current"
   },
   "attempts": {
     "translations": {
-      "workflow": "m365-weekly-translations.lock.yml",
       "status": "dispatched",
-      "requestedAt": "2026-12-11T23:45:19.4513580+00:00"
+      "workflow": "m365-weekly-translations.lock.yml",
+      "requestedAt": "2026-12-12T14:55:31.6719084+00:00"
     },
     "core": {
       "workflow": "m365-weekly-insights.lock.yml",
@@ -30,8 +30,8 @@
     }
   },
   "action": {
+    "lane": "translations",
     "workflow": "m365-weekly-translations.lock.yml",
-    "status": "dispatched",
-    "lane": "translations"
+    "status": "dispatched"
   }
 }
