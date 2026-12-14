@@ -1,15 +1,15 @@
 {
   "meta": {
-    "runId": "48524904238",
-    "generatedAt": "2026-12-10T10:26:18.8030474+00:00",
+    "runId": "49260040310",
+    "generatedAt": "2026-12-14T09:59:36.8464391+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 89,
+    "total": 86,
     "majorChanges": 27,
-    "highSeverity": 2,
+    "highSeverity": 1,
     "actionRequired": 12,
     "actionDueWithin30Days": 0,
     "updatedLast7Days": 9
@@ -17,7 +17,7 @@
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 51
+      "count": 49
     },
     {
       "name": "Microsoft Entra",
@@ -25,10 +25,75 @@
     },
     {
       "name": "Microsoft 365 Copilot Chat",
-      "count": 12
+      "count": 11
     }
   ],
   "messages": [
+    {
+      "id": "MC1450133",
+      "title": "Microsoft Entra: Users can register a passkey or passwordless sign-in as their first multifactor authentication method",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-08-07T21:55:44.0000000+00:00",
+      "endDateTime": "2027-05-03T07:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-11T21:59:18.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "Updated December 11, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nUsers will soon be able to register a passkey as their first multifactor authentication method. Previously, people had to set up an alternate MFA method like SMS or Voice before they could add a passkey (FIDO2), Windows Hello for Business, macOS Platform SSO. That extra step pushed users toward weaker methods and slowed the move to phishing-resistant sign-in. Now password-only users can go straight to a passkey, making it easier to adopt strong authentication from day one. As part of this work, we will also be enabling Authenticator App passwordless sign-in to be a user's first registered MFA method.\n[Rollout schedule]\nThis feature will roll out in phases:\n• Phase 1: Support for synced passkeys, Microsoft Entra passkeys on Windows, and FIDO2 security keys. General Availability (Worldwide, GCC): We will begin rolling out in mid-December 2026 (previously early November 2026) and expect to complete by late January 2027 (previously late November 2026).\n• Phase 2: Support for Windows Hello for Business, macOS Platform SSO, Authenticator App passkey, and Authenticator App passwordless sign-in. General Availability (Worldwide, GCC): We will begin rolling out in late January 2027 (previously early January 2027) and expect to complete by late March 2027 (previously late February 2027).\n[Impact on your organization]\nWho is affected\n• Users who have not yet registered a multifactor authentication method\n• Identity and security administrators responsible for authentication onboarding and registration policies\nPlatforms and services\n• Microsoft Entra ID\n• Passkeys (FIDO2)\n• Windows Hello for Business\n• macOS Platform SSO\n• Microsoft Authenticator passwordless sign-in\nWhat will happen\n• Password-only users will be able to register passkeys or passwordless sign-in as their first MFA method.\n• Users will no longer need to register a method such as SMS or voice before registering a passkey (FIDO2), Windows Hello for Business, macOS Platform SSO, or Authenticator passwordless sign-in.\n• Organizations may see reduced registration friction and increased adoption of phishing-resistant authentication methods.\n• Users who are enabled for passkeys will be prompted to register a passkey by default when completing applicable registration experiences, including those triggered by multifactor authentication (MFA) enforcement and Conditional Access authentication strengths. Security Defaults MFA registration prompts will adopt this experience in January–February 2027.\n[Action required and recommendations]\nNo action is required for this change.\nWe recommend that administrators:\n• Review Conditional Access policies related to security information registration.\n• Consider requiring MFA to register security information if additional verification is required by your organization.\n• Review your user onboarding and registration guidance and update it as needed to reflect that eligible users may be prompted to register a passkey by default.\nLearn more\n• (To be updated closer to rollout) Register a synced passkey (FIDO2) | Authentication | Microsoft Entra ID | Microsoft Learn\n[Compliance considerations]\nQuestionAnswer\nDoes the change include an admin control?Yes. Administrators can control which authentication methods users are allowed to register through existing Microsoft Entra authentication method policies and Conditional Access policies.\nDoes the change affect access or authentication controls?Yes. The update changes how users register multifactor authentication methods by allowing eligible users to register supported passkeys or passwordless authentication methods as their first MFA method.\nCan administrators govern the feature through existing Microsoft Entra controls?Yes. Administrators retain control over the feature through Microsoft Entra authentication method policies and Conditional Access configurations.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Entra will allow users to register passkeys or passwordless sign-in as their first multifactor authentication method, removing the need to register weaker methods first. The rollout begins mid-December 2026, improving phishing-resistant authentication adoption with admin controls via existing policies."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/entra/identity/authentication/how-to-register-passkey"
+      ]
+    },
+    {
+      "id": "MC1450134",
+      "title": "(Updated) Microsoft Entra: Windows Hello for Business and macOS Platform SSO as standalone MFA factors",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-08-07T21:56:10.0000000+00:00",
+      "endDateTime": "2027-03-01T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-11T21:56:11.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft Entra"
+      ],
+      "tags": [
+        "Admin impact",
+        "Feature update",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
+      "bodyText": "Updated December 11, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nMicrosoft Entra will soon recognize Windows Hello for Business (WHfB) and macOS Platform Single Sign-On (PSSO) as standalone multifactor authentication (MFA) factors in supported authentication scenarios.\nToday, WHfB and macOS PSSO can satisfy MFA requirements during primary sign-in, but users may still be required to register and use an additional passkey or authentication method for certain step-up authentication prompts, Authentication Strength policies, and sign-in frequency checks.\nAfter this rollout, users who authenticate with WHfB or macOS PSSO will be able to satisfy supported MFA requirements without registering an additional passkey. This change helps organizations expand the use of phishing-resistant authentication methods and reduce reliance on less secure authentication methods. As part of this change, a user's WHfB and macOS PSSO credentials will be displayed in My Security Info as auto-registered passkeys.\n[Rollout schedule]\n• Phase 1: WHfB or macOS PSSO satisfy supported MFA requirements at sign-in, including step-up prompts, Authentication Strength policies and sign-in frequency checks General Availability (Worldwide and GCC): Beginning in early December 2026 (previously early November 2026) and expected to complete in mid-January 2027 (previously late December 2026).\n• Phase 2: WHfB or macOS PSSO count toward a user being MFA-capable in My Security Info General Availability (Worldwide and GCC): Beginning in early January 2027 (previously early November 2026) and expected to complete in late January 2027 (previously late December 2026).\n[Impact on your organization]\nWho is affected\n• Organizations using Microsoft Entra ID\n• Users who authenticate with Windows Hello for Business\n• Users who authenticate with macOS Platform SSO\n• Organizations using Conditional Access Authentication Strength policies\nPlatforms and services\n• Microsoft Entra ID\n• Windows Hello for Business\n• macOS Platform SSO\n• Conditional Access\n• Authentication Strength policies\nWhat will happen\nAfter rollout:\n• Users signing in with WHfB or macOS PSSO can complete supported MFA challenges without requiring a separate passkey.\n• WHfB and macOS PSSO will satisfy supported MFA requirements for step-up authentication scenarios.\n• WHfB and macOS PSSO can be used during 2FA to satisfy supported Authentication Strength policy requirements.\n• WHfB and macOS PSSO can be used during 2FA to satisfy supported sign-in frequency challenge requirements.\n• Users whose only MFA method is WHfB or macOS PSSO will be considered MFA-capable.\n• Users who sign in with only a password will no longer be automatically prompted to register an additional MFA method if WHfB or macOS PSSO is their only registered MFA credential.\n• Users with WHfB or macOS PSSO credentials, will be able to see them listed in My Security Info as auto-registered passkeys.\n[Action required and recommendations]\nNo configuration changes are required.\nWe recommend reviewing user onboarding and MFA registration processes before rollout. Because WHfB and macOS PSSO credentials are device-bound, users may not be able to complete MFA challenges from devices where those credentials are not available.\nRecommended actions:\n• Update onboarding guidance to ensure users register at least one portable MFA method.\n• Consider requiring users to register a synced passkey or Microsoft Authenticator passkey in addition to WHfB or macOS PSSO.\n• Review custom Authentication Strength policies to confirm WHfB and macOS PSSO are allowed where appropriate.\n• Update user documentation because users with only WHfB or macOS PSSO registered will no longer be automatically guided to register an additional MFA method.\nLearn more (To be updated closer to GA rollout.)\n• Plan a Windows Hello for Business deployment | Security | Windows | Microsoft Learn\n• Prepare users to provision and use Windows Hello for Business | Security | Windows | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft Entra will recognize Windows Hello for Business and macOS Platform SSO as standalone MFA factors starting December 2026, allowing these methods to satisfy MFA requirements without additional passkeys. Users’ credentials will auto-register as passkeys, enhancing phishing resistance. No configuration changes are needed, but onboarding guidance should be updated."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/",
+        "https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/prepare-users"
+      ]
+    },
     {
       "id": "MC1585918",
       "title": "Updated All settings experience for Copilot settings",
@@ -888,7 +953,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698434Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698436Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-10T10:26:23.8698437Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.8995278Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.8995279Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.899528Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1381,39 +1446,6 @@
       ]
     },
     {
-      "id": "MC1450134",
-      "title": "(Updated) Microsoft Entra: Windows Hello for Business and macOS Platform SSO as standalone MFA factors",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-07T21:56:10.0000000+00:00",
-      "endDateTime": "2027-01-29T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-27T22:54:39.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "Updated October 27, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nMicrosoft Entra will soon recognize Windows Hello for Business (WHfB) and macOS Platform Single Sign-On (PSSO) as standalone multifactor authentication (MFA) factors in supported authentication scenarios.\nToday, WHfB and macOS PSSO can satisfy MFA requirements during primary sign-in, but users may still be required to register and use an additional passkey or authentication method for certain step-up authentication prompts, Authentication Strength policies, and sign-in frequency checks.\nAfter this rollout, users who authenticate with WHfB or macOS PSSO will be able to satisfy supported MFA requirements without registering an additional passkey. This change helps organizations expand the use of phishing-resistant authentication methods and reduce reliance on less secure authentication methods. As part of this change, a user's WHfB and macOS PSSO credentials will be displayed in My Security Info as auto-registered passkeys.\n[Rollout schedule]\n• General Availability (Worldwide, GCC): Beginning in early November 2026 (previously early October) and expected to complete in late December 2026 (previously mid-December)\n[Impact on your organization]\nWho is affected\n• Organizations using Microsoft Entra ID\n• Users who authenticate with Windows Hello for Business\n• Users who authenticate with macOS Platform SSO\n• Organizations using Conditional Access Authentication Strength policies\nPlatforms and services\n• Microsoft Entra ID\n• Windows Hello for Business\n• macOS Platform SSO\n• Conditional Access\n• Authentication Strength policies\nWhat will happen\nAfter rollout:\n• Users signing in with WHfB or macOS PSSO can complete supported MFA challenges without requiring a separate passkey.\n• WHfB and macOS PSSO will satisfy supported MFA requirements for step-up authentication scenarios.\n• WHfB and macOS PSSO can be used during 2FA to satisfy supported Authentication Strength policy requirements.\n• WHfB and macOS PSSO can be used during 2FA to satisfy supported sign-in frequency challenge requirements.\n• Users whose only MFA method is WHfB or macOS PSSO will be considered MFA-capable.\n• Users who sign in with only a password will no longer be automatically prompted to register an additional MFA method if WHfB or macOS PSSO is their only registered MFA credential.\n• Users with WHfB or macOS PSSO credentials, will be able to see them listed in My Security Info as auto-registered passkeys.\n[Action required and recommendations]\nNo configuration changes are required.\nWe recommend reviewing user onboarding and MFA registration processes before rollout. Because WHfB and macOS PSSO credentials are device-bound, users may not be able to complete MFA challenges from devices where those credentials are not available.\nRecommended actions:\n• Update onboarding guidance to ensure users register at least one portable MFA method.\n• Consider requiring users to register a synced passkey or Microsoft Authenticator passkey in addition to WHfB or macOS PSSO.\n• Review custom Authentication Strength policies to confirm WHfB and macOS PSSO are allowed where appropriate.\n• Update user documentation because users with only WHfB or macOS PSSO registered will no longer be automatically guided to register an additional MFA method.\nLearn more (To be updated closer to GA rollout.)\n• Plan a Windows Hello for Business deployment | Security | Windows | Microsoft Learn\n• Prepare users to provision and use Windows Hello for Business | Security | Windows | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra will recognize Windows Hello for Business and macOS Platform SSO as standalone MFA factors starting early November 2026, allowing users to satisfy MFA without additional passkeys. No configuration changes are needed, but organizations should update onboarding and MFA registration guidance accordingly."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/",
-        "https://learn.microsoft.com/windows/security/identity-protection/hello-for-business/deploy/prepare-users"
-      ]
-    },
-    {
       "id": "MC1510951",
       "title": "(Updated) Windows updates are available for 2026 time zone changes in Canada",
       "category": "preventOrFixIssue",
@@ -1533,38 +1565,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1450133",
-      "title": "Microsoft Entra: Users can register a passkey or passwordless sign-in as their first multifactor authentication method",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-07T21:55:44.0000000+00:00",
-      "endDateTime": "2027-03-29T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-26T20:51:35.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
-      "bodyText": "Updated October 26, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nUsers will soon be able to register a passkey as their first multifactor authentication method. Previously, people had to set up an alternate MFA method like SMS or Voice before they could add a passkey (FIDO2), Windows Hello for Business, macOS Platform SSO. That extra step pushed users toward weaker methods and slowed the move to phishing-resistant sign-in. Now password-only users can go straight to a passkey, making it easier to adopt strong authentication from day one. As part of this work, we will also be enabling Authenticator App passwordless sign-in to be a user's first registered MFA method.\n[Rollout schedule]\nThis feature will roll out in phases:\nPhase 1: Support for synced passkeys, Microsoft Entra passkeys on Windows, and FIDO2 security keys.\nGeneral Availability (Worldwide, GCC): We will begin rolling out in early November 2026 (previously late October) and expect to complete by early January 2027 (previously late November 2026).\nPhase 2: Support for Windows Hello for Business, macOS Platform SSO, Authenticator App passkey, and Authenticator App passwordless sign-in.\nGeneral Availability (Worldwide, GCC): We will begin rolling out in early January 2026 and expect to complete by late February 2027.\n[Impact on your organization]\nWho is affected\n• Users who have not yet registered a multifactor authentication method\n• Identity and security administrators responsible for authentication onboarding and registration policies\nPlatforms and services\n• Microsoft Entra ID\n• Passkeys (FIDO2)\n• Windows Hello for Business\n• macOS Platform SSO\n• Microsoft Authenticator passwordless sign-in\nWhat will happen\n• Password-only users will be able to register passkeys or passwordless sign-in as their first MFA method.\n• Users will no longer need to register a method such as SMS or voice before registering a passkey (FIDO2), Windows Hello for Business, macOS Platform SSO, or Authenticator passwordless sign-in.\n• Organizations may see reduced registration friction and increased adoption of phishing-resistant authentication methods.\n• Users who are enabled for passkeys will be prompted to register a passkey by default when completing applicable registration experiences, including those triggered by multifactor authentication (MFA) enforcement and Conditional Access authentication strengths. Security Defaults MFA registration prompts will adopt this experience in January–February 2027.\n[Action required and recommendations]\nNo action is required for this change.\nWe recommend that administrators:\n• Review Conditional Access policies related to security information registration.\n• Consider requiring MFA to register security information if additional verification is required by your organization.\n• Review your user onboarding and registration guidance and update it as needed to reflect that eligible users may be prompted to register a passkey by default.\nLearn more\n• (To be updated closer to rollout) Register a synced passkey (FIDO2) | Authentication | Microsoft Entra ID | Microsoft Learn\n[Compliance considerations]\nQuestionAnswer\nDoes the change include an admin control?Yes. Administrators can control which authentication methods users are allowed to register through existing Microsoft Entra authentication method policies and Conditional Access policies.\nDoes the change affect access or authentication controls?Yes. The update changes how users register multifactor authentication methods by allowing eligible users to register supported passkeys or passwordless authentication methods as their first MFA method.\nCan administrators govern the feature through existing Microsoft Entra controls?Yes. Administrators retain control over the feature through Microsoft Entra authentication method policies and Conditional Access configurations.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra will allow users to register passkeys or passwordless sign-in as their first multifactor authentication method, removing the prior requirement to set up alternate MFA methods first. The phased rollout begins November 2026, aiming to simplify strong authentication adoption and reduce registration friction."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/identity/authentication/how-to-register-passkey"
-      ]
     },
     {
       "id": "MC1526468",
@@ -1693,36 +1693,6 @@
       "officialDocumentUrls": []
     },
     {
-      "id": "MC1509797",
-      "title": "Support for Office LTSC 2021 and additional apps ended on October 13, 2026",
-      "category": "planForChange",
-      "severity": "high",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-15T23:09:32.0000000+00:00",
-      "endDateTime": "2026-12-13T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-15T23:09:40.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 高 です。",
-      "bodyText": "[What and Why:]\nAs previously communicated, support for Office LTSC 2021 ended on October 13, 2026. Microsoft no longer provides security updates, bug fixes, or technical support for this version of Office. Although the applications may continue to function, using unsupported software could expose your organization to potential security and compliance risks, system incompatibilities, and other issues.\nSupport for Visio LTSC 2021, Project LTSC 2021, and several other products also ended on October 13, 2026. Organizations that continue to use these products should transition to a supported version as soon as possible to receive ongoing security updates, bug fixes, and technical support.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): Support for Office LTSC 2021, Visio LTSC 2021, Project LTSC 2021, and other affected products ended on October 13, 2026.\n[Impact on Your Organization:]\nDevices running Office LTSC 2021 or another affected product no longer receive security updates, bug fixes, or technical assistance. The applications do not automatically stop working, but continued use of unsupported software may increase your organization's exposure to security and compliance risks and could result in compatibility or reliability issues.\n[Action Required/Recommendations:]\nIdentify any devices in your organization that are still running Office LTSC 2021 or another affected product and move them to a supported solution.\nFor most organizations, we recommend upgrading devices to a Microsoft 365 or Office 365 suite that includes Microsoft 365 Apps for enterprise or Microsoft 365 Apps for business. Microsoft 365 Apps provides always-up-to-date versions of familiar apps like Word, Excel, and PowerPoint for desktop, mobile, and web with continuous support under the Modern Lifecycle Policy, and is eligible for use with Microsoft Copilot.\n• Enterprises should review Microsoft 365 E3, Office 365 E3, or Microsoft 365 Apps for enterprise.\n• Organizations with fewer than 300 users should review Microsoft 365 Business Premium, Microsoft 365 Business Standard, or Microsoft 365 Apps for business.\nFor scenarios that require a fully disconnected solution, we recommend upgrading to Office LTSC 2024. Office LTSC 2024 is Microsoft's current supported on-premises version of Office for commercial customers and is supported until October 2029 under the Fixed Lifecycle Policy.\nResources:\n• Read the upgrade guidance for an overview of how to move from Office LTSC 2021 to Microsoft 365 Apps.\n• Consider engaging Microsoft FastTrack, a Microsoft support service, for moving to Microsoft 365.\nTake action now to help maintain security, compliance, and access to supported Office apps.\n[Compliance considerations:]\nQuestionAnswer\nDoes the change modify, interrupt, or disable any Microsoft 365 service capability?Yes. Support for Office LTSC 2021 and other affected products ended on October 13, 2026. Organizations should move to supported versions to receive ongoing updates and support.\nDoes the change require admin action?Yes. Admins should identify affected devices and move them to a supported Microsoft 365 Apps, Office, Visio, or Project version as appropriate.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Support for Office LTSC 2021 and related apps ended on October 13, 2026, with no more security updates or support. Organizations should upgrade to Microsoft 365 Apps or Office LTSC 2024 to maintain security, compliance, and support. Admins must identify and update affected devices promptly."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-us/lifecycle/faq/fixed-policy"
-      ]
-    },
-    {
       "id": "MC1509789",
       "title": "Microsoft Edge: Browser-native XSLT will be disabled by default",
       "category": "planForChange",
@@ -1813,46 +1783,6 @@
         "https://learn.microsoft.com/entra/identity/enterprise-apps/grant-admin-consent",
         "https://learn.microsoft.com/graph/api/serviceprincipal-post-approleassignments?view=graph-rest-1.0",
         "https://learn.microsoft.com/graph/permissions-reference"
-      ]
-    },
-    {
-      "id": "MC1440972",
-      "title": "(Updated) Microsoft Edge: Upgraded Copilot new tab page",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-07-27T22:59:03.0000000+00:00",
-      "endDateTime": "2026-12-14T07:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-13T20:46:08.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated October 13, 2026: We have updated the timeline. Thank you for your patience.\n[What and why]\nMicrosoft Edge is introducing an upgraded Copilot new tab page that brings Microsoft 365 Copilot chat, web search, and work content into a single experience. Users can search the web, navigate to websites, interact with Microsoft 365 Copilot, and access relevant work content from a single experience.\nThe updated experience includes enhanced Copilot chat integration, compose capabilities, suggested actions, curated work content, and a refreshed design to help users complete tasks more efficiently.\nThis message is associated with Microsoft 365 Roadmap ID 566703.\n[Rollout schedule]\n• Public Preview: Beginning in late September 2026 (previously early September) and expected to complete by mid-October 2026 (previously mid-September)\n• General Availability (Worldwide): Beginning in early November 2026 (previously mid-October)\n[Impact on your organization]\nWho is affected\n• Users in your organization who have the Copilot new tab page enabled in Microsoft Edge.\n• Users who do not have the Copilot new tab page enabled will continue to see the existing new tab page experience.\n• To access this experience, users must have a Microsoft 365 Copilot license.\nPlatforms and services\n• Microsoft Edge\n• Microsoft 365 Copilot\nWhat will happen\nThe Copilot new tab page is off by default.\nWhen enabled, users will see:\n• An updated search box for navigating to websites, searching the web, or sending a query to Microsoft 365 Copilot.\n• Enhanced Copilot chat and compose capabilities.\n• Suggested actions and work content to help users begin and complete tasks.\n• Work cards that may surface organizational content such as files and calendar events.\n• A refreshed design, app launcher, pinned quick links, and updated theme settings.\n• Starting in September 2026, Discover feed and feed toggle functionality will be limited. We plan to continue improving and expanding these capabilities as the Copilot new tab page evolves\n• A Discover feed with curated news and content where supported.\nAdmins can enable the Copilot new tab page through the Microsoft Edge management service using the CopilotNewTabPageEnabled policy and assign the configuration to all users or selected Microsoft Entra groups.\nDepending on organizational policy settings, users may be able to disable the experience after it has been enabled.\nUsers who are not enabled will continue to see the existing Microsoft Edge new tab page.\n[Action required and recommendations]\nThe Copilot new tab page is off by default. No admin action required before rollout as this change applies only to organizations that enabled the Copilot new tab page via CopilotNewTabPageEnabled. If your organization has enabled this policy, users will automatically see the upgraded Copilot new tab page. If the policy is not configured or is disabled, there is no change to your users' new tab page experience.\nIf your organization plans to enable the experience, we recommend that you:\n• Review your current Microsoft Edge and Copilot new tab page configuration.\n• Determine which users or Microsoft Entra groups should receive the experience.\n• Verify that affected users have a Microsoft 365 Copilot license.\n• Evaluate the effect of surfacing organizational files and calendar events through work cards.\n• Review applicable AI governance and compliance requirements before enabling the experience.\n• Notify affected users about the updated new tab page.\n• Update relevant user guidance, training, and support documentation.\nLearn more\n• Configure the Copilot new tab page | Microsoft Edge | Microsoft Learn\n[Compliance considerations]\nQuestionAnswer\nDoes this change introduce or significantly modify AI, ML, or agent capabilities that interact with or provide access to customer data?Yes. The upgraded Copilot new tab page integrates Microsoft 365 Copilot chat and can surface organizational content, including files and calendar events, through work cards and suggested prompts.\nDoes this change provide end users with a new way to interact with generative AI?Yes. Users can send queries directly to Microsoft 365 Copilot from the new tab page search box and access integrated Copilot chat functionality within the Microsoft Edge new tab experience.\nDoes this change include an admin control?Yes. Administrators can enable the Copilot new tab page through the Microsoft Edge management service and assign the configuration to all users or selected Microsoft Entra groups.\nCan users enable or disable the feature themselves?Yes. Depending on organizational settings, users may be able to turn off the Copilot new tab page experience and switch between Work cards and Chat chips.\nCan the feature be controlled through Microsoft Entra ID group membership?Yes. Administrators can assign the Copilot new tab page configuration to one or more Microsoft Entra groups.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "566703"
-        },
-        {
-          "name": "Summary",
-          "value": "Microsoft Edge is upgrading the Copilot new tab page to integrate Microsoft 365 Copilot chat, web search, and work content in one experience with enhanced chat, compose features, suggested actions, and a refreshed design. Rollout begins late September 2026, requiring a Copilot license and admin enablement."
-        },
-        {
-          "name": "Platforms",
-          "value": "Web"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page"
       ]
     },
     {
@@ -1948,37 +1878,6 @@
       "officialDocumentUrls": [
         "https://learn.microsoft.com/en-us/sharepoint/brand-center-overview",
         "https://learn.microsoft.com/en-us/sharepoint/brand-fonts"
-      ]
-    },
-    {
-      "id": "MC1462915",
-      "title": "(Updated) Allow connections to copilot.cloud.microsoft before the Copilot URL redirect",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-08-27T22:04:16.0000000+00:00",
-      "endDateTime": "2026-12-14T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-08T18:57:24.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "Updated message"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "Updated October 8, 2026: We have updated the content. thank you for your patience.\n[What and why:]\nAs communicated in MC1454108, beginning in early September, 2026, Microsoft will start redirecting users from m365.cloud.microsoft to copilot.cloud.microsoft in organizations where access to copilot.cloud.microsoft is available. Organizations who may have blocked connection to copilot.cloud.microsoft will be redirected in October.\nBackend services and Copilot in Edge will require connection to *.cloud.microsoft. To avoid disruption to Copilot access across the web app, desktop app, and Edge experience, review your organization's network and security controls to confirm that users can connect to *.cloud.microsoft.\n[Rollout schedule:]\n• In early September, 2026, Microsoft will redirect users from m365.cloud.microsoft to copilot.cloud.microsoft in organizations where access to copilot.cloud.microsoft is available.\n• In early November, 2026 Microsoft will redirect the remaining users who had not been redirected in early September. If your organization cannot complete the required configuration before the redirect, contact your Microsoft account representative to discuss available options.\n[Impact on your organization:]\nWhen the Copilot web app transitions from m365.cloud.microsoft to copilot.cloud.microsoft, users will be automatically redirected. If device, network, proxy, firewall, security gateway, or similar controls block URLs within *.cloud.microsoft, affected users may be unable to use Copilot in the web app, desktop app, and Microsoft Edge experience. Review these controls and allow the required domain before the redirect begins.\nThe redirect remains within the *.cloud.microsoft domain and retains its security, compliance, and enterprise allow-listing properties. Organizations that follow the recommendednetwork configurations for Microsoft 365 Copilot do not need additional network changes.\n[Action required / Recommendations:]\n• You can validate connectivity to the *.cloud.microsoft domain by using the Microsoft 365 Connectivity Test tool. Use the connectivity tool to validate connectivity to *.cloud.microsoft and confirm that your network and security controls allow access before the redirect applies to your organization. If you find out your organization blocks connection to *.cloud.microsoft, contact your Microsoft account representative before September 10, 2026 to discuss available options.\n• Confirm that copilot.cloud.microsoft is not blocked in your environment. Review legacy filtering rules, URL category restrictions, proxy policies, firewall rules, tenant restrictions, Conditional Access policies, and app control policies, and update them if needed.\n• Add *.cloud.microsoft to your organization’s allow lists. If you have questions about tenant-specific network configurations and allow list requirements, you can contact your Microsoft support team for guidance based on your specific environment. Note: Microsoft does not support allowing partial or only selected Microsoft 365 application URLs within the *.cloud.microsoft domain. Allow the entire *.cloud.microsoft domain to maintain service reliability and avoid disruptions.\n• Confirm that your environment aligns with the recommended network requirements for Microsoft 365 Copilot.\n• Coordinate with teams that manage network security, proxy services, firewalls, secure web gateways, SSE/SASE platforms, or third-party filtering solutions to ensure traffic to *.cloud.microsoft is permitted.\n• If preventing personal Microsoft account sign-ins is the reason your organization blocks copilot.cloud.microsoft, consider using TenantRestrictions as the targeted control. This control allows your organization to restrict authentication with personal Microsoft accounts on managed networks or devices, while still permitting access to the Copilot service URL.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Starting September 2026, Microsoft will redirect users from m365.cloud.microsoft to copilot.cloud.microsoft. Organizations must allow connections to *.cloud.microsoft in network and security controls to avoid Copilot access disruptions. Validate connectivity, update allow lists, and coordinate with security teams before the redirect."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/external-id/tenant-restrictions-v2",
-        "https://learn.microsoft.com/microsoft-365/copilot/microsoft-365-copilot-requirements"
       ]
     },
     {
