@@ -357,7 +357,7 @@
         "9936804412a7b17d0ceb58d294c218a0f09a576babaaf83b9fc9bb27993c2a49"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:38:07.156092+00:00",
+      "checkedAt": "2026-12-16T22:22:34.446843+00:00",
       "documents": [],
       "reviewHash": "cdfbf21bc6b2823de91d97c9c0548929b8e57e8133b554f9051144f63885257f",
       "query": "Microsoft azure protection multifactor authentication",
@@ -378,7 +378,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:38:10.322055+00:00",
+      "nextAttemptAt": "2026-12-19T22:22:37.277118+00:00",
       "variants": {
         "e3d50645a6ddc3573a45880beda39c2daabed3199a1735b8327574d7134dd01a": {
           "sourceHashes": [
@@ -1673,7 +1673,7 @@
         "ceffd9a6d7e923e1b3e66b175a8d85f9da43fdbd8bdd6229c2f1529175ac0cac"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:34.779488+00:00",
+      "checkedAt": "2026-12-16T22:20:54.356875+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot chat session persistence",
@@ -1689,14 +1689,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:34.785328+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:54.363036+00:00",
       "variants": {
         "095859f9942823690ff09215b8af7e03325aa6db8af2dcf1a5af3a31194be0af": {
           "sourceHashes": [
             "095859f9942823690ff09215b8af7e03325aa6db8af2dcf1a5af3a31194be0af"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:31.448373+00:00",
+          "checkedAt": "2026-12-16T22:20:50.704677+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot chat session persistence",
@@ -1712,7 +1712,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:34.548676+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:53.888672+00:00"
         }
       }
     },
@@ -1995,7 +1995,7 @@
         "dc2ca0e6d1f35b4147313f90ef95d5e32670caddb179ad4daf5bafda215f6a66"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:38.312877+00:00",
+      "checkedAt": "2026-12-16T22:20:58.861481+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot read aloud voice",
@@ -2011,14 +2011,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:38.319157+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:58.870025+00:00",
       "variants": {
         "0b19cdf37900446da6368c2b3fd5f0ced13afead7eba05698c26ac05ef57eb74": {
           "sourceHashes": [
             "0b19cdf37900446da6368c2b3fd5f0ced13afead7eba05698c26ac05ef57eb74"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:35.015449+00:00",
+          "checkedAt": "2026-12-16T22:20:54.770520+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot read aloud voice",
@@ -2034,7 +2034,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:38.084114+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:58.442870+00:00"
         }
       }
     },
@@ -3090,7 +3090,7 @@
         "3b6321458888ff5440650dc89f5c3d8d385f513a234d10dd74ff4123c72cbb38"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:04.240449+00:00",
+      "checkedAt": "2026-12-16T22:20:19.858990+00:00",
       "documents": [],
       "reviewHash": "9d88c949c892d750c9df90aba5b72abc56952119727ccb644492284392e5fce9",
       "query": "Microsoft entra authentication external content security policy",
@@ -3111,14 +3111,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:04.245017+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:19.864768+00:00",
       "variants": {
         "251a331fc4e60310d51e710237c8bfe9e76f5266806789fdb0ac9a34b53a10af": {
           "sourceHashes": [
             "251a331fc4e60310d51e710237c8bfe9e76f5266806789fdb0ac9a34b53a10af"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:00.862262+00:00",
+          "checkedAt": "2026-12-16T22:20:16.749788+00:00",
           "documents": [],
           "reviewHash": "9d88c949c892d750c9df90aba5b72abc56952119727ccb644492284392e5fce9",
           "query": "Microsoft entra authentication external content security policy",
@@ -3139,7 +3139,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:04.009515+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:19.455230+00:00"
         }
       }
     },
@@ -3148,7 +3148,7 @@
         "543e8d9bcae3344978e16de5c2f2d59f37519f9de0acf2887bb14ade39c5cd11"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:41.910049+00:00",
+      "checkedAt": "2026-12-16T22:21:03.200522+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft excel insert data image retirement",
@@ -3164,14 +3164,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:41.915131+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:03.207140+00:00",
       "variants": {
         "06a2fa059db0c8eeeda27d6bafd1b76b41f6f5dbd5ccb297984f060f336af079": {
           "sourceHashes": [
             "06a2fa059db0c8eeeda27d6bafd1b76b41f6f5dbd5ccb297984f060f336af079"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:38.547765+00:00",
+          "checkedAt": "2026-12-16T22:20:59.276600+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft excel insert data image retirement",
@@ -3187,7 +3187,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:41.680075+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:02.792771+00:00"
         }
       }
     },
@@ -3612,7 +3612,7 @@
             "dd8a21018f9e7d4440904cafff9220b1b5484c45bc49722bed091920cdfb87aa"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:34.737656+00:00",
+          "checkedAt": "2026-12-16T22:19:49.002109+00:00",
           "documents": [],
           "reviewHash": "34bd26683dd9d26ae9c68c94feaabc5f8806cc12b952d418c87104dbcfb7ea67",
           "query": "Microsoft entra passkey fido2 migration",
@@ -3633,14 +3633,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:34.743041+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:49.009295+00:00"
         },
         "b2c89192c4585f88d95b691152c5edb6dc574313599a35cc18e710b5927bbb6d": {
           "sourceHashes": [
             "b2c89192c4585f88d95b691152c5edb6dc574313599a35cc18e710b5927bbb6d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:31.664270+00:00",
+          "checkedAt": "2026-12-16T22:19:45.737490+00:00",
           "documents": [],
           "reviewHash": "34bd26683dd9d26ae9c68c94feaabc5f8806cc12b952d418c87104dbcfb7ea67",
           "query": "Microsoft entra passkey fido2 migration",
@@ -3661,7 +3661,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:34.508817+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:48.593022+00:00"
         },
         "d7e9c514b24d15614cc4e2cb2ce9f3e9355ba2d23d70d15a3c9b6c13dc78f83c": {
           "sourceHashes": [
@@ -4072,7 +4072,7 @@
         "86213651975c86bc81fd3c40f1fce3ae94776d6943a3383705299aea376607df"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:42.148365+00:00",
+      "checkedAt": "2026-12-16T22:21:03.585176+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot chat entity inserts input",
@@ -4089,14 +4089,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:46.730480+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:08.424895+00:00",
       "variants": {
         "d91c0248111765f3bf2f7746164e01171b237a1b431475133de8a578f0d7c91c": {
           "sourceHashes": [
             "d91c0248111765f3bf2f7746164e01171b237a1b431475133de8a578f0d7c91c"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:46.958945+00:00",
+          "checkedAt": "2026-12-16T22:21:08.797412+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot chat entity inserts input",
@@ -4113,14 +4113,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:46.971963+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:08.813571+00:00"
         },
         "f74a9f99ab2eaac9368809991b11bc8ddc4397e6c90064fe98a6f7f5d919b583": {
           "sourceHashes": [
             "f74a9f99ab2eaac9368809991b11bc8ddc4397e6c90064fe98a6f7f5d919b583"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:47.199041+00:00",
+          "checkedAt": "2026-12-16T22:21:09.219437+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot chat entity inserts input",
@@ -4137,7 +4137,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:47.211630+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:09.234960+00:00"
         }
       }
     },
@@ -4146,7 +4146,7 @@
         "dcdb67f42e2d3ca403edeec94b2ef09db485a24a6ab688e106e33101e5fc7513"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:45.023022+00:00",
+      "checkedAt": "2026-12-16T22:19:58.969030+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot app branded footer customization",
@@ -4163,14 +4163,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:45.032978+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:58.984842+00:00",
       "variants": {
         "9e7765839f676496f0e9623d0099420e3ebd167e147488b0232fc676838d865e": {
           "sourceHashes": [
             "9e7765839f676496f0e9623d0099420e3ebd167e147488b0232fc676838d865e"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:44.788102+00:00",
+          "checkedAt": "2026-12-16T22:19:58.549497+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot app branded footer customization",
@@ -4187,14 +4187,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:44.798070+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:58.565686+00:00"
         },
         "181d4db98232b493c69028330853ec32ea26b44eaa3fd348f19de59d83d18cfa": {
           "sourceHashes": [
             "181d4db98232b493c69028330853ec32ea26b44eaa3fd348f19de59d83d18cfa"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:44.551546+00:00",
+          "checkedAt": "2026-12-16T22:19:58.125856+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot app branded footer customization",
@@ -4211,14 +4211,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:44.561546+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:58.142130+00:00"
         },
         "0f46dc86f93a01e77b4b097c78ea242d1206b789dc83a5c30297dd527fce2dbb": {
           "sourceHashes": [
             "0f46dc86f93a01e77b4b097c78ea242d1206b789dc83a5c30297dd527fce2dbb"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:38.688962+00:00",
+          "checkedAt": "2026-12-16T22:19:52.966711+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot app branded footer customization",
@@ -4235,7 +4235,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:44.321822+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:57.717200+00:00"
         }
       }
     },
@@ -4376,7 +4376,7 @@
         "b68601baffd8353e22033a44ab6bc1cdd0d5592ae5b3e1bda5e42d69ba10f175"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:52.559356+00:00",
+      "checkedAt": "2026-12-16T22:21:14.726575+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot license request custom flow",
@@ -4393,14 +4393,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:52.568881+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:14.738626+00:00",
       "variants": {
         "9ab18ff24aeea9915baca6238161145254c11548b7c54dd34bfee75d03a21a81": {
           "sourceHashes": [
             "9ab18ff24aeea9915baca6238161145254c11548b7c54dd34bfee75d03a21a81"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:47.437487+00:00",
+          "checkedAt": "2026-12-16T22:21:09.639730+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot license request custom flow",
@@ -4417,7 +4417,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:52.328564+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:14.318844+00:00"
         }
       }
     },
@@ -4426,7 +4426,7 @@
         "6294818cd86667e713c6a5470dcfb54bbb9c17e10af8682112b4382ca8864a9f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:57.824138+00:00",
+      "checkedAt": "2026-12-16T22:21:20.189957+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot mobile app chat first design",
@@ -4443,14 +4443,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:57.835405+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:20.205459+00:00",
       "variants": {
         "061cc116018ae5e5252583a18f5842ecc7ea931ebdd89155e11a9542de54dbb6": {
           "sourceHashes": [
             "061cc116018ae5e5252583a18f5842ecc7ea931ebdd89155e11a9542de54dbb6"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:52.797914+00:00",
+          "checkedAt": "2026-12-16T22:21:15.146650+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot mobile app chat first design",
@@ -4467,7 +4467,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:57.592846+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:19.782228+00:00"
         }
       }
     },
@@ -5326,7 +5326,7 @@
         "38f619d944cb4eb296c496463bde8c5717a9a09aad431103c44c365a73136564"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:45.260128+00:00",
+      "checkedAt": "2026-12-16T22:19:59.324920+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot excel",
@@ -5342,14 +5342,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:48.325613+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:02.443179+00:00",
       "variants": {
         "ddfdd222dde50bed5e6785b528b18830a24e2fbbd72fea722e1201f16a9d89de": {
           "sourceHashes": [
             "ddfdd222dde50bed5e6785b528b18830a24e2fbbd72fea722e1201f16a9d89de"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:48.556441+00:00",
+          "checkedAt": "2026-12-16T22:20:02.817884+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot excel",
@@ -5365,7 +5365,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:48.564559+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:02.828093+00:00"
         }
       }
     },
@@ -5646,7 +5646,7 @@
         "3e6aa42f33925469f0301cdd4fb53e61e3e2dfdcfa859f9d2c5d229b67921aad"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:04.474253+00:00",
+      "checkedAt": "2026-12-16T22:20:20.269120+00:00",
       "documents": [],
       "reviewHash": "f0b4d878f78ffcf219d21198dc48bd749b9f5d2a881046b71bcc536de55ecb54",
       "query": "Microsoft esignature recipient groups",
@@ -5667,14 +5667,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:07.271031+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:23.006601+00:00",
       "variants": {
         "4e5cd51809af5e87fb6170bed31263ae10c6c81a3076fc7caa50a855ca337cf5": {
           "sourceHashes": [
             "4e5cd51809af5e87fb6170bed31263ae10c6c81a3076fc7caa50a855ca337cf5"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:07.502394+00:00",
+          "checkedAt": "2026-12-16T22:20:23.419182+00:00",
           "documents": [],
           "reviewHash": "f0b4d878f78ffcf219d21198dc48bd749b9f5d2a881046b71bcc536de55ecb54",
           "query": "Microsoft esignature recipient groups",
@@ -5695,14 +5695,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:07.505575+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:23.425198+00:00"
         },
         "dbb767f983b67b9da0a7a0f4f44a643046a3e2a9fa3073e525e002576555ff85": {
           "sourceHashes": [
             "dbb767f983b67b9da0a7a0f4f44a643046a3e2a9fa3073e525e002576555ff85"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:07.967315+00:00",
+          "checkedAt": "2026-12-16T22:20:24.272236+00:00",
           "documents": [],
           "reviewHash": "f0b4d878f78ffcf219d21198dc48bd749b9f5d2a881046b71bcc536de55ecb54",
           "query": "Microsoft esignature recipient groups",
@@ -5723,14 +5723,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:07.970532+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:24.278419+00:00"
         },
         "670b8d32ca1a35217b313b68cbd0e93f7a1bf57492e70683e8e92dd1303c0171": {
           "sourceHashes": [
             "670b8d32ca1a35217b313b68cbd0e93f7a1bf57492e70683e8e92dd1303c0171"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:07.735124+00:00",
+          "checkedAt": "2026-12-16T22:20:23.836900+00:00",
           "documents": [],
           "reviewHash": "f0b4d878f78ffcf219d21198dc48bd749b9f5d2a881046b71bcc536de55ecb54",
           "query": "Microsoft esignature recipient groups",
@@ -5751,7 +5751,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:07.738278+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:23.843186+00:00"
         }
       }
     },
@@ -6170,7 +6170,7 @@
         "e54ca80c582ce7e4683a1169e3354d16b212786b48de2a9e6c2d76fb46d6ee40"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:34.972451+00:00",
+      "checkedAt": "2026-12-16T22:19:49.411698+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft outlook windows copilot insights",
@@ -6186,14 +6186,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:38.456993+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:52.565165+00:00",
       "variants": {
         "a775ce0b3a1b80521f7c8216c66d415068b2507802cb568c4f783102eacb630f": {
           "sourceHashes": [
             "a775ce0b3a1b80521f7c8216c66d415068b2507802cb568c4f783102eacb630f"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:49.498626+00:00",
+          "checkedAt": "2026-12-16T22:20:04.421365+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft outlook windows copilot insights",
@@ -6209,14 +6209,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:49.505142+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:04.429496+00:00"
         },
         "a36a3c5aed5fd5f7a432062ef8524a12bdcd87e842034e888cac9c484d19b63c": {
           "sourceHashes": [
             "a36a3c5aed5fd5f7a432062ef8524a12bdcd87e842034e888cac9c484d19b63c"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:49.263077+00:00",
+          "checkedAt": "2026-12-16T22:20:04.060283+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft outlook windows copilot insights",
@@ -6232,14 +6232,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:49.269633+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:04.068126+00:00"
         },
         "70aaaf34b10741c26aa1a2e36104c8a6cad4f67df640b2bdac6b60552105c1a9": {
           "sourceHashes": [
             "70aaaf34b10741c26aa1a2e36104c8a6cad4f67df640b2bdac6b60552105c1a9"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:49.028074+00:00",
+          "checkedAt": "2026-12-16T22:20:03.634769+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft outlook windows copilot insights",
@@ -6255,14 +6255,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:49.034658+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:03.642813+00:00"
         },
         "019f9b8336c944e3b490df0d609b32e5fb3f4e8cc8deacbc59940d8f0f7d5eee": {
           "sourceHashes": [
             "019f9b8336c944e3b490df0d609b32e5fb3f4e8cc8deacbc59940d8f0f7d5eee"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:48.792676+00:00",
+          "checkedAt": "2026-12-16T22:20:03.221154+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft outlook windows copilot insights",
@@ -6278,7 +6278,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:48.799310+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:03.228990+00:00"
         }
       }
     },
@@ -6425,7 +6425,7 @@
         "87722c99ad6f6406990061ba75c185b4d051b355a5b9be5cfcb02f0c165bc929"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:01.667160+00:00",
+      "checkedAt": "2026-12-16T22:21:24.184799+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot notebooks",
@@ -6441,14 +6441,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:01.676334+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:24.197045+00:00",
       "variants": {
         "7503e9d7da7deee5063546b116ba312af67a1ba50d8ac053a527d777b230053b": {
           "sourceHashes": [
             "7503e9d7da7deee5063546b116ba312af67a1ba50d8ac053a527d777b230053b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:58.063318+00:00",
+          "checkedAt": "2026-12-16T22:21:20.611654+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot notebooks",
@@ -6464,7 +6464,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:01.436868+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:23.771868+00:00"
         }
       }
     },
@@ -6473,7 +6473,7 @@
         "0fa87f808babf1d30eb4581f51861754f52cced25828ef4721b4c44f2cfa4a4d"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:08.199771+00:00",
+      "checkedAt": "2026-12-16T22:20:24.684950+00:00",
       "documents": [],
       "reviewHash": "4345f5bf154bc2486573035a20b06e5fe129cef7bfdae83e90a7f0d14fdf8a3a",
       "query": "Microsoft teams meeting ai copilot",
@@ -6494,14 +6494,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:11.072005+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:27.449752+00:00",
       "variants": {
         "fac37a85400622c470730fc4f6537891c8ebbc085ea0b7384ec43f1584185c49": {
           "sourceHashes": [
             "fac37a85400622c470730fc4f6537891c8ebbc085ea0b7384ec43f1584185c49"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:11.770968+00:00",
+          "checkedAt": "2026-12-16T22:20:28.649906+00:00",
           "documents": [],
           "reviewHash": "4345f5bf154bc2486573035a20b06e5fe129cef7bfdae83e90a7f0d14fdf8a3a",
           "query": "Microsoft teams meeting ai copilot",
@@ -6522,14 +6522,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:11.774558+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:28.655765+00:00"
         },
         "5b4f43b3a06917830c5b1c32578759110a35990dffa5ecc7e61826c9deb6cfba": {
           "sourceHashes": [
             "5b4f43b3a06917830c5b1c32578759110a35990dffa5ecc7e61826c9deb6cfba"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:11.303725+00:00",
+          "checkedAt": "2026-12-16T22:20:27.864482+00:00",
           "documents": [],
           "reviewHash": "4345f5bf154bc2486573035a20b06e5fe129cef7bfdae83e90a7f0d14fdf8a3a",
           "query": "Microsoft teams meeting ai copilot",
@@ -6550,14 +6550,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:11.307348+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:27.870291+00:00"
         },
         "7e907442dcda38b7b7197022b2cfa8ce1279151f3a756f82390bf14a71641d70": {
           "sourceHashes": [
             "7e907442dcda38b7b7197022b2cfa8ce1279151f3a756f82390bf14a71641d70"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:11.537228+00:00",
+          "checkedAt": "2026-12-16T22:20:28.237467+00:00",
           "documents": [],
           "reviewHash": "4345f5bf154bc2486573035a20b06e5fe129cef7bfdae83e90a7f0d14fdf8a3a",
           "query": "Microsoft teams meeting ai copilot",
@@ -6578,7 +6578,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:11.540832+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:28.243268+00:00"
         }
       }
     },
@@ -6821,7 +6821,7 @@
         "6fb4fab30d43941553022ff458d31e9311b43265105efb7ad7a8588f2c0254ae"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:05.856493+00:00",
+      "checkedAt": "2026-12-16T22:21:27.999035+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot app chat",
@@ -6837,14 +6837,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:05.863781+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:28.009072+00:00",
       "variants": {
         "0b7f99a9d542479c1255bf6cc06b9ed6c96af4ec821bf3028b668e03fa1e27ea": {
           "sourceHashes": [
             "0b7f99a9d542479c1255bf6cc06b9ed6c96af4ec821bf3028b668e03fa1e27ea"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:01.903645+00:00",
+          "checkedAt": "2026-12-16T22:21:24.575177+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot app chat",
@@ -6860,7 +6860,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:05.627514+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:27.591296+00:00"
         }
       }
     },
@@ -6927,7 +6927,7 @@
         "3f368f8892e2b2948fab30285be07ca995db8731853ee7af7431b82669ddccdc"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:06.092659+00:00",
+      "checkedAt": "2026-12-16T22:21:28.420131+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center support retirement",
@@ -6943,14 +6943,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:09.715849+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:31.658587+00:00",
       "variants": {
         "71eae8ce0be198ef5735f3a4a736f5aed051d00758b2759da8ba2e9b2ce8c3a1": {
           "sourceHashes": [
             "71eae8ce0be198ef5735f3a4a736f5aed051d00758b2759da8ba2e9b2ce8c3a1"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:09.946785+00:00",
+          "checkedAt": "2026-12-16T22:21:32.062877+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft admin center support retirement",
@@ -6966,7 +6966,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:09.954295+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:32.072938+00:00"
         }
       }
     },
@@ -7160,7 +7160,7 @@
         "84e2c2c0f747ce0fe9f109049a5fa14de6ed14442fafaa94866cbd24a92c2b5b"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:10.185750+00:00",
+      "checkedAt": "2026-12-16T22:21:32.480796+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot chat basic users notebooks",
@@ -7177,14 +7177,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:15.069885+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:37.279605+00:00",
       "variants": {
         "aee8bd402999dc7d46ac4d5284467700d50bbf185f42e932314a14b9375142fc": {
           "sourceHashes": [
             "aee8bd402999dc7d46ac4d5284467700d50bbf185f42e932314a14b9375142fc"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:15.301795+00:00",
+          "checkedAt": "2026-12-16T22:21:37.686937+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot chat basic users notebooks",
@@ -7201,7 +7201,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:15.314286+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:37.703310+00:00"
         }
       }
     },
@@ -8334,7 +8334,7 @@
         "c78180a0486e7cbbefb13d1ba249f6a0bc221a21b39c7e4368dcce0997c44b57"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:21.027697+00:00",
+      "checkedAt": "2026-12-16T22:21:43.423238+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot release preferences group support",
@@ -8351,14 +8351,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:21.040055+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:43.440800+00:00",
       "variants": {
         "0bcf1f72619f932b016a11fc32bf5ed9f79e0f85ed936e8639d11c0e906bb0cf": {
           "sourceHashes": [
             "0bcf1f72619f932b016a11fc32bf5ed9f79e0f85ed936e8639d11c0e906bb0cf"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:15.543319+00:00",
+          "checkedAt": "2026-12-16T22:21:38.112941+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot release preferences group support",
@@ -8375,7 +8375,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:20.796693+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:43.015412+00:00"
         }
       }
     },
@@ -8976,7 +8976,7 @@
         "b6e513117d426d559b419aaeb0f07b2cf64436fb236e8191c87859257a745be3"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:24.559150+00:00",
+      "checkedAt": "2026-12-16T22:21:47.409586+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot studio agents roadmap",
@@ -8992,14 +8992,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:24.567482+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:47.420410+00:00",
       "variants": {
         "9aed966117401fe102b79034fb7fc0f7ad56550748122ca00348bc21426e066e": {
           "sourceHashes": [
             "9aed966117401fe102b79034fb7fc0f7ad56550748122ca00348bc21426e066e"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:21.270199+00:00",
+          "checkedAt": "2026-12-16T22:21:43.853971+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot studio agents roadmap",
@@ -9015,7 +9015,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:24.328879+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:46.977081+00:00"
         }
       }
     },
@@ -9210,7 +9210,7 @@
         "d5a7223aaf7c027f84efdeef4fb8e998dcba57c14e5750d654efb17a4e0d1091"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:29.751160+00:00",
+      "checkedAt": "2026-12-16T22:21:52.997907+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft powerpoint web copilot",
@@ -9227,14 +9227,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:29.763899+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:53.013934+00:00",
       "variants": {
         "792ce3719ff9ece4bfef79681f4fe39704dfed9ca04f7717df2d832dd2986acd": {
           "sourceHashes": [
             "792ce3719ff9ece4bfef79681f4fe39704dfed9ca04f7717df2d832dd2986acd"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:24.797688+00:00",
+          "checkedAt": "2026-12-16T22:21:47.837131+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft powerpoint web copilot",
@@ -9251,7 +9251,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:29.519329+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:52.596445+00:00"
         }
       }
     },
@@ -9870,7 +9870,7 @@
         "f88a56d2dfa30bc731a93c1099573c5209fb134eea6f0fbde4239fc074392635"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:35.553838+00:00",
+      "checkedAt": "2026-12-16T22:21:59.006071+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot usage report graph",
@@ -9887,14 +9887,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:35.565506+00:00",
+      "nextAttemptAt": "2026-12-19T22:21:59.021384+00:00",
       "variants": {
         "aef8142078b55f820637c65d9b93c2c87c92be824a92722fce951d560fa11869": {
           "sourceHashes": [
             "aef8142078b55f820637c65d9b93c2c87c92be824a92722fce951d560fa11869"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:29.993516+00:00",
+          "checkedAt": "2026-12-16T22:21:53.419284+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot usage report graph",
@@ -9911,7 +9911,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:35.323546+00:00"
+          "nextAttemptAt": "2026-12-19T22:21:58.600260+00:00"
         }
       }
     },
@@ -9920,7 +9920,7 @@
         "1fdf79c2de50390c823d8f0a93a58e01fb91caff5a8db17ef12e9c4f29f1bf46"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:15.059651+00:00",
+      "checkedAt": "2026-12-16T22:20:32.410171+00:00",
       "documents": [],
       "reviewHash": "745324a1bdef87658c4cb8ce1d3d5741e42fbb30299848a963c9e9eb7b0f2fea",
       "query": "Microsoft authenticator passkeys ios restore",
@@ -9941,14 +9941,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:15.061269+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:32.412869+00:00",
       "variants": {
         "90059de0a99a2b6da996cba3fec896db955798363b6161cabd92c438bebdc40c": {
           "sourceHashes": [
             "90059de0a99a2b6da996cba3fec896db955798363b6161cabd92c438bebdc40c"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:15.293296+00:00",
+          "checkedAt": "2026-12-16T22:20:32.792698+00:00",
           "documents": [],
           "reviewHash": "745324a1bdef87658c4cb8ce1d3d5741e42fbb30299848a963c9e9eb7b0f2fea",
           "query": "Microsoft authenticator passkeys ios restore",
@@ -9969,14 +9969,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:15.294851+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:32.795521+00:00"
         },
         "18421f4d0f19dbde9f37b00a95004fac3cd161647d5fd642558ca32b21a01bbc": {
           "sourceHashes": [
             "18421f4d0f19dbde9f37b00a95004fac3cd161647d5fd642558ca32b21a01bbc"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:12.007648+00:00",
+          "checkedAt": "2026-12-16T22:20:29.062142+00:00",
           "documents": [],
           "reviewHash": "745324a1bdef87658c4cb8ce1d3d5741e42fbb30299848a963c9e9eb7b0f2fea",
           "query": "Microsoft authenticator passkeys ios restore",
@@ -9997,7 +9997,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:14.827352+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:32.001291+00:00"
         }
       }
     },
@@ -10583,7 +10583,7 @@
         "8d0608dbe1830323f3bf23433f8825cbe9cb0ebaab8404b952de86a2216bd92b"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:38.945013+00:00",
+      "checkedAt": "2026-12-16T22:22:03.062387+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot excel brand kit",
@@ -10599,14 +10599,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:38.952227+00:00",
+      "nextAttemptAt": "2026-12-19T22:22:03.071241+00:00",
       "variants": {
         "50acdc789f72f923d82752ab1a1c3495280c128e0d853453c8a409d7513dafe6": {
           "sourceHashes": [
             "50acdc789f72f923d82752ab1a1c3495280c128e0d853453c8a409d7513dafe6"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:35.796295+00:00",
+          "checkedAt": "2026-12-16T22:21:59.428179+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot excel brand kit",
@@ -10622,7 +10622,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:38.713394+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:02.661070+00:00"
         }
       }
     },
@@ -10909,14 +10909,14 @@
             "d955d111b3dccf7d14575da134022e2f9033c92a06df724d76daac30d0ecd11b"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:28.503960+00:00",
+          "checkedAt": "2026-12-16T22:22:38.299616+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
               "title": "Microsoft 365 Copilot のリリース ノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:52:15.356436+00:00",
-              "bodySha256": "74a42e36f920666d2a49ac9d74a33d6e7381c4f3eb757deab1bebde324a5c259",
+              "checkedAt": "2026-11-28T10:49:15.239692+00:00",
+              "bodySha256": "f22f33912ea2e7f3974f9957144f630f2fabf9d7ae77e6afcac0f32ad3bc71d4",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -10944,10 +10944,10 @@
                   "mac"
                 ],
                 "score": 1.0,
-                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePoint and OneDrive when you mention them in your prompt, such as by file or document name. Previously, t",
+                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
-                "bodySha256": "ed36ab544a3fea550e45b59fef87a97a907684fe1fcfe3765396f83129b3c4b2",
-                "reviewedAt": "2026-11-16T02:14:28.697612+00:00"
+                "bodySha256": "d0c4ad658a81e2c8db653332185e60423700ad49cdfd161bdcb25899cd0f435d",
+                "reviewedAt": "2026-12-16T22:22:38.508557+00:00"
               }
             }
           ],
@@ -10971,21 +10971,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:28.697638+00:00"
+          "nextAttemptAt": "2027-01-15T22:22:38.508586+00:00"
         },
         "6db866403ca8744c5a7382fc5ce968a8f0f910a4763d2fe30de761b77cde294a": {
           "sourceHashes": [
             "6db866403ca8744c5a7382fc5ce968a8f0f910a4763d2fe30de761b77cde294a"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:28.014962+00:00",
+          "checkedAt": "2026-12-16T22:22:37.678767+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
               "title": "Microsoft 365 Copilot のリリース ノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:52:15.356436+00:00",
-              "bodySha256": "74a42e36f920666d2a49ac9d74a33d6e7381c4f3eb757deab1bebde324a5c259",
+              "checkedAt": "2026-11-28T10:49:15.239692+00:00",
+              "bodySha256": "f22f33912ea2e7f3974f9957144f630f2fabf9d7ae77e6afcac0f32ad3bc71d4",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -11013,10 +11013,10 @@
                   "mac"
                 ],
                 "score": 1.0,
-                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePoint and OneDrive when you mention them in your prompt, such as by file or document name. Previously, t",
+                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
-                "bodySha256": "ed36ab544a3fea550e45b59fef87a97a907684fe1fcfe3765396f83129b3c4b2",
-                "reviewedAt": "2026-11-16T02:14:28.208550+00:00"
+                "bodySha256": "d0c4ad658a81e2c8db653332185e60423700ad49cdfd161bdcb25899cd0f435d",
+                "reviewedAt": "2026-12-16T22:22:37.890544+00:00"
               }
             }
           ],
@@ -11040,7 +11040,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:28.208576+00:00"
+          "nextAttemptAt": "2027-01-15T22:22:37.890573+00:00"
         }
       }
     },
@@ -11336,13 +11336,13 @@
             "58ea462395e19a1b650a95cb2fc97a2f86e715abb3cf1d6876a26adc40102b1c"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:28.997053+00:00",
+          "checkedAt": "2026-12-16T22:22:38.869499+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/reference-company-branding-css-template",
               "title": "CSS テンプレート リファレンス ガイド",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:34.810035+00:00",
+              "checkedAt": "2026-12-15T22:07:20.746842+00:00",
               "bodySha256": "052926a0b2c3c3d7ac6f57ad656cfd950fa9b83bd5ac7b1c89e212e5d8e1275c",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -11372,14 +11372,14 @@
                 "articleExcerpt": "## Deprecation of custom CSS layout and positioning properties\r\n\r\nTo align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. These properties control where elements appear on the sign-in page and how they're layered, sized, and displayed. For example, they can move, overlap, resize, or hide page content. Retiring them keeps sign-in page layouts consistent and predictable in Microsoft Entra ID.\r\n\r\nThis change is the first step toward retiring the custom CSS feature entirely. Microsoft plans to provide advance notice, recommended migration paths, and future advanced customization options before that retirement.\r\n\r\nFor more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/reference-company-branding-css-template",
                 "bodySha256": "f5940c72d19f3e80f9748b621e19e2102edea0c4d3e77cb4cd2af31fd252acbc",
-                "reviewedAt": "2026-11-16T02:14:29.002055+00:00"
+                "reviewedAt": "2026-12-16T22:22:38.874211+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding",
               "title": "会社のブランドを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:27.809092+00:00",
+              "checkedAt": "2026-12-15T22:07:12.457160+00:00",
               "bodySha256": "8722b8603dcace7f9809aa95ddd72adf44363446be6d7f6caa56f17c2e2ed6aa",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -11409,15 +11409,15 @@
                 "articleExcerpt": "### Layout\r\n\r\n- **Visual Templates**: Customize the layout of your sign-in page using templates or a custom CSS file.\r\n\r\n    - Choose one of two **Templates**: Full-screen or partial-screen background. The full-screen background could obscure your background image, so choose the partial-screen background if your background image is important.\r\n    - The details of the **Header** and **Footer** options are set on the next two sections of the process.\r\n\r\n    ![Screenshot of the Layout tab for customizing branding.](media/how-to-customize-branding/layout-visual-templates.png)\r\n- **Custom CSS**: Upload a custom CSS file to replace the Microsoft default style of the page.\r\n\r\n    - [Download the CSS template](https://download.microsoft.com/download/7/2/7/727f287a-125d-4368-a673-a785907ac5ab/custom-styles-template-013023.css).\r\n    - View the [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n    Important\r\n\r\n    Tenants created after January 5, 2026, don't have custom CSS available for company branding in Microsoft Entra ID. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS.\r\n\r\n    To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* (such as `position`, `margin`, `transform`, and `overflow`). Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. If your custom CSS uses these properties, remove them from your configuration. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding",
                 "bodySha256": "f335030a464ec5517b26e3a166eac3498a963d2ab57996aa81ca735e8b4937e3",
-                "reviewedAt": "2026-11-16T02:14:29.005354+00:00"
+                "reviewedAt": "2026-12-16T22:22:38.877473+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding-themes-apps",
               "title": "ブランド化テーマを使用してアプリケーションのサインイン エクスペリエンスをカスタマイズする",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:31.193046+00:00",
-              "bodySha256": "a1659ebe643763fe5e105c9d80fcea82ceeb45e4396cdbd313d8875a37d14799",
+              "checkedAt": "2026-12-15T22:07:16.774685+00:00",
+              "bodySha256": "13e1383e841e83c484e356017a6fd416c29d20b716e0fe693f0b130953733037",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -11445,8 +11445,8 @@
                 "score": 1.0,
                 "articleExcerpt": " web browser tab.\r\n    - **Banner logo** – Displays on the sign-in page and in the user's access panel.\r\n    - **Square logo (light theme)** – Represents user accounts in your tenant.\r\n    - **Square logo (dark theme)** – If the light theme square logo displays poorly on dark backgrounds, you can upload a logo to be used in its place when dark backgrounds are used.\r\n    - **Custom CSS** – Upload your own CSS file to replace default Microsoft styling with your own styling for: color, font, text size, position of elements, and displays for different devices and screen sizes. For more information, see [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n        Important\r\n\r\n        To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS. Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n    [![Screenshot of the Create a theme page and the Styling tab settings.](media/how-to-customize-branding-themes-apps/styling-tab.png)](media/how-to-customize-branding-themes-apps/styling-tab.png#lightbox)\r\n10. Select the **Preview** button to see your styling changes.\r\n\r\n    [![Screenshot of the customized Sign in experience.](media/how-to-customize-branding-themes-apps/sign-in.png)](media/how-to-customize-branding-themes-apps/sign-in.png#lightbox)\r\n11. On the **Custom text** tab, select the **Default** lin",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding-themes-apps",
-                "bodySha256": "fdeaf6c89d04d26f070e87682d8779e18f9a8ebeb8490cc95f5b63505e500ab3",
-                "reviewedAt": "2026-11-16T02:14:29.009390+00:00"
+                "bodySha256": "a1abe96ce62b10f03a77a2a5c2bde7e15e90038d15706d2d7295a1087a7d1ac8",
+                "reviewedAt": "2026-12-16T22:22:38.881292+00:00"
               }
             }
           ],
@@ -11482,7 +11482,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:29.009397+00:00"
+          "nextAttemptAt": "2027-01-15T22:22:38.881298+00:00"
         },
         "b523b0940ec89fcfa92760f7bb29ca878b11166ecdedaba10139df905d336851": {
           "sourceHashes": [
@@ -11644,7 +11644,7 @@
         "434dd18fb73361b2c526d049b7953304a5570887851de63d91d6294aefaa240f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:37:39.183908+00:00",
+      "checkedAt": "2026-12-16T22:22:03.478418+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin agent",
@@ -11660,7 +11660,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:37:42.625476+00:00",
+      "nextAttemptAt": "2026-12-19T22:22:06.881724+00:00",
       "variants": {}
     },
     "MC1437671": {
@@ -13069,7 +13069,7 @@
         "3cbadf9de3525b5a81f6ab2fce9b22a3d1390cda4ec119846030a506679d58b0"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:15.526768+00:00",
+      "checkedAt": "2026-12-16T22:20:33.203985+00:00",
       "documents": [],
       "reviewHash": "9c13e142f0adfef8b785892178178c562480f6d5e1140d36e3f1305ab0c77971",
       "query": "Microsoft all agents",
@@ -13090,7 +13090,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:18.531238+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:36.089276+00:00",
       "variants": {}
     },
     "MC1443523": {
@@ -14909,7 +14909,7 @@
             "1932d90772f1e949cd32733a01add582544c96f5e621a12c67e5a45b603d132b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:42.858244+00:00",
+          "checkedAt": "2026-12-16T22:22:07.286353+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot app access",
@@ -14925,7 +14925,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:46.429062+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:10.908114+00:00"
         }
       }
     },
@@ -14956,7 +14956,7 @@
             "f27bd5b768c844d60549ffc39319426ec9b1c41a4dfa971d5116a7dcb1050653"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:52.081675+00:00",
+          "checkedAt": "2026-12-16T22:20:07.633195+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft folder sharing",
@@ -14971,14 +14971,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:52.085414+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:07.638044+00:00"
         },
         "19e5cc78e994e308646c4744a0fde7f1a114655b3de8bf7735186f9121038036": {
           "sourceHashes": [
             "19e5cc78e994e308646c4744a0fde7f1a114655b3de8bf7735186f9121038036"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:49.733129+00:00",
+          "checkedAt": "2026-12-16T22:20:04.833664+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft folder sharing",
@@ -14993,14 +14993,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:51.386001+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:06.488448+00:00"
         },
         "d89d6d1c74608787545db49414a6b89ec2bd982b13241b8086f683dfeeae16c6": {
           "sourceHashes": [
             "d89d6d1c74608787545db49414a6b89ec2bd982b13241b8086f683dfeeae16c6"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:51.848842+00:00",
+          "checkedAt": "2026-12-16T22:20:07.223039+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft folder sharing",
@@ -15015,14 +15015,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:51.852585+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:07.227931+00:00"
         },
         "727cc578f5843ac136bc6111658055e4b7fb952d5d41a9638b164dcd3e71a2ee": {
           "sourceHashes": [
             "727cc578f5843ac136bc6111658055e4b7fb952d5d41a9638b164dcd3e71a2ee"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:51.615535+00:00",
+          "checkedAt": "2026-12-16T22:20:06.814154+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft folder sharing",
@@ -15037,7 +15037,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:51.619311+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:06.819167+00:00"
         }
       }
     },
@@ -15128,7 +15128,7 @@
         "ce6b04826f79c85a6cbb182f1ee7ea0ca1be7237f43da27df4c37255f9e1e410"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:21.709907+00:00",
+      "checkedAt": "2026-12-16T22:20:39.872224+00:00",
       "documents": [],
       "reviewHash": "81cac350353bb7111abb0d9e66bdc8849f1dad4350311ba5691118e3396ff9b5",
       "query": "Microsoft exchange external recipient rate limit trial education quotas",
@@ -15149,14 +15149,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:21.713973+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:39.888266+00:00",
       "variants": {
         "927225e175fceb152a730786f0bcb0796ec96051d40dcb10b929b61339938371": {
           "sourceHashes": [
             "927225e175fceb152a730786f0bcb0796ec96051d40dcb10b929b61339938371"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:18.764092+00:00",
+          "checkedAt": "2026-12-16T22:20:36.497222+00:00",
           "documents": [],
           "reviewHash": "81cac350353bb7111abb0d9e66bdc8849f1dad4350311ba5691118e3396ff9b5",
           "query": "Microsoft exchange external recipient rate limit trial education quotas",
@@ -15177,7 +15177,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:21.477085+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:39.465608+00:00"
         }
       }
     },
@@ -15186,7 +15186,7 @@
         "c4a624b2a3bcbcd0bd5618edd980cd4578e6f8a7350ad643d2bfa7db90bed098"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:28.518516+00:00",
+      "checkedAt": "2026-12-16T22:19:42.476481+00:00",
       "documents": [],
       "reviewHash": "604fbdcdc01b44e27bd1f902cd6284aa79e93e36d744f1b6c1aa7348b270f300",
       "query": "Microsoft edge copilot endpoint",
@@ -15207,7 +15207,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:31.431263+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:45.330304+00:00",
       "variants": {
         "2d1f1c325a277bed29fd239b0fcde9c3963f308d2e3b226aadff29a670a9ce49": {
           "sourceHashes": [
@@ -16184,7 +16184,7 @@
             "100afcde810f1cb9897ec27a432040fdbe1fc77c3fc4f1601e428bbbd1124fb0"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:46.661153+00:00",
+          "checkedAt": "2026-12-16T22:22:11.310479+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft entra passkey b2b users",
@@ -16201,14 +16201,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:51.228322+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:16.390081+00:00"
         },
         "e20dfb87d80d81c8db32f65b23e024053eee640da1e58d84b34007fb570422ee": {
           "sourceHashes": [
             "e20dfb87d80d81c8db32f65b23e024053eee640da1e58d84b34007fb570422ee"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:51.697910+00:00",
+          "checkedAt": "2026-12-16T22:22:17.219572+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft entra passkey b2b users",
@@ -16225,14 +16225,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:51.707397+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:17.232092+00:00"
         },
         "15e287a5c355ab9da460b056f32154ef8350c35bbc8b3c7a19317f353f0d1422": {
           "sourceHashes": [
             "15e287a5c355ab9da460b056f32154ef8350c35bbc8b3c7a19317f353f0d1422"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:51.458931+00:00",
+          "checkedAt": "2026-12-16T22:22:16.798255+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft entra passkey b2b users",
@@ -16249,7 +16249,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:51.468471+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:16.810799+00:00"
         }
       }
     },
@@ -16258,7 +16258,7 @@
         "45d9581badcaba64ea2cd62772f163313e167a125bb9b2db32c2e25523238f79"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:52.314881+00:00",
+      "checkedAt": "2026-12-16T22:20:08.044642+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center usage reports domains migration",
@@ -16275,7 +16275,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:57.295885+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:12.905203+00:00",
       "variants": {}
     },
     "MC1461528": {
@@ -16731,7 +16731,7 @@
             "b05039118c50fb236c898c237a0760121432030885db5b45b19c33cd15639475"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:55.143134+00:00",
+          "checkedAt": "2026-12-16T22:22:21.110305+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot endpoints",
@@ -16747,14 +16747,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:55.151024+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:21.120610+00:00"
         },
         "14b7683cf7c418c62a1310c9b4af038d7706f623016ec5867deb0b36d52080d4": {
           "sourceHashes": [
             "14b7683cf7c418c62a1310c9b4af038d7706f623016ec5867deb0b36d52080d4"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:51.936662+00:00",
+          "checkedAt": "2026-12-16T22:22:17.641543+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot endpoints",
@@ -16770,14 +16770,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:54.911934+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:20.708778+00:00"
         },
         "d156ab970347f837abafcba67b8a50e6aa835e12b76a4128690d93a15d7609ba": {
           "sourceHashes": [
             "d156ab970347f837abafcba67b8a50e6aa835e12b76a4128690d93a15d7609ba"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:55.380073+00:00",
+          "checkedAt": "2026-12-16T22:22:21.527468+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot endpoints",
@@ -16793,7 +16793,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:55.388062+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:21.537846+00:00"
         }
       }
     },
@@ -16850,7 +16850,7 @@
             "45e5c2322b4cb113f95215bb70abaa7613f42cb2414b569a8f5638fd5539ccba"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:55.618639+00:00",
+          "checkedAt": "2026-12-16T22:22:21.947552+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft admin app teams outlook retirement",
@@ -16866,7 +16866,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:37:58.613132+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:25.102317+00:00"
         }
       }
     },
@@ -16974,7 +16974,7 @@
         "5a0d46315b0d58b70ecbca5ff6ba72af097c014e591859977c518c5bfbe2fa51"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:57.525947+00:00",
+      "checkedAt": "2026-12-16T22:20:13.306878+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot chat",
@@ -16990,7 +16990,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:00.630733+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:16.347554+00:00",
       "variants": {}
     },
     "MC1467356": {
@@ -16998,7 +16998,7 @@
         "f16bb4f2827dcc6043351203c6955664506b2ce958e7e7a15ec3bb38bdb31aac"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:21.947397+00:00",
+      "checkedAt": "2026-12-16T22:20:40.299125+00:00",
       "documents": [],
       "reviewHash": "2f815c861200cfa190cb87d15ff2bfaac4222ca6dfb54810794da449e3a494cc",
       "query": "Microsoft edge manifest extensions",
@@ -17019,7 +17019,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:24.869846+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:43.034855+00:00",
       "variants": {}
     },
     "MC1469329": {
@@ -17527,7 +17527,7 @@
         "9f2dfcb440ce45aa0c3a37eb57069d544ac59f0721cba4f3536ce41b6bb49a7f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:25.102535+00:00",
+      "checkedAt": "2026-12-16T22:20:43.457547+00:00",
       "documents": [],
       "reviewHash": "31c4f5ffcf4e440d7ee160db974a90666a21d2dba196a5bb17cfc363cbb1a035",
       "query": "Microsoft graph readbasic all app role assignments license details",
@@ -17548,7 +17548,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:27.873786+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:46.401856+00:00",
       "variants": {}
     },
     "MC1470885": {
@@ -17626,7 +17626,7 @@
             "a168ee4ba67ae252e7703d7b9583e1fa708f6b2e6ff5742901742cd6754bb5d0"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:37:58.843744+00:00",
+          "checkedAt": "2026-12-16T22:22:25.509476+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot word excel powerpoint prompts",
@@ -17642,7 +17642,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:38:02.089677+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:28.920807+00:00"
         },
         "3b11ed138c05e7f7210856270d9789459f081b4f594a2c4fd70711fb7baecc7f": {
           "sourceHashes": [
@@ -18702,7 +18702,7 @@
         "1fbf534a06409b391b01d7ef0ee96a49cf3fcf370b9d1d3e9824966111f0331f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:36:28.108642+00:00",
+      "checkedAt": "2026-12-16T22:20:46.812567+00:00",
       "documents": [],
       "reviewHash": "640719ea17cb6d20a5c6d974fe3e8a016461b0acaa05fbbd4b8ae9c6cd1e9592",
       "query": "Microsoft agent registry duplicate entries version history",
@@ -18723,14 +18723,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:36:30.984082+00:00",
+      "nextAttemptAt": "2026-12-19T22:20:49.941068+00:00",
       "variants": {
         "adb83fc6828343696499b8678737f2ba259c29fe04b3c33b7d29b1817420449e": {
           "sourceHashes": [
             "adb83fc6828343696499b8678737f2ba259c29fe04b3c33b7d29b1817420449e"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:36:31.215254+00:00",
+          "checkedAt": "2026-12-16T22:20:50.285057+00:00",
           "documents": [],
           "reviewHash": "640719ea17cb6d20a5c6d974fe3e8a016461b0acaa05fbbd4b8ae9c6cd1e9592",
           "query": "Microsoft agent registry duplicate entries version history",
@@ -18751,7 +18751,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:36:31.219431+00:00"
+          "nextAttemptAt": "2026-12-19T22:20:50.295622+00:00"
         }
       }
     },
@@ -18838,7 +18838,7 @@
             "0a6cb6cb8b1e46730a0e41c98bb99f2c5f50f8638391fc5d750a895e37b93c16"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:38:02.320697+00:00",
+          "checkedAt": "2026-12-16T22:22:29.326496+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft viva insights usage reports retirement",
@@ -18855,7 +18855,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:38:06.924916+00:00"
+          "nextAttemptAt": "2026-12-19T22:22:34.046207+00:00"
         }
       }
     },
@@ -21331,7 +21331,7 @@
         "0c8b9963eab9fbc24b03abe9c52e1c20f5119cbf8d7850934a7032ba89f8d400"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:48.880632+00:00",
+      "checkedAt": "2026-12-16T22:19:03.693420+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft agent access usage activity insights admin center",
@@ -21348,7 +21348,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:54.088864+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:08.575584+00:00",
       "variants": {
         "11e4b1bca4e3d674fe7ff6e1db6d8b735a57aefe5b7844a4086186dae6c85574": {
           "sourceHashes": [
@@ -21494,7 +21494,7 @@
         "08b2107a4a89930bc49662596d366fdfef436d306227dc03d16de974f4504e25"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:01.944794+00:00",
+      "checkedAt": "2026-12-16T22:19:15.955542+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft",
@@ -21510,7 +21510,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:05.076599+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:19.163355+00:00",
       "variants": {
         "345119ed983650c42ea15a9723c7ebfc8fb3ae92d10771e5f847119ceec0bc57": {
           "sourceHashes": [
@@ -21616,7 +21616,7 @@
         "8c13e90ad20aba061b61b991405154900a3f060622f642a5fff7eeb5fbd6f232"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:58.372000+00:00",
+      "checkedAt": "2026-12-16T22:19:12.570501+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft edge browser default",
@@ -21632,7 +21632,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:01.712843+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:15.560707+00:00",
       "variants": {}
     },
     "MC1519855": {
@@ -22114,7 +22114,7 @@
         "e8307b121ffa6e2bba1a552c989fe0f237819876df8e1b914de45f24468a05e9"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:54.320071+00:00",
+      "checkedAt": "2026-12-16T22:19:08.977465+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft cowork browser copilot",
@@ -22130,7 +22130,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:58.137836+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:12.134822+00:00",
       "variants": {}
     },
     "MC1521616": {
@@ -22225,7 +22225,7 @@
             "5f467f62070397114c0506884bae3f1b467e002f772fee3b340aacbbc68800df"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-13T16:35:25.066666+00:00",
+          "checkedAt": "2026-12-16T22:19:38.796764+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft authenticator ios android",
@@ -22241,7 +22241,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-16T16:35:28.287274+00:00"
+          "nextAttemptAt": "2026-12-19T22:19:42.071797+00:00"
         }
       }
     },
@@ -22454,7 +22454,7 @@
         "9c011769350feaa56c20c629c9268781ae56b6fa85aff607cecdfbde80b5caf9"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:05.307796+00:00",
+      "checkedAt": "2026-12-16T22:19:19.566077+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center retirement search analytics",
@@ -22471,7 +22471,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:10.588119+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:24.350353+00:00",
       "variants": {}
     },
     "MC1528006": {
@@ -22479,7 +22479,7 @@
         "cbef320952bdf4f1cc01f340c775ac01de51164d41f816abc32c2229dc1fa196"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:10.817127+00:00",
+      "checkedAt": "2026-12-16T22:19:24.755364+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft authenticator backup restore android",
@@ -22495,7 +22495,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:13.910222+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:27.770535+00:00",
       "variants": {}
     },
     "MC1528000": {
@@ -22616,7 +22616,7 @@
         "6fcb87900da10a206fe47fd759a19b0e4af336f9e35780d7651799f1b0a8168c"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:14.139070+00:00",
+      "checkedAt": "2026-12-16T22:19:28.178348+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center manage copilot search",
@@ -22633,7 +22633,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:19.196257+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:32.808844+00:00",
       "variants": {}
     },
     "MC1526661": {
@@ -22641,7 +22641,7 @@
         "cf4928cfb41306dd7d3f9726583913ffdcec6391744e49803cc09bde2575fc97"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:19.425537+00:00",
+      "checkedAt": "2026-12-16T22:19:33.217354+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft update export",
@@ -22657,7 +22657,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:23.084024+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:36.404405+00:00",
       "variants": {}
     },
     "MC1526468": {
@@ -22665,7 +22665,7 @@
         "3db7782d7ca6b2328ef930d84c6fc4fb0266065ae3c105af1837dec834698000"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:35:23.314576+00:00",
+      "checkedAt": "2026-12-16T22:19:36.818560+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft update admin",
@@ -22680,7 +22680,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:35:24.836551+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:38.432855+00:00",
       "variants": {}
     },
     "MC1530611": {
@@ -25109,7 +25109,7 @@
         "3c57a0905d51f4760675716ed35ccbf0eba684b13a9c4998d44402f8c0187a10"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:32.927238+00:00",
+      "checkedAt": "2026-12-16T22:18:47.319596+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft all copilot",
@@ -25125,7 +25125,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:36.489972+00:00",
+      "nextAttemptAt": "2026-12-19T22:18:50.413472+00:00",
       "variants": {}
     },
     "MC1585913": {
@@ -25133,7 +25133,7 @@
         "6a50ed8069b94e799fec7ac2f30b8c73be23a9b33bf9b76f904f2a6fd2907b84"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:36.725570+00:00",
+      "checkedAt": "2026-12-16T22:18:50.851646+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft manifest mv2 browser extensions support edge",
@@ -25150,7 +25150,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:41.737657+00:00",
+      "nextAttemptAt": "2026-12-19T22:18:55.791449+00:00",
       "variants": {}
     },
     "MC1584665": {
@@ -25158,7 +25158,7 @@
         "b7a1a538bac6ecb792c1181e1ff1266c91b37f2ec7a2448e0b446c83a78eb2a1"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:41.970089+00:00",
+      "checkedAt": "2026-12-16T22:18:56.224392+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft teams shared channel sites",
@@ -25174,7 +25174,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:45.011935+00:00",
+      "nextAttemptAt": "2026-12-19T22:18:59.589315+00:00",
       "variants": {}
     },
     "MC1583195": {
@@ -25182,7 +25182,7 @@
         "5a1eb978376ef4888ffb924562998486dcfc53fd2df4b76bd43691164161ee6f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-13T16:34:45.246500+00:00",
+      "checkedAt": "2026-12-16T22:19:00.032158+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft external email sharing copilot",
@@ -25198,7 +25198,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-16T16:34:48.649606+00:00",
+      "nextAttemptAt": "2026-12-19T22:19:03.247919+00:00",
       "variants": {}
     }
   },
@@ -25208,7 +25208,7 @@
     "snapshots": 62,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-09T23:27:58+00:00",
-    "checkedAt": "2026-12-16T13:49:33.306538+00:00",
+    "checkedAt": "2026-12-16T22:22:39.455028+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 74,
@@ -25222,7 +25222,7 @@
       "verified": 57
     },
     "latestTotal": 86,
-    "pendingAttempts": 34,
+    "pendingAttempts": 31,
     "processedThisRun": 100,
     "variantCounts": {
       "fetch_failed": 0,
