@@ -385,7 +385,7 @@
             "e3d50645a6ddc3573a45880beda39c2daabed3199a1735b8327574d7134dd01a"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:00:55.137814+00:00",
+          "checkedAt": "2026-12-17T19:15:07.639611+00:00",
           "documents": [],
           "reviewHash": "cdfbf21bc6b2823de91d97c9c0548929b8e57e8133b554f9051144f63885257f",
           "query": "Microsoft azure protection multifactor authentication",
@@ -406,7 +406,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:00:55.141793+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:07.650550+00:00"
         }
       }
     },
@@ -489,7 +489,7 @@
             "3c26394f3efde25181991affc1f696b2692a146cca34c6fb78486ad6ec6f20a6"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:00:55.487621+00:00",
+          "checkedAt": "2026-12-17T19:15:07.996836+00:00",
           "documents": [],
           "reviewHash": "b2ba9aacd0cf88cda3c40224d400e7ecf3cdc6eb4ef9512227879521be8178a5",
           "query": "Microsoft edge business copilot",
@@ -510,14 +510,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:00:58.061624+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:11.114794+00:00"
         },
         "f14ecfdb50233aec6fb351f85b65380888a2a5f12dfdc3f46abec3b31d645ca5": {
           "sourceHashes": [
             "f14ecfdb50233aec6fb351f85b65380888a2a5f12dfdc3f46abec3b31d645ca5"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:00:58.795393+00:00",
+          "checkedAt": "2026-12-17T19:15:11.813288+00:00",
           "documents": [],
           "reviewHash": "b2ba9aacd0cf88cda3c40224d400e7ecf3cdc6eb4ef9512227879521be8178a5",
           "query": "Microsoft edge business copilot",
@@ -538,14 +538,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:00:58.803157+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:11.821935+00:00"
         },
         "a31219bc3c947d0c45beb96547b35f832e6980cc02cc2e4c014203c5d64b2326": {
           "sourceHashes": [
             "a31219bc3c947d0c45beb96547b35f832e6980cc02cc2e4c014203c5d64b2326"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:00:58.435414+00:00",
+          "checkedAt": "2026-12-17T19:15:11.458129+00:00",
           "documents": [],
           "reviewHash": "b2ba9aacd0cf88cda3c40224d400e7ecf3cdc6eb4ef9512227879521be8178a5",
           "query": "Microsoft edge business copilot",
@@ -566,7 +566,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:00:58.443241+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:11.466926+00:00"
         },
         "af566812b2882e8bc3a46b98d82ec143a520a36e8d32dbe71af0e4701c2fbfa0": {
           "sourceHashes": [
@@ -1937,7 +1937,7 @@
             "476efde642588a7d7c98b39ab0214ea7c273655b46bbc46a1f427ccc9ea385af"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:00:59.135529+00:00",
+          "checkedAt": "2026-12-17T19:15:12.162527+00:00",
           "documents": [],
           "reviewHash": "07f299a8f087bd817e97b3e026977e56f8f5ce6bd44a78583fb4db4efdd7f542",
           "query": "Microsoft defender application guard office",
@@ -1958,14 +1958,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:01.751990+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:14.947672+00:00"
         },
         "d85e18640674860065d6dc5a5af029fdbdc90211ab3765de6353f8673599a91e": {
           "sourceHashes": [
             "d85e18640674860065d6dc5a5af029fdbdc90211ab3765de6353f8673599a91e"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:01:02.075657+00:00",
+          "checkedAt": "2026-12-17T19:15:15.290241+00:00",
           "documents": [],
           "reviewHash": "07f299a8f087bd817e97b3e026977e56f8f5ce6bd44a78583fb4db4efdd7f542",
           "query": "Microsoft defender application guard office",
@@ -1986,7 +1986,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:02.079359+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:15.294454+00:00"
         }
       }
     },
@@ -2908,7 +2908,7 @@
             "f404f7d9f67fb290cc33acff4bf2d488d472b4a44c4019a325954ea4dd6e2912"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:01:11.386325+00:00",
+          "checkedAt": "2026-12-17T19:15:25.002710+00:00",
           "documents": [],
           "reviewHash": "fc0da954ca44c21670ac464acbd8c2d76e1acf2d79db77724856bcbeb53d6081",
           "query": "Microsoft entra passkey fido2 authentication policy properties",
@@ -2929,14 +2929,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:11.392324+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:25.008705+00:00"
         },
         "3710612508f97bcd2a2ff008293e25a325b95580315608eadca1c1526c40e1a7": {
           "sourceHashes": [
             "3710612508f97bcd2a2ff008293e25a325b95580315608eadca1c1526c40e1a7"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:01:02.425389+00:00",
+          "checkedAt": "2026-12-17T19:15:15.639029+00:00",
           "documents": [],
           "reviewHash": "fc0da954ca44c21670ac464acbd8c2d76e1acf2d79db77724856bcbeb53d6081",
           "query": "Microsoft entra passkey fido2 authentication policy properties",
@@ -2957,7 +2957,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:03.791517+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:17.025760+00:00"
         }
       }
     },
@@ -4688,7 +4688,7 @@
             "6065bb8c7ed90c3fb4b83def3293c1d04b1be5b00da69df5455432c0bcffddf8"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:01:14.656541+00:00",
+          "checkedAt": "2026-12-17T19:15:28.599709+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4709,14 +4709,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:14.661999+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:28.605814+00:00"
         },
         "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea": {
           "sourceHashes": [
             "032cf66c7feeda3f35b4704c318b201daff7e48bac61775f2fc690a3f23d53ea"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-14T10:01:11.716882+00:00",
+          "checkedAt": "2026-12-17T19:15:25.354694+00:00",
           "documents": [],
           "reviewHash": "fa732f2488a8820e19b77047a47b8e018d5c43a338225b663eb4091bce1149b4",
           "query": "Microsoft office ltsc support",
@@ -4737,7 +4737,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-17T10:01:14.319195+00:00"
+          "nextAttemptAt": "2026-12-20T19:15:28.253855+00:00"
         }
       }
     },
@@ -14934,7 +14934,7 @@
         "9ca6b2f3c41d29762e6fed2f1d708f86d93be57af7a675a1502d7d4fd4953110"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-14T10:01:04.116668+00:00",
+      "checkedAt": "2026-12-17T19:15:17.372071+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft folder sharing",
@@ -14949,7 +14949,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-17T10:01:04.121708+00:00",
+      "nextAttemptAt": "2026-12-20T19:15:17.377744+00:00",
       "variants": {
         "f27bd5b768c844d60549ffc39319426ec9b1c41a4dfa971d5116a7dcb1050653": {
           "sourceHashes": [
@@ -22213,7 +22213,7 @@
         "4540bca4b5789cc72af196998777333fda4df445d6be9f582ad5a819f3d29237"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-14T10:01:04.456361+00:00",
+      "checkedAt": "2026-12-17T19:15:17.722368+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft insights agent",
@@ -22234,7 +22234,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-17T10:01:04.461253+00:00",
+      "nextAttemptAt": "2026-12-20T19:15:17.728091+00:00",
       "variants": {
         "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69": {
           "sourceHashes": [
@@ -24669,7 +24669,7 @@
         "683bc9c27e8eae608b865349a41ca80a1690e68f705d8372f33d1448e1ce5a71"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-14T10:01:04.786700+00:00",
+      "checkedAt": "2026-12-17T19:15:18.077055+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft admin center email copilot license",
@@ -24686,7 +24686,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-17T10:01:08.990789+00:00",
+      "nextAttemptAt": "2026-12-20T19:15:22.518014+00:00",
       "variants": {}
     },
     "MC1575960": {
@@ -24694,7 +24694,7 @@
         "8dfb163d241981558d89a8149b3d60eb953174348352d338d26d267686dd2e5e"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-14T10:01:09.336414+00:00",
+      "checkedAt": "2026-12-17T19:15:22.862516+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft analytics search",
@@ -24709,7 +24709,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-17T10:01:10.722945+00:00",
+      "nextAttemptAt": "2026-12-20T19:15:24.300587+00:00",
       "variants": {}
     },
     "MC1574656": {
@@ -24977,7 +24977,7 @@
         "c2cb1654b6b560f81d6559f5c554f87b0346d55aaaadc5547d613fc5e1fe803c"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-14T10:01:11.046614+00:00",
+      "checkedAt": "2026-12-17T19:15:24.647490+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft esignature recipient groups",
@@ -24992,7 +24992,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-17T10:01:11.051534+00:00",
+      "nextAttemptAt": "2026-12-20T19:15:24.653215+00:00",
       "variants": {}
     },
     "MC1574657": {
@@ -25412,7 +25412,7 @@
     "snapshots": 63,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-17T08:47:40.484405+00:00",
+    "checkedAt": "2026-12-17T19:15:29.042515+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 75,
@@ -25427,7 +25427,7 @@
     },
     "latestTotal": 87,
     "pendingAttempts": 0,
-    "processedThisRun": 0,
+    "processedThisRun": 15,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 175,
