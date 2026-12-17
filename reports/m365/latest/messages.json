@@ -1,34 +1,169 @@
 {
   "meta": {
-    "runId": "49260040310",
-    "generatedAt": "2026-12-14T09:59:36.8464391+00:00",
+    "runId": "49959542283",
+    "generatedAt": "2026-12-17T02:28:35.5068439+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 86,
-    "majorChanges": 27,
+    "total": 87,
+    "majorChanges": 28,
     "highSeverity": 1,
-    "actionRequired": 12,
+    "actionRequired": 11,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 9
+    "updatedLast7Days": 6
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 49
+      "count": 51
     },
     {
       "name": "Microsoft Entra",
-      "count": 27
+      "count": 26
     },
     {
       "name": "Microsoft 365 Copilot Chat",
-      "count": 11
+      "count": 10
     }
   ],
   "messages": [
+    {
+      "id": "MC1596381",
+      "title": "Microsoft 365: Retirement of Highlights, Messages, and Files in profile cards",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": true,
+      "startDateTime": "2026-12-16T23:41:50.0000000+00:00",
+      "endDateTime": "2027-06-04T06:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-16T23:44:59.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Retirement",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
+      "bodyText": "[What and why]\nWe are retiring the Files, Messages, and Highlights sections from Microsoft 365 profile cards as part of our ongoing efforts to simplify the profile card experience.\n[Rollout schedule]\n• General Availability (Worldwide, GCC, GCC High, DoD): Retirement will begin in early April 2027 and is expected to complete by late April 2027.\n[Impact on your organization]\nWho is affected\n• Users who access Microsoft 365 profile cards, including their own profile cards and those of other people, where the Files, Messages, and Highlights sections are currently available.\nPlatforms and services\n• Microsoft 365 Apps\n• Microsoft Outlook\n• Microsoft Teams\n• Web\n• Mobile\nWhat will happen\n• We will remove the Highlights, Messages, and Files sections from Microsoft 365 profile cards across supported applications.\n• Users can continue to discover relevant files and messages using search in Microsoft 365 applications.\n• Users can find highlights and updates about people by visiting their LinkedIn profiles.\n• This change will not delete any files or messages or affect existing access permissions.\n• Other profile card functionality will remain available.\nRetired functionality as shown in Outlook on the web\n• Highlights (web only): Users will no longer see the Highlights section on profile cards.\n• Messages (web and mobile): Users will no longer see the Messages section on profile cards or be able to discover messages associated with a person through this section.\n• Files (web and mobile): Users will no longer see the Files section on profile cards or be able to discover files associated with a person through this section.\n[Action required and recommendations]\nNo administrative action is required. We recommend that you inform users about this upcoming change, particularly those who regularly use the Files, Messages, and Highlights sections of Microsoft 365 profile cards.\n[Learn more]\n• Profile cards in Microsoft 365 | Microsoft Support",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft 365 will retire the Files, Messages, and Highlights sections from profile cards in April 2027 to simplify the experience. These sections will be removed across apps, but files and messages remain accessible via search, and highlights via LinkedIn. No data or permissions will be affected."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
+    {
+      "id": "MC1596378",
+      "title": "Microsoft Edge: Apply pending updates when users are idle or away",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-16T23:39:45.0000000+00:00",
+      "endDateTime": "2027-02-19T06:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-16T23:40:05.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and why]\nWe are updating Microsoft Edge to allow the browser to apply pending updates when users are idle or away when the RelaunchNotification policy is set to Smart. This update allows administrators to manage idle restarts for their organizations.\n[Rollout schedule]\n• General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by mid-January 2027.\n[Impact on your organization]\nWho is affected\n• Organizations that configure the Microsoft Edge RelaunchNotification policy to Smart.\nPlatforms and services\n• Microsoft Edge\nWhat will happen\n• When you set the RelaunchNotification policy to Smart, Microsoft Edge will attempt to restart while the user is idle or away. If the browser does not restart while idle, it will display a required restart warning during the final hour of the notification period.\n• The default notification period is seven days. You can configure this period using the RelaunchNotificationPeriod policy.\n• On platforms that do not support idle restarts, the Smart setting will behave like Required.\n• Devices with the RelaunchNotification policy set to Recommended or Required will experience no changes.\n[Action required and recommendations]\nThis rollout will happen automatically. No administrator action is required before rollout begins.\n[Learn more]\n• Microsoft Edge Browser Policy Documentation - RelaunchNotification | Microsoft Learn\n• Microsoft Edge Browser Policy Documentation - RelaunchNotificationPeriod | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "RoadmapIds",
+          "value": "581801"
+        },
+        {
+          "name": "Summary",
+          "value": "Microsoft Edge will apply pending updates during user idle or away times when the RelaunchNotification policy is set to Smart, starting January 2027. This allows managed idle restarts with configurable notification periods. No action is needed from administrators before rollout."
+        },
+        {
+          "name": "Platforms",
+          "value": "Web"
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotification",
+        "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotificationperiod"
+      ]
+    },
+    {
+      "id": "MC1596377",
+      "title": "Microsoft Edge for macOS: Introducing Extended Stable channel support",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-16T23:38:58.0000000+00:00",
+      "endDateTime": "2027-02-19T06:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-16T23:39:16.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and why]\nWe are introducing support for the Microsoft Edge Extended Stable channel on macOS, starting with Microsoft Edge version 160. This option provides organizations managing macOS devices with a longer eight-week major release cycle, compared to the two-week major release cycle for the Stable channel.\n[Rollout schedule]\n• General Availability (Worldwide): Rollout will begin in early January 2027 and is expected to complete by mid-January 2027.\n[Impact on your organization]\nWho is affected\n• Organizations managing Microsoft Edge on macOS devices.\nPlatforms and services\n• Microsoft Edge for macOS\nWhat will happen\n• Administrators can select the Extended Stable channel by setting the TargetChannel policy to Extended Stable. When you configure this policy, Microsoft Edge will update to the Extended Stable channel when an eligible update becomes available.\n• The switch to Extended Stable takes effect when an update becomes available on that channel with a higher version number (major or minor) than the version currently installed on the device.\n• By default, Microsoft Edge will not downgrade to an earlier version. If a device runs a Stable version newer than the latest available Extended Stable release, it will not receive feature updates until the next Extended Stable release becomes available. Security and quality updates will continue as applicable.\n[Action required and recommendations]\nNo administrator action is required before rollout. Support for the Extended Stable channel will become available during the rollout period. Administrators who want to use this channel can opt in by configuring the TargetChannel policy.\n[Learn more]\n• Microsoft Edge channel overview | Microsoft Learn\n• Microsoft Edge - EdgeUpdater Policy Documentation - TargetChannel | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "RoadmapIds",
+          "value": "577861"
+        },
+        {
+          "name": "Summary",
+          "value": "Microsoft Edge for macOS will support an Extended Stable channel with an eight-week release cycle starting version 160, rolling out globally in January 2027. Administrators can opt in via the TargetChannel policy; no action is needed before rollout. Security updates continue even if feature updates pause."
+        },
+        {
+          "name": "Platforms",
+          "value": "Web"
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-channels",
+        "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-edgeupdater-policies-mac"
+      ]
+    },
+    {
+      "id": "MC1583195",
+      "title": "Restrict External Email sharing for Copilot",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-12-07T22:57:40.0000000+00:00",
+      "endDateTime": "2027-01-25T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-16T00:48:26.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "[What and Why:]\nCopilot Cowork can send, reply to, and forward email for users, both inside and outside your organization, and it asks for the user's approval before sending, so nothing goes out without their OK. Scheduled tasks carry over the approvals users give when they set them up, so recurring emails run on their own. If your organization wants more control, a new admin setting lets you require user approval for every external email, even from scheduled tasks, or block external sends entirely.\n[Rollout Schedule:]\nFrontier (Worldwide): We will begin rolling out in early December 2026 and expect to complete by early December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.\n[Impact on Your Organization:]\n• In the Microsoft 365 admin center, a new control will be available under Copilot > Settings for Allow Copilot to send external emails on behalf of the user. It has three options:\n• Allow (default): Copilot asks the user to confirm before any email leaves your organization. For a recurring task, the user can approve once so the task doesn't stop on every run. That approval applies only to that task, and the user can revoke it at any time.\n• Require approval: The same review, but one-time approval for recurring tasks is turned off. Every external send needs its own confirmation, including every run of a recurring task.\n• Restrict: Cowork doesn't send email outside your organization. It writes the message, saves it to the user's Outlook drafts and tells the user why. The user can then review it and send it themselves.\n• If you choose Restrict, you can list external domains that Cowork can still email on behalf of the user. For that list you can choose Allow or Require approval.\n• What counts as external: Any address whose domain isn't one of your tenant's accepted domains, which is the same definition Exchange uses. The rules cover sends, replies, reply-alls and forwards. Drafts are always allowed.\n• When a message has several recipients: The strictest rule wins. If any recipient is blocked, the whole message is blocked. Cowork never quietly drops a recipient.\n• How it works with scheduled tasks: Under Require approval, the task completes every step up to the send and then waits for approval. The task owner gets a notification that the email is ready for review and shows the recipients, subject, body and attachments in the Cowork session, and can approve, edit or deny the send. Cowork never sends automatically when an approval times out; the email is saved as a draft and the task is marked \"Needs attention.\"\n[Action Required/Recommendations:]\n• Cowork's default behavior allows users to send emails, including for automated/scheduled tasks.\n• If the default behavior doesn't meets your organization's compliance needs, explore which setting (Require approval or Restrict) is applicable.\n• If you choose Restrict, list any partner domains Cowork still needs to email.\n• Tell users that scheduled tasks may pause for approval and that blocked email will be saved to their drafts.\n• Check your existing Exchange domain lists so you understand how your organization has already defined internal domains.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
     {
       "id": "MC1450133",
       "title": "Microsoft Entra: Users can register a passkey or passwordless sign-in as their first multifactor authentication method",
@@ -209,34 +344,6 @@
         "https://learn.microsoft.com/answers/tags/455/microsoft-security-entra-entra-id",
         "https://learn.microsoft.com/entra/identity/authentication/howto-sspr-authenticationdata"
       ]
-    },
-    {
-      "id": "MC1583195",
-      "title": "Restrict External Email sharing for Copilot",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-12-07T22:57:40.0000000+00:00",
-      "endDateTime": "2027-01-25T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-12-07T22:57:43.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nCopilot Cowork can send, reply to, and forward email for users, both inside and outside your organization, and it asks for the user's approval before sending, so nothing goes out without their OK. Scheduled tasks carry over the approvals users give when they set them up, so recurring emails run on their own. If your organization wants more control, a new admin setting lets you require user approval for every external email, even from scheduled tasks, or block external sends entirely.\n[Rollout Schedule:]\nFrontier (Worldwide): We will begin rolling out in early December 2026 and expect to complete by early December 2026.\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by late December 2026.\n[Impact on Your Organization:]\n• In the Microsoft 365 admin center, a new control will be available under Copilot > Settings for Allow Copilot to send external emails on behalf of the user. It has three options:\n• Allow (default): Copilot asks the user to confirm before any email leaves your organization. For a recurring task, the user can approve once so the task doesn't stop on every run. That approval applies only to that task, and the user can revoke it at any time.\n• Require approval: The same review, but one-time approval for recurring tasks is turned off. Every external send needs its own confirmation, including every run of a recurring task.\n• Restrict: Cowork doesn't send email outside your organization. It writes the message, saves it to the user's Outlook drafts and tells the user why. The user can then review it and send it themselves.\n• If you choose Restrict, you can list external domains that Cowork can still email on behalf of the user. For that list you can choose Allow or Require approval.\n• What counts as external: Any address whose domain isn't one of your tenant's accepted domains, which is the same definition Exchange uses. The rules cover sends, replies, reply-alls and forwards. Drafts are always allowed.\n• When a message has several recipients: The strictest rule wins. If any recipient is blocked, the whole message is blocked. Cowork never quietly drops a recipient.\n• How it works with scheduled tasks: Under Require approval, the task completes every step up to the send and then waits for approval. The task owner gets a notification that the email is ready for review and shows the recipients, subject, body and attachments in the Cowork session, and can approve, edit or deny the send. Cowork never sends automatically when an approval times out; the email is saved as a draft and the task is marked \"Needs attention.\"\n[Action Required/Recommendations:]\n• Cowork's default behavior allows users to send emails, including for automated/scheduled tasks.\n• If the default behavior doesn't meets your organization's compliance needs, explore which setting (Require approval or Restrict) is applicable.\n• If you choose Restrict, list any partner domains Cowork still needs to email.\n• Tell users that scheduled tasks may pause for approval and that blocked email will be saved to their drafts.\n• Check your existing Exchange domain lists so you understand how your organization has already defined internal domains.\n[Compliance considerations:]\nNo compliance considerations identified, review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Copilot Cowork can send external emails with user approval. New admin settings let organizations require approval for every external send, restrict external sends entirely, or allow exceptions for specific domains. Scheduled tasks may pause for approval, and blocked emails save as drafts. Rollout begins December 2026."
-        }
-      ],
-      "officialDocumentUrls": []
     },
     {
       "id": "MC1574656",
@@ -953,7 +1060,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.8995278Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.8995279Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-14T09:59:39.899528Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207892Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207896Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207898Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1102,35 +1209,6 @@
         "https://learn.microsoft.com/microsoft-365-apps/org-data-service/organizational-data",
         "https://learn.microsoft.com/microsoft-365/copilot/workforce-insights-agent"
       ]
-    },
-    {
-      "id": "MC1537495",
-      "title": "Microsoft 365 Copilot: Discover featured AI Skills Navigator playlists in Learning Agent",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-03T23:04:09.0000000+00:00",
-      "endDateTime": "2026-12-16T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-03T23:04:12.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[What and why]\nMicrosoft is bringing featured playlists from AI Skills Navigator into Learning Agent in Microsoft 365 Copilot. Featured playlists bring related learning resources together around a role, product, or skill. Users can discover these structured collections through natural language conversations in Learning Agent, helping them spend less time searching individual learning resources and more time building practical AI skills.\nUsers can discover featured playlists with prompts such as:\n• What playlists can help me build AI skills for sales?\n• Find a playlist that helps me create better marketing campaigns with AI.\n• Recommend some playlists to help me do code reviews faster using AI.\n• Find me some playlists that help me manage my company's AI costs better.\n• Show me some playlists on how I can get more done at work using agents.\n[Rollout schedule]\n• General Availability (Worldwide): Beginning in mid-November 2026 and expected to complete by mid-November 2026\n[Impact on your organization]\nWho is affected\n• Users in organizations where AI Skills Navigator is enabled\nPlatforms and services\n• Microsoft 365 Copilot\n• Copilot Chat\n• Learning Agent\n• AI Skills Navigator\nWhat will happen\n• Users can ask Learning Agent for featured playlist recommendations through natural language conversations:\n• Featured playlists provide curated sequences of related learning content aligned with a role, product, or skill\n• Featured playlists are included in Learning Agent when AI Skills Navigator is enabled for your organization\n• Playlist recommendations won't appear if either Credentials or Microsoft YouTube videos is turned off in your AI Skills Navigator settings\n[Action required and recommendations]\nNo action is required.\nIf your organization uses AI Skills Navigator, review your AI Skills Navigator settings. Playlist recommendations won't appear if either Credentials or Microsoft YouTube videos is turned off.\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Copilot's Learning Agent will feature AI Skills Navigator playlists, offering curated learning resources via natural language queries. Rolling out worldwide in mid-November 2026, this enhances skill-building for users where AI Skills Navigator is enabled, with no action required but settings review recommended."
-        }
-      ],
-      "officialDocumentUrls": []
     },
     {
       "id": "MC1536057",
@@ -2001,38 +2079,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1481309",
-      "title": "Microsoft Entra ID: Enhance protection of the authentication experience by blocking external script injection",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-28T23:43:47.0000000+00:00",
-      "endDateTime": "2026-12-16T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-28T23:44:16.0000000+00:00",
-      "actionRequiredByDateTime": "2026-10-19T07:00:00.0000000+00:00",
-      "services": [
-        "Microsoft 365 suite",
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite、Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite、Microsoft Entra。重要度は 通常 です。対応期限は 2026年10月19日 です。",
-      "bodyText": "[What and why]\nAs part of Microsoft's Secure Future Initiative, we are strengthening the security of the Microsoft Entra ID sign-in experience by introducing additional Content Security Policy (CSP) protections. This change helps protect users from threats such as cross-site scripting (XSS) by allowing only trusted Microsoft-hosted scripts to run during authentication and blocking unauthorized or externally injected code.\nThis post is a reminder of our previous announcement (MC1191924), which communicated this upcoming security change and the actions organizations may need to take before rollout.\n[Rollout schedule]\n• General Availability (Worldwide): Beginning in mid-October 2026 and expected to complete by late October 2026\n[Impact on your organization]\nWho is affected\n• Organizations whose users authenticate through Microsoft Entra ID sign-in pages hosted on login.microsoftonline.com\n• Organizations using browser extensions, monitoring tools, customization tools, or other solutions that inject scripts into the sign-in experience\n• Microsoft Entra External ID tenants are not affected\nPlatforms and services\n• Microsoft Entra ID\n• Web-based authentication experiences using login.microsoftonline.com\n• Browser-based sign-in experiences across supported browsers\nWhat will happen\n• A new Content Security Policy (CSP) header will be added to Microsoft Entra ID sign-in pages.\n• Scripts will be permitted only from trusted Microsoft content delivery network (CDN) domains.\n• Inline script execution will be restricted to trusted Microsoft-authorized sources.\n• Browser extensions and tools that inject scripts into Microsoft Entra ID sign-in pages may stop functioning.\n• Users will continue to be able to sign in even if unsupported script injection tools no longer function.\n• This change is enabled by default as part of the service update and does not require tenant configuration.\n• Microsoft Authentication Library (MSAL) and API-based authentication flows are not affected because CSP enforcement applies only to browser-based sign-in experiences using login.microsoftonline.com.\n[Action required and recommendations]\nIf your organization does not use tools or extensions that inject code into Microsoft Entra ID sign-in pages, no action is required.\nIf your organization uses tools that inject code into the sign-in experience:\n• Review the CSP guidance and assess whether any tools, browser extensions, or custom solutions rely on script injection.\n• Test affected authentication workflows ahead of rollout.\n• Replace or update any solutions that depend on script injection into Microsoft Entra sign-in pages.\n• Communicate potential impacts to help desk and identity administration teams.\n• Update internal documentation if it references affected authentication customizations.\nLearn more\n• Content Security Policy (CSP) rollout in Microsoft Entra ID - Microsoft identity platform | Microsoft Learn\n• CSP ⟶ script-src Guide\n• CSP Nonce ⟶ Script & Style Attribute\n• Enhance protection of Microsoft Entra ID authentication by blocking external script injection | Microsoft Community Hub\n• Secure Future Initiative – Secure by Design | Microsoft\n• why-xss-still-matters-msrcs-perspective-on-a-25-year-old-threat\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra ID will enhance sign-in security by enforcing a Content Security Policy blocking external script injection starting mid-October 2026. Only trusted Microsoft scripts will run, affecting organizations using script-injecting tools on login.microsoftonline.com. No action needed if such tools aren't used."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/identity-platform/content-security-policy"
-      ]
     },
     {
       "id": "MC1478969",
