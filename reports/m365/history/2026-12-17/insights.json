@@ -1,22 +1,24 @@
 {
-  "generatedAt": "2026-12-14T10:12:16.0959722+00:00",
+  "generatedAt": "2026-12-17T08:40:21.6679623+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
-  "headline": "Entra認証変更(SSPR・パスキー)とCopilot管理設定の更新が今週の重点",
-  "executiveSummary": "今週は Microsoft Entra の認証関連変更が中心です。MC1325414 では SSPR が登録済み認証方法を必須とし、ディレクトリ属性(携帯電話・代替メール等)による検証を廃止します。強制開始は2027年3月で、12月8日にタイムラインが更新されました(重大な変更)。MC1450133 はパスキーを最初のMFA方法として登録可能にし、2026年12月中旬から展開予定です。MC1450134 は WHfB と macOS PSSO を単独のMFA要素として扱います。Copilot 関連では、MC1583195 が Copilot Cowork の外部メール送信を制御する管理設定(既定は許可)を追加し、一般提供は2026年12月中旬〜下旬の予定です。MC1585918 は Copilot 設定の「すべて表示」を「All settings」に変更します。Edge では MC1585913 が MV2 拡張機能の企業向け廃止を再通知しており、2027年1月上旬から4月下旬にかけて展開されます。抜粋に含まれない詳細な要件や対象範囲は不明であり、原文で確認が必要です。",
-  "thisWeek": "MC1583195: Copilot Cowork の外部メール送信設定(既定は「許可」)について、Copilot > 設定で組織方針を決め、展開前に確認する。\nMC1325414: SSPR で登録済み認証方法に依存しないユーザー(ディレクトリ属性のみ)を洗い出す。強制開始は2027年3月。\nMC1450133: パスキーの先行登録(2026年12月中旬展開開始)に備え、登録ポリシーとヘルプデスク案内を確認する。\nMC1585913: Edge で利用中の MV2 拡張機能の有無を確認する。",
-  "thisMonth": "MC1325414: 登録済み認証方法への移行をユーザーへ周知し、SSPR 登録状況を整備する。\nMC1450134: WHfB / macOS PSSO を単独MFAとして扱う場合の Authentication Strength・サインイン頻度ポリシーへの影響を評価する。\nMC1585913: 企業向け廃止(2027年1月末開始)前に、MV2 拡張機能の MV3 への移行計画を立てる(詳細は MC1467356 参照)。\nMC1585918: 管理者向けに Copilot 設定の「All settings」の新しいフィルターとカテゴリを共有する。",
-  "watch": "MC1450133: タイムラインが更新済み(前回は2026年11月上旬)のため、以降の変更を継続して監視する。\nMC1450134: 2026年12月11日にタイムラインが更新されたため、監視を継続する。\nMC1574656: Authenticator の iOS サインイン改善の展開完了(2026年12月末の予定)。\nMC1584665: M365 Archive のチャネルサイト対応は、GA が2027年1月下旬に開始予定。",
-  "customerQuestions": "SSPR で、実際には登録されていない携帯電話・メール属性に依存しているユーザーはどの程度いますか?\nパスキーや WHfB / macOS PSSO を最初のMFAとして許可する場合、現在のMFA登録ポリシーと Authentication Strength はどう設計されていますか?\nCopilot Cowork の外部メール送信について、「許可」「毎回承認」「ブロック」のどれが組織方針に合いますか?\nEdge で業務上必須の MV2 拡張機能はありますか? MV3 対応の見通しはどうですか?\nTeams の共有チャネル・プライベートチャネルのサイトを、アーカイブ対象として検討していますか?",
+  "headline": "Entra認証方式の刷新(SMS/音声廃止・SSPR厳格化)とCopilot管理設定、Edge変更が今週の重点",
+  "executiveSummary": "今週は87件のメッセージを確認。最優先はMicrosoft Entraの認証関連変更です。MC1325414はSSPRで明示登録された認証方式のみを要求し、2027年3月に強制開始とされています。MC1536049/MC1528000はMicrosoft提供のSMS・音声認証の廃止に伴いSSPRでも使えなくなる内容で、MC1536049では2027年2月に展開、サインイン廃止後50日の移行期間と記載されています。パスキーの初回MFA登録(MC1450133)やWHfB/macOS PSSOの単独MFA要素化(MC1450134)はタイムライン更新済みです。Copilot関連では、Copilot Coworkの外部メール送信を制御する新しい管理設定(MC1583195)が12月中旬〜下旬にGA展開予定です。Edgeでは新規のMC1596378(RelaunchNotification=Smart時のアイドル再起動)、MC1596377(macOS Extended Stable)、およびMV2拡張機能の廃止(MC1585913、MC1467356。企業向け廃止は2027年1月末開始・4月末完了目標)があります。MC1596381ではプロファイルカードのファイル/メッセージ/ハイライトが2027年4月に廃止開始とされています。抜粋は切り詰められているため、記載のない詳細は不明として元メッセージで確認が必要です。",
+  "thisWeek": "MC1583195: Copilot Cowork外部メール送信の新管理設定(既定はAllow)の展開時期を確認し、組織方針(承認必須/ブロック)を決定する\nMC1536049: SMS・音声認証に依存するSSPR利用ユーザーを洗い出し、代替の回復方法を準備する\nMC1325414: ディレクトリ属性(携帯電話・代替メール等)のみでSSPRを利用しているユーザーを特定する\nMC1585913: Edge MV2拡張機能の利用状況を棚卸しする(詳細はMC1467356参照)",
+  "thisMonth": "MC1528000: SMS・音声認証廃止に向け、ユーザー周知とパスキー等への移行計画を策定する\nMC1450133: パスキーを初回MFAとして登録可能になる変更について、更新されたタイムラインを踏まえ登録ポリシーを確認する\nMC1450134: WHfB/macOS PSSOを単独MFA要素として扱う変更が認証強度ポリシーに与える影響を確認する\nMC1596378: EdgeでRelaunchNotificationをSmartに設定している組織は、2027年1月の展開に備え再起動の動作を確認する\nMC1596377: macOS管理組織はExtended Stable(TargetChannelポリシー)の採用可否を検討する",
+  "watch": "MC1596381: プロファイルカードのファイル/メッセージ/ハイライト廃止(2027年4月上旬開始、下旬完了予定)\nMC1467356: Edge MV2拡張機能の廃止の進捗\nMC1450133: 更新されたパスキー展開フェーズの進捗\nMC1325414: SSPRの強制開始(2027年3月)に向けた更新",
+  "customerQuestions": "SSPRで携帯電話や代替メールなどディレクトリ属性のみに依存しているユーザーはどの程度いますか?\nSMS・音声認証を使っているユーザーや管理者に対し、代替の認証方式への移行計画はありますか?\nCopilot Coworkによる外部メール送信について、組織としてどの設定(許可/承認必須/ブロック)を想定していますか?\nEdgeでMV2拡張機能に依存している業務アプリや拡張機能はありますか?\nmacOS端末のEdgeでExtended Stableチャネルを利用する要件はありますか?",
   "referencedIds": [
     "MC1325414",
     "MC1450133",
     "MC1450134",
     "MC1467356",
-    "MC1574656",
+    "MC1528000",
+    "MC1536049",
     "MC1583195",
-    "MC1584665",
     "MC1585913",
-    "MC1585918"
+    "MC1596377",
+    "MC1596378",
+    "MC1596381"
   ],
   "messageUpdates": [
     {
@@ -293,13 +295,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1481309",
-      "japaneseTitle": "Microsoft 365 suite、Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite、Microsoft Entra。重要度は 通常 です。対応期限は 2026年10月19日 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1485054",
       "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
@@ -468,13 +463,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1537495",
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1538999",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
@@ -611,6 +599,27 @@
       "id": "MC1585918",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1596377",
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1596378",
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1596381",
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -894,6 +903,38 @@
       "sourceTruncated": false,
       "sourceHash": "62f7484d0870e746695b419173eac5a291ff3966ac56d0ea368c26a645e511a1",
       "validatedAt": "2026-10-25T16:38:59.2200306+00:00"
+    },
+    {
+      "id": "MC1450133",
+      "japaneseTitle": "Entra:パスキー等を最初のMFA方法として登録可能に",
+      "japaneseFacts": {
+        "change": "パスワードのみのユーザーが、SMSや音声などの代替MFAを先に登録せず、パスキーやAuthenticatorのパスワードレスサインインを最初のMFAとして登録できる。",
+        "impact": "MFA未登録のユーザー、および認証登録ポリシーを管理するIDおよびセキュリティ管理者。",
+        "timing": "フェーズ1は2026年12月中旬〜2027年1月下旬、フェーズ2は2027年1月下旬〜3月下旬(Worldwide、GCC)。",
+        "action": "原文(抜粋)に記載なし。"
+      },
+      "japaneseDetailedSummary": "2026年12月11日にタイムラインが更新されました。これまでパスキー(FIDO2)、Windows Hello for Business、macOS Platform SSOを追加する前に、SMSや音声など別のMFA方法の登録が必要でしたが、今後はパスワードのみのユーザーが最初からパスキーを登録できます。Authenticatorアプリのパスワードレスサインインも最初のMFA方法として有効になります。展開は2段階で、フェーズ1(同期パスキー、Windows上のEntraパスキー、FIDO2セキュリティキー)は2026年12月中旬開始、2027年1月下旬完了予定。フェーズ2(WHfB、macOS PSSO、Authenticatorパスキー、パスワードレスサインイン)は2027年1月下旬開始、3月下旬完了予定です。対象はWorldwideとGCC。パスキー有効ユーザーには、MFA強制や条件付きアクセスの認証強度に伴う登録時、既定でパスキー登録が促されます。抜粋は途中で切れており、管理者の対応事項は不明です。",
+      "japaneseBodyTranslation": "2026年12月11日更新:タイムラインを更新しました。ご理解に感謝します。\n[概要と理由]\nユーザーは間もなく、パスキーを最初の多要素認証方法として登録できるようになります。これまでは、パスキー(FIDO2)、Windows Hello for Business、macOS Platform SSOを追加する前に、SMSや音声などの代替MFA方法を設定する必要がありました。この追加手順により、ユーザーはより弱い方法に誘導され、フィッシング耐性のあるサインインへの移行が遅れていました。今後、パスワードのみのユーザーは直接パスキーを利用でき、初日から強力な認証を導入しやすくなります。この取り組みの一環として、Authenticatorアプリのパスワードレスサインインも、ユーザーが最初に登録するMFA方法として有効化されます。\n[展開スケジュール]\nこの機能は段階的に展開されます:\n• フェーズ1:同期パスキー、Windows上のMicrosoft Entraパスキー、FIDO2セキュリティキーのサポート。一般提供(Worldwide、GCC):2026年12月中旬に展開開始(従来は2026年11月上旬)、2027年1月下旬に完了予定(従来は2026年11月下旬)。\n• フェーズ2:Windows Hello for Business、macOS Platform SSO、Authenticatorアプリのパスキー、Authenticatorアプリのパスワードレスサインインのサポート。一般提供(Worldwide、GCC):2027年1月下旬に展開開始(従来は2027年1月上旬)、2027年3月下旬に完了予定(従来は2027年2月下旬)。\n[組織への影響]\n影響を受ける対象\n• まだ多要素認証方法を登録していないユーザー\n• 認証のオンボーディングおよび登録ポリシーを担当するIDおよびセキュリティ管理者\nプラットフォームとサービス\n• Microsoft Entra ID\n• パスキー(FIDO2)\n• Windows Hello for Business\n• macOS Platform SSO\n• Microsoft Authenticatorのパスワードレスサインイン\n何が起きるか\n• パスワードのみのユーザーは、パスキーまたはパスワードレスサインインを最初のMFA方法として登録できます。\n• パスキー(FIDO2)、Windows Hello for Business、macOS Platform SSO、Authenticatorのパスワードレスサインインを登録する前に、SMSや音声などの方法を登録する必要はなくなります。\n• 組織では登録時の手間が減り、フィッシング耐性のある認証方法の採用が増える可能性があります。\n• パスキーが有効なユーザーは、多要素認証(MFA)の強制や条件付きアクセスの認証強度によって開始される登録を含む該当の登録フローで、既定でパスキーの登録を促されます。(以降は原文が途中で切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "608dee6234ef434603179126fcfa9102bc4ac87bad1de91c0690c7731c08f5f4",
+      "validatedAt": "2026-12-14T10:12:16.0890757+00:00"
+    },
+    {
+      "id": "MC1450134",
+      "japaneseTitle": "Entra:WHfBとmacOS PSSOが単独のMFA要素として認識",
+      "japaneseFacts": {
+        "change": "Entraが、WHfBとmacOS PSSOを対応シナリオで単独のMFA要素として認識し、追加のパスキー登録なしでMFA要件を満たせる。",
+        "impact": "Entra IDを使う組織、WHfBやmacOS PSSOで認証するユーザー、条件付きアクセスの認証強度ポリシーを使う組織。",
+        "timing": "フェーズ1は2026年12月上旬〜2027年1月中旬、フェーズ2は2027年1月上旬〜1月下旬(Worldwide、GCC)。",
+        "action": "原文(抜粋)に記載なし。"
+      },
+      "japaneseDetailedSummary": "2026年12月11日にタイムラインが更新されました。Microsoft Entraは、Windows Hello for Business(WHfB)とmacOS Platform SSO(PSSO)を、対応する認証シナリオで単独のMFA要素として認識するようになります。現在はプライマリサインインでMFAを満たせても、ステップアップ認証、認証強度ポリシー、サインイン頻度チェックでは追加のパスキーや認証方法の登録を求められる場合があります。展開後は追加登録なしで対応するMFA要件を満たせ、WHfBとmacOS PSSOの資格情報はMy Security Infoに自動登録パスキーとして表示されます。フェーズ1(サインイン時のMFA充足)は2026年12月上旬開始、2027年1月中旬完了予定。フェーズ2(My Security InfoでMFA対応と数えられる)は2027年1月上旬開始、1月下旬完了予定。対象はWorldwideとGCCです。抜粋は途中で切れており、管理者の対応事項は不明です。",
+      "japaneseBodyTranslation": "2026年12月11日更新:タイムラインを更新しました。ご理解に感謝します。\n[概要と理由]\nMicrosoft Entraは間もなく、対応する認証シナリオで、Windows Hello for Business(WHfB)とmacOS Platform Single Sign-On(PSSO)を単独の多要素認証(MFA)要素として認識するようになります。\n現在、WHfBとmacOS PSSOはプライマリサインイン時のMFA要件を満たせますが、特定のステップアップ認証プロンプト、認証強度ポリシー、サインイン頻度チェックでは、追加のパスキーや認証方法の登録と使用が求められる場合があります。\nこの展開後は、WHfBまたはmacOS PSSOで認証したユーザーは、追加のパスキーを登録せずに、対応するMFA要件を満たせます。この変更により、組織はフィッシング耐性のある認証方法をより広く利用でき、安全性の低い認証方法への依存を減らせます。この変更の一環として、ユーザーのWHfBおよびmacOS PSSOの資格情報は、My Security Infoに自動登録されたパスキーとして表示されます。\n[展開スケジュール]\n• フェーズ1:WHfBまたはmacOS PSSOが、ステップアップのプロンプト、認証強度ポリシー、サインイン頻度チェックを含むサインイン時の対応MFA要件を満たす。一般提供(WorldwideおよびGCC):2026年12月上旬に開始(従来は2026年11月上旬)、2027年1月中旬に完了予定(従来は2026年12月下旬)。\n• フェーズ2:WHfBまたはmacOS PSSOが、My Security Infoでユーザーが「MFA対応」であると数えられる。一般提供(WorldwideおよびGCC):2027年1月上旬に開始(従来は2026年11月上旬)、2027年1月下旬に完了予定(従来は2026年12月下旬)。\n[組織への影響]\n影響を受ける対象\n• Microsoft Entra IDを使用する組織\n• Windows Hello for Businessで認証するユーザー\n• macOS Platform SSOで認証するユーザー\n• 条件付きアクセスの認証強度ポリシーを使用する組織\nプラットフォームとサービス\n• Microsoft Entra ID\n• Windows Hello for Business\n• macOS Platform SSO\n• 条件付きアクセス\n• 認証強度ポリシー\n何が起きるか\n展開後:\n• WHfBまたはmacOS PSSOでサインインするユーザーは、別途パスキーを必要とせず、対応するMFAチャレンジを完了できます。\n• WHfBとmacOS PSSOは、ステップアップ認証シナリオで対応するMFA要件を満たします。\n• WHfBとmacOS PSSOは、2FA時に、対応する認証強度ポリシーの要件を満たすために使用できます。\n• WHfBとmacOS PSSOは、(以降は原文が途中で切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "0e0f0df98b932f84cc98d11731d1edad9528cc97ee0bec0a4c523d5dd1dca66d",
+      "validatedAt": "2026-12-14T10:12:16.0918301+00:00"
     },
     {
       "id": "MC1454378",
@@ -1214,22 +1255,6 @@
       "sourceTruncated": true,
       "sourceHash": "f5136f45c6776c4c2694aba4535192c5392befae57242435877686ed26ae1ec9",
       "validatedAt": "2026-12-07T03:42:02.7768381+00:00"
-    },
-    {
-      "id": "MC1481309",
-      "japaneseTitle": "Entra IDサインインにCSP追加、外部スクリプト注入をブロック",
-      "japaneseFacts": {
-        "change": "Entra IDサインインページにCSPヘッダーが追加され、信頼されたMicrosoft CDNのスクリプトのみ許可されます。",
-        "impact": "login.microsoftonline.comで認証するテナントが対象で、スクリプトを注入するブラウザー拡張機能やツールは動作しなくなる可能性があります。External IDテナント、MSAL、APIベースのフローは対象外です。",
-        "timing": "全世界で2026年10月中旬に開始し、10月下旬に完了予定です。",
-        "action": "注入ツールを使っていなければ不要です。使っている場合はCSPガイダンスを確認し、影響を受ける認証をテストします。以降の詳細は原文に記載なし。"
-      },
-      "japaneseDetailedSummary": "MicrosoftのSecure Future Initiativeの一環として、Microsoft Entra IDのサインイン画面にContent Security Policy(CSP)ヘッダーが追加されます。信頼されたMicrosoft CDNドメインのスクリプトのみが許可され、インラインスクリプトも信頼済みの発行元に制限されるため、XSSなどの脅威から保護されます。これはMC1191924の再通知です。login.microsoftonline.com上のサインインを利用する組織が対象で、サインイン画面にスクリプトを注入するブラウザー拡張機能、監視ツール、カスタマイズツールは動作しなくなる可能性があります。ただしユーザーはサインインを続けられます。既定で有効でテナント設定は不要です。展開は全世界で2026年10月中旬から下旬の予定です。該当ツールを使う場合は、CSPガイダンスを確認し、認証への影響をテストしてください。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoftのSecure Future Initiativeの一環として、Content Security Policy(CSP)による保護を追加し、Microsoft Entra IDのサインイン体験のセキュリティを強化します。認証時には信頼されたMicrosoftホストのスクリプトのみ実行を許可し、不正または外部から注入されたコードをブロックすることで、クロスサイトスクリプティング(XSS)などの脅威からユーザーを保護します。本投稿は、この変更と展開前に必要となる可能性のある対応を案内した以前の通知(MC1191924)のリマインダーです。\n[展開スケジュール]\n• 一般提供(全世界):2026年10月中旬に開始し、10月下旬に完了予定\n[組織への影響]\n対象:\n• login.microsoftonline.comでホストされるMicrosoft Entra IDのサインインページで認証する組織\n• サインイン画面にスクリプトを注入するブラウザー拡張機能、監視ツール、カスタマイズツール等を使用する組織\n• Microsoft Entra External IDテナントは影響を受けません\nプラットフォームとサービス:\n• Microsoft Entra ID\n• login.microsoftonline.comを使用するWebベースの認証\n• 対応ブラウザーでのブラウザーベースのサインイン\n発生すること:\n• Entra IDサインインページに新しいCSPヘッダーが追加されます。\n• スクリプトは信頼されたMicrosoftのCDNドメインからのみ許可されます。\n• インラインスクリプトは信頼されたMicrosoft承認済みのソースに制限されます。\n• サインインページにスクリプトを注入するブラウザー拡張機能やツールは動作しなくなる可能性があります。\n• 未対応の注入ツールが動作しなくても、ユーザーはサインインできます。\n• サービス更新として既定で有効化され、テナント設定は不要です。\n• CSPの適用はlogin.microsoftonline.comのブラウザーベースのサインインのみが対象のため、MSALおよびAPIベースの認証フローは影響を受けません。\n[必要な対応と推奨事項]\nEntra IDサインインページにコードを注入するツールや拡張機能を使用していない場合、対応は不要です。\n使用している場合:\n• CSPガイダンスを確認し、スクリプト注入に依存するツール、拡張機能、カスタムソリューションがないか評価します。\n• 影響を受ける認証...(以降は提供テキストが途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "2a98e02ca58c2ade9c18aa98ee0664ea6228db830fa43ecb09c0bc26ed70dfda",
-      "validatedAt": "2026-10-23T21:34:15.8974888+00:00"
     },
     {
       "id": "MC1485054",
@@ -1616,22 +1641,6 @@
       "validatedAt": "2026-11-05T09:42:28.3601352+00:00"
     },
     {
-      "id": "MC1537495",
-      "japaneseTitle": "Learning AgentでAI Skills Navigatorの注目プレイリストを発見可能に",
-      "japaneseFacts": {
-        "change": "Learning AgentでAI Skills Navigatorの注目プレイリストを会話で探せるようになります。",
-        "impact": "AI Skills Navigatorが有効な組織のユーザーが対象です。",
-        "timing": "一般提供(Worldwide)は2026年11月中旬に開始し、同月中旬に完了予定です。",
-        "action": "アクションは不要です。CredentialsとMicrosoft YouTube videosの設定を確認してください。"
-      },
-      "japaneseDetailedSummary": "Microsoft 365 CopilotのLearning Agentに、AI Skills Navigatorの注目プレイリストが追加されます。ロール、製品、スキルに沿った学習リソースの集まりを、自然言語の会話で探せます。対象はAI Skills Navigatorが有効な組織のユーザーです。一般提供(Worldwide)は2026年11月中旬に開始し、同月中旬に完了予定です。アクションは不要ですが、AI Skills Navigatorを使う組織は設定を確認してください。CredentialsまたはMicrosoft YouTube videosのどちらかがオフの場合、プレイリストの推奨は表示されません。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoftはAI Skills Navigatorの注目プレイリストをMicrosoft 365 CopilotのLearning Agentに導入します。注目プレイリストは、ロール、製品、スキルに関連する学習リソースをまとめたものです。ユーザーはLearning Agentでの自然言語の会話を通じてこれらの構造化されたコレクションを見つけられ、個別の学習リソースを探す時間を減らし、実践的なAIスキルの習得に時間を使えます。\n次のようなプロンプトで注目プレイリストを探せます:\n• 営業向けのAIスキルを身につけるのに役立つプレイリストは?\n• AIでより良いマーケティングキャンペーンを作るのに役立つプレイリストを探して。\n• AIでコードレビューを速くするためのプレイリストを勧めて。\n• 会社のAIコストをうまく管理するのに役立つプレイリストを探して。\n• エージェントを使って仕事をもっと進める方法のプレイリストを見せて。\n[ロールアウトスケジュール]\n• 一般提供(Worldwide):2026年11月中旬に開始し、2026年11月中旬までに完了予定\n[組織への影響]\n影響を受ける対象\n• AI Skills Navigatorが有効な組織のユーザー\nプラットフォームとサービス\n• Microsoft 365 Copilot、Copilot Chat、Learning Agent、AI Skills Navigator\n発生すること\n• ユーザーは自然言語の会話でLearning Agentに注目プレイリストの推奨を依頼できます。\n• 注目プレイリストは、ロール、製品、スキルに沿って関連する学習コンテンツを順に並べた厳選コレクションです。\n• 組織でAI Skills Navigatorが有効な場合、注目プレイリストはLearning Agentに含まれます。\n• AI Skills Navigatorの設定でCredentialsまたはMicrosoft YouTube videosのどちらかがオフの場合、プレイリストの推奨は表示されません。\n[必要なアクションと推奨事項]\nアクションは不要です。\n組織でAI Skills Navigatorを使用している場合は設定を確認してください。CredentialsまたはMicrosoft YouTube videosのどちらかがオフだとプレイリストの推奨は表示されません。\n[コンプライアンス上の考慮事項]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
-      "sourceCharacterCount": 2050,
-      "sourceTruncated": false,
-      "sourceHash": "dc5f9ea5b81011b9c219a41195d43af163415638b6a78065c864ba8fcf270be0",
-      "validatedAt": "2026-11-05T02:41:49.5471636+00:00"
-    },
-    {
       "id": "MC1538999",
       "japaneseTitle": "Work IQ APIでCopilotコネクタが利用可能に(時期更新)",
       "japaneseFacts": {
@@ -1966,41 +1975,9 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
-    },
-    {
-      "id": "MC1450134",
-      "japaneseTitle": "Entra:WHfBとmacOS PSSOが単独のMFA要素として認識",
-      "japaneseFacts": {
-        "change": "Entraが、WHfBとmacOS PSSOを対応シナリオで単独のMFA要素として認識し、追加のパスキー登録なしでMFA要件を満たせる。",
-        "impact": "Entra IDを使う組織、WHfBやmacOS PSSOで認証するユーザー、条件付きアクセスの認証強度ポリシーを使う組織。",
-        "timing": "フェーズ1は2026年12月上旬〜2027年1月中旬、フェーズ2は2027年1月上旬〜1月下旬(Worldwide、GCC)。",
-        "action": "原文(抜粋)に記載なし。"
-      },
-      "japaneseDetailedSummary": "2026年12月11日にタイムラインが更新されました。Microsoft Entraは、Windows Hello for Business(WHfB)とmacOS Platform SSO(PSSO)を、対応する認証シナリオで単独のMFA要素として認識するようになります。現在はプライマリサインインでMFAを満たせても、ステップアップ認証、認証強度ポリシー、サインイン頻度チェックでは追加のパスキーや認証方法の登録を求められる場合があります。展開後は追加登録なしで対応するMFA要件を満たせ、WHfBとmacOS PSSOの資格情報はMy Security Infoに自動登録パスキーとして表示されます。フェーズ1(サインイン時のMFA充足)は2026年12月上旬開始、2027年1月中旬完了予定。フェーズ2(My Security InfoでMFA対応と数えられる)は2027年1月上旬開始、1月下旬完了予定。対象はWorldwideとGCCです。抜粋は途中で切れており、管理者の対応事項は不明です。",
-      "japaneseBodyTranslation": "2026年12月11日更新:タイムラインを更新しました。ご理解に感謝します。\n[概要と理由]\nMicrosoft Entraは間もなく、対応する認証シナリオで、Windows Hello for Business(WHfB)とmacOS Platform Single Sign-On(PSSO)を単独の多要素認証(MFA)要素として認識するようになります。\n現在、WHfBとmacOS PSSOはプライマリサインイン時のMFA要件を満たせますが、特定のステップアップ認証プロンプト、認証強度ポリシー、サインイン頻度チェックでは、追加のパスキーや認証方法の登録と使用が求められる場合があります。\nこの展開後は、WHfBまたはmacOS PSSOで認証したユーザーは、追加のパスキーを登録せずに、対応するMFA要件を満たせます。この変更により、組織はフィッシング耐性のある認証方法をより広く利用でき、安全性の低い認証方法への依存を減らせます。この変更の一環として、ユーザーのWHfBおよびmacOS PSSOの資格情報は、My Security Infoに自動登録されたパスキーとして表示されます。\n[展開スケジュール]\n• フェーズ1:WHfBまたはmacOS PSSOが、ステップアップのプロンプト、認証強度ポリシー、サインイン頻度チェックを含むサインイン時の対応MFA要件を満たす。一般提供(WorldwideおよびGCC):2026年12月上旬に開始(従来は2026年11月上旬)、2027年1月中旬に完了予定(従来は2026年12月下旬)。\n• フェーズ2:WHfBまたはmacOS PSSOが、My Security Infoでユーザーが「MFA対応」であると数えられる。一般提供(WorldwideおよびGCC):2027年1月上旬に開始(従来は2026年11月上旬)、2027年1月下旬に完了予定(従来は2026年12月下旬)。\n[組織への影響]\n影響を受ける対象\n• Microsoft Entra IDを使用する組織\n• Windows Hello for Businessで認証するユーザー\n• macOS Platform SSOで認証するユーザー\n• 条件付きアクセスの認証強度ポリシーを使用する組織\nプラットフォームとサービス\n• Microsoft Entra ID\n• Windows Hello for Business\n• macOS Platform SSO\n• 条件付きアクセス\n• 認証強度ポリシー\n何が起きるか\n展開後:\n• WHfBまたはmacOS PSSOでサインインするユーザーは、別途パスキーを必要とせず、対応するMFAチャレンジを完了できます。\n• WHfBとmacOS PSSOは、ステップアップ認証シナリオで対応するMFA要件を満たします。\n• WHfBとmacOS PSSOは、2FA時に、対応する認証強度ポリシーの要件を満たすために使用できます。\n• WHfBとmacOS PSSOは、(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "0e0f0df98b932f84cc98d11731d1edad9528cc97ee0bec0a4c523d5dd1dca66d",
-      "validatedAt": "2026-12-14T10:12:16.0918301+00:00"
-    },
-    {
-      "id": "MC1450133",
-      "japaneseTitle": "Entra:パスキー等を最初のMFA方法として登録可能に",
-      "japaneseFacts": {
-        "change": "パスワードのみのユーザーが、SMSや音声などの代替MFAを先に登録せず、パスキーやAuthenticatorのパスワードレスサインインを最初のMFAとして登録できる。",
-        "impact": "MFA未登録のユーザー、および認証登録ポリシーを管理するIDおよびセキュリティ管理者。",
-        "timing": "フェーズ1は2026年12月中旬〜2027年1月下旬、フェーズ2は2027年1月下旬〜3月下旬(Worldwide、GCC)。",
-        "action": "原文(抜粋)に記載なし。"
-      },
-      "japaneseDetailedSummary": "2026年12月11日にタイムラインが更新されました。これまでパスキー(FIDO2)、Windows Hello for Business、macOS Platform SSOを追加する前に、SMSや音声など別のMFA方法の登録が必要でしたが、今後はパスワードのみのユーザーが最初からパスキーを登録できます。Authenticatorアプリのパスワードレスサインインも最初のMFA方法として有効になります。展開は2段階で、フェーズ1(同期パスキー、Windows上のEntraパスキー、FIDO2セキュリティキー)は2026年12月中旬開始、2027年1月下旬完了予定。フェーズ2(WHfB、macOS PSSO、Authenticatorパスキー、パスワードレスサインイン)は2027年1月下旬開始、3月下旬完了予定です。対象はWorldwideとGCC。パスキー有効ユーザーには、MFA強制や条件付きアクセスの認証強度に伴う登録時、既定でパスキー登録が促されます。抜粋は途中で切れており、管理者の対応事項は不明です。",
-      "japaneseBodyTranslation": "2026年12月11日更新:タイムラインを更新しました。ご理解に感謝します。\n[概要と理由]\nユーザーは間もなく、パスキーを最初の多要素認証方法として登録できるようになります。これまでは、パスキー(FIDO2)、Windows Hello for Business、macOS Platform SSOを追加する前に、SMSや音声などの代替MFA方法を設定する必要がありました。この追加手順により、ユーザーはより弱い方法に誘導され、フィッシング耐性のあるサインインへの移行が遅れていました。今後、パスワードのみのユーザーは直接パスキーを利用でき、初日から強力な認証を導入しやすくなります。この取り組みの一環として、Authenticatorアプリのパスワードレスサインインも、ユーザーが最初に登録するMFA方法として有効化されます。\n[展開スケジュール]\nこの機能は段階的に展開されます:\n• フェーズ1:同期パスキー、Windows上のMicrosoft Entraパスキー、FIDO2セキュリティキーのサポート。一般提供(Worldwide、GCC):2026年12月中旬に展開開始(従来は2026年11月上旬)、2027年1月下旬に完了予定(従来は2026年11月下旬)。\n• フェーズ2:Windows Hello for Business、macOS Platform SSO、Authenticatorアプリのパスキー、Authenticatorアプリのパスワードレスサインインのサポート。一般提供(Worldwide、GCC):2027年1月下旬に展開開始(従来は2027年1月上旬)、2027年3月下旬に完了予定(従来は2027年2月下旬)。\n[組織への影響]\n影響を受ける対象\n• まだ多要素認証方法を登録していないユーザー\n• 認証のオンボーディングおよび登録ポリシーを担当するIDおよびセキュリティ管理者\nプラットフォームとサービス\n• Microsoft Entra ID\n• パスキー(FIDO2)\n• Windows Hello for Business\n• macOS Platform SSO\n• Microsoft Authenticatorのパスワードレスサインイン\n何が起きるか\n• パスワードのみのユーザーは、パスキーまたはパスワードレスサインインを最初のMFA方法として登録できます。\n• パスキー(FIDO2)、Windows Hello for Business、macOS Platform SSO、Authenticatorのパスワードレスサインインを登録する前に、SMSや音声などの方法を登録する必要はなくなります。\n• 組織では登録時の手間が減り、フィッシング耐性のある認証方法の採用が増える可能性があります。\n• パスキーが有効なユーザーは、多要素認証(MFA)の強制や条件付きアクセスの認証強度によって開始される登録を含む該当の登録フローで、既定でパスキーの登録を促されます。(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "608dee6234ef434603179126fcfa9102bc4ac87bad1de91c0690c7731c08f5f4",
-      "validatedAt": "2026-12-14T10:12:16.0890757+00:00"
     }
   ],
-  "summaryGeneratedAt": "2026-12-14T10:05:31.5360132+00:00",
-  "summarySourceHash": "a9bb743e00cab780d18e184820e5cc10875e1498a4074e4f783bca19ebf0436f",
-  "sourceAgentRunId": "49260168016"
+  "summarySourceHash": "44c6e131a8511dffd69eec4a7f1ddd4ed04c538f268986b241314b8a9356c878",
+  "summaryGeneratedAt": "2026-12-17T08:40:21.5515763+00:00",
+  "sourceAgentRunId": "50011793410"
 }
