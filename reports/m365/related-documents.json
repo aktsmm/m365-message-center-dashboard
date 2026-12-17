@@ -11489,13 +11489,13 @@
             "b523b0940ec89fcfa92760f7bb29ca878b11166ecdedaba10139df905d336851"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:29.295344+00:00",
+          "checkedAt": "2026-12-17T02:31:13.947269+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/reference-company-branding-css-template",
               "title": "CSS テンプレート リファレンス ガイド",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:34.810035+00:00",
+              "checkedAt": "2026-12-15T22:07:20.746842+00:00",
               "bodySha256": "052926a0b2c3c3d7ac6f57ad656cfd950fa9b83bd5ac7b1c89e212e5d8e1275c",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -11525,14 +11525,14 @@
                 "articleExcerpt": "## Deprecation of custom CSS layout and positioning properties\r\n\r\nTo align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. These properties control where elements appear on the sign-in page and how they're layered, sized, and displayed. For example, they can move, overlap, resize, or hide page content. Retiring them keeps sign-in page layouts consistent and predictable in Microsoft Entra ID.\r\n\r\nThis change is the first step toward retiring the custom CSS feature entirely. Microsoft plans to provide advance notice, recommended migration paths, and future advanced customization options before that retirement.\r\n\r\nFor more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/reference-company-branding-css-template",
                 "bodySha256": "f5940c72d19f3e80f9748b621e19e2102edea0c4d3e77cb4cd2af31fd252acbc",
-                "reviewedAt": "2026-11-16T02:14:29.300394+00:00"
+                "reviewedAt": "2026-12-17T02:31:13.951052+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding",
               "title": "会社のブランドを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:27.809092+00:00",
+              "checkedAt": "2026-12-15T22:07:12.457160+00:00",
               "bodySha256": "8722b8603dcace7f9809aa95ddd72adf44363446be6d7f6caa56f17c2e2ed6aa",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -11562,15 +11562,15 @@
                 "articleExcerpt": "### Layout\r\n\r\n- **Visual Templates**: Customize the layout of your sign-in page using templates or a custom CSS file.\r\n\r\n    - Choose one of two **Templates**: Full-screen or partial-screen background. The full-screen background could obscure your background image, so choose the partial-screen background if your background image is important.\r\n    - The details of the **Header** and **Footer** options are set on the next two sections of the process.\r\n\r\n    ![Screenshot of the Layout tab for customizing branding.](media/how-to-customize-branding/layout-visual-templates.png)\r\n- **Custom CSS**: Upload a custom CSS file to replace the Microsoft default style of the page.\r\n\r\n    - [Download the CSS template](https://download.microsoft.com/download/7/2/7/727f287a-125d-4368-a673-a785907ac5ab/custom-styles-template-013023.css).\r\n    - View the [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n    Important\r\n\r\n    Tenants created after January 5, 2026, don't have custom CSS available for company branding in Microsoft Entra ID. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS.\r\n\r\n    To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* (such as `position`, `margin`, `transform`, and `overflow`). Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. If your custom CSS uses these properties, remove them from your configuration. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding",
                 "bodySha256": "f335030a464ec5517b26e3a166eac3498a963d2ab57996aa81ca735e8b4937e3",
-                "reviewedAt": "2026-11-16T02:14:29.303699+00:00"
+                "reviewedAt": "2026-12-17T02:31:13.953577+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding-themes-apps",
               "title": "ブランド化テーマを使用してアプリケーションのサインイン エクスペリエンスをカスタマイズする",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:31.193046+00:00",
-              "bodySha256": "a1659ebe643763fe5e105c9d80fcea82ceeb45e4396cdbd313d8875a37d14799",
+              "checkedAt": "2026-12-15T22:07:16.774685+00:00",
+              "bodySha256": "13e1383e841e83c484e356017a6fd416c29d20b716e0fe693f0b130953733037",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -11598,8 +11598,8 @@
                 "score": 1.0,
                 "articleExcerpt": " web browser tab.\r\n    - **Banner logo** – Displays on the sign-in page and in the user's access panel.\r\n    - **Square logo (light theme)** – Represents user accounts in your tenant.\r\n    - **Square logo (dark theme)** – If the light theme square logo displays poorly on dark backgrounds, you can upload a logo to be used in its place when dark backgrounds are used.\r\n    - **Custom CSS** – Upload your own CSS file to replace default Microsoft styling with your own styling for: color, font, text size, position of elements, and displays for different devices and screen sizes. For more information, see [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n        Important\r\n\r\n        To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS. Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n    [![Screenshot of the Create a theme page and the Styling tab settings.](media/how-to-customize-branding-themes-apps/styling-tab.png)](media/how-to-customize-branding-themes-apps/styling-tab.png#lightbox)\r\n10. Select the **Preview** button to see your styling changes.\r\n\r\n    [![Screenshot of the customized Sign in experience.](media/how-to-customize-branding-themes-apps/sign-in.png)](media/how-to-customize-branding-themes-apps/sign-in.png#lightbox)\r\n11. On the **Custom text** tab, select the **Default** lin",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding-themes-apps",
-                "bodySha256": "fdeaf6c89d04d26f070e87682d8779e18f9a8ebeb8490cc95f5b63505e500ab3",
-                "reviewedAt": "2026-11-16T02:14:29.307734+00:00"
+                "bodySha256": "a1abe96ce62b10f03a77a2a5c2bde7e15e90038d15706d2d7295a1087a7d1ac8",
+                "reviewedAt": "2026-12-17T02:31:13.956476+00:00"
               }
             }
           ],
@@ -11635,7 +11635,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:29.307742+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:13.956482+00:00"
         }
       }
     },
@@ -11907,14 +11907,14 @@
         "5d3d101f463aca96d6bd567b242073fcde03d34b9caebc021b3c0c2ef04fb615"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:14:35.179177+00:00",
+      "checkedAt": "2026-12-17T02:31:20.221049+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-          "title": "organization's profile cards の強化とカスタマイズ",
+          "title": "組織のプロファイル カードの強化とカスタマイズ",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:14:34.860723+00:00",
-          "bodySha256": "e3a6a1f36752d03a924d0c6fa784dd843869524d73cf60e179d27b3119852c41",
+          "checkedAt": "2026-12-17T02:31:19.954783+00:00",
+          "bodySha256": "b1428e5423f297271de22cba07483df4446523d1464283e9fddbc51cb8d86285",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "reviewed_candidate",
@@ -11941,8 +11941,8 @@
             "score": 1.033,
             "articleExcerpt": "### Optional properties\r\n\r\nAdmins can choose to show or hide certain properties on the profile cards. They're hidden by default, but admins can configure their visibility by navigating to **Settings &gt; Org settings &gt; People settings &gt; Profile card &gt; Contact info** in the Microsoft 365 admin center.\r\n\r\nWhen enabled, these properties appear in the **Profile** tab of the profile cards in Outlook Web, Outlook for Windows, Teams, Microsoft Copilot app and People Companion app. They're visible to users viewing their own profile and when viewing the profiles of others.\r\n\r\n- Division\r\n- Role\r\n- Employee number\r\n- Employee type\r\n- Cost center\r\n- User principal name\r\n- Alias\r\n- Fax\r\n- Street address\r\n- State\r\n- Postal code\r\n\r\nAfter an admin changes the visibility of these properties, it can take up to 24 hours for changes to be reflected on profile cards.\r\n\r\nNote\r\n\r\nIf enabled, street address, state, and postal code are shown under the Business address attribute on the cards.\r\n\r\nNote\r\n\r\nHiding a property removes it from profile cards but doesn't delete the underlying data from Microsoft 365 profiles or stop the property from appearing in other Microsoft 365 experiences. To permanently delete the data, admins need to remove it from the source system.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-            "bodySha256": "d07743688065f43475d5edda3d72300dcb31a60d4505569b98355de8fdb7308e",
-            "reviewedAt": "2026-11-16T02:14:35.186921+00:00"
+            "bodySha256": "0b4df5b1795aeb5192a300d10cbe9f326da57efa2661108869cd912e3804cee7",
+            "reviewedAt": "2026-12-17T02:31:20.226850+00:00"
           }
         }
       ],
@@ -11966,21 +11966,21 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:14:35.186930+00:00",
+      "nextAttemptAt": "2027-01-16T02:31:20.226857+00:00",
       "variants": {
         "d461e69d823776799f12cf078c87b2083377029309399acb1e371a12b595ccce": {
           "sourceHashes": [
             "d461e69d823776799f12cf078c87b2083377029309399acb1e371a12b595ccce"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:36.096559+00:00",
+          "checkedAt": "2026-12-17T02:31:21.021726+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-              "title": "organization's profile cards の強化とカスタマイズ",
+              "title": "組織のプロファイル カードの強化とカスタマイズ",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:14:34.860723+00:00",
-              "bodySha256": "e3a6a1f36752d03a924d0c6fa784dd843869524d73cf60e179d27b3119852c41",
+              "checkedAt": "2026-12-17T02:31:19.954783+00:00",
+              "bodySha256": "b1428e5423f297271de22cba07483df4446523d1464283e9fddbc51cb8d86285",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12007,8 +12007,8 @@
                 "score": 1.033,
                 "articleExcerpt": "### Optional properties\r\n\r\nAdmins can choose to show or hide certain properties on the profile cards. They're hidden by default, but admins can configure their visibility by navigating to **Settings &gt; Org settings &gt; People settings &gt; Profile card &gt; Contact info** in the Microsoft 365 admin center.\r\n\r\nWhen enabled, these properties appear in the **Profile** tab of the profile cards in Outlook Web, Outlook for Windows, Teams, Microsoft Copilot app and People Companion app. They're visible to users viewing their own profile and when viewing the profiles of others.\r\n\r\n- Division\r\n- Role\r\n- Employee number\r\n- Employee type\r\n- Cost center\r\n- User principal name\r\n- Alias\r\n- Fax\r\n- Street address\r\n- State\r\n- Postal code\r\n\r\nAfter an admin changes the visibility of these properties, it can take up to 24 hours for changes to be reflected on profile cards.\r\n\r\nNote\r\n\r\nIf enabled, street address, state, and postal code are shown under the Business address attribute on the cards.\r\n\r\nNote\r\n\r\nHiding a property removes it from profile cards but doesn't delete the underlying data from Microsoft 365 profiles or stop the property from appearing in other Microsoft 365 experiences. To permanently delete the data, admins need to remove it from the source system.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-                "bodySha256": "d07743688065f43475d5edda3d72300dcb31a60d4505569b98355de8fdb7308e",
-                "reviewedAt": "2026-11-16T02:14:36.103993+00:00"
+                "bodySha256": "0b4df5b1795aeb5192a300d10cbe9f326da57efa2661108869cd912e3804cee7",
+                "reviewedAt": "2026-12-17T02:31:21.027558+00:00"
               }
             }
           ],
@@ -12032,21 +12032,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:36.104002+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:21.027565+00:00"
         },
         "8123df57ce554d01d091aa28bf4e41ca10b136f190bf77ba70ea2001597bbdee": {
           "sourceHashes": [
             "8123df57ce554d01d091aa28bf4e41ca10b136f190bf77ba70ea2001597bbdee"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:35.488046+00:00",
+          "checkedAt": "2026-12-17T02:31:20.487213+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-              "title": "organization's profile cards の強化とカスタマイズ",
+              "title": "組織のプロファイル カードの強化とカスタマイズ",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:14:34.860723+00:00",
-              "bodySha256": "e3a6a1f36752d03a924d0c6fa784dd843869524d73cf60e179d27b3119852c41",
+              "checkedAt": "2026-12-17T02:31:19.954783+00:00",
+              "bodySha256": "b1428e5423f297271de22cba07483df4446523d1464283e9fddbc51cb8d86285",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12073,8 +12073,8 @@
                 "score": 1.033,
                 "articleExcerpt": "### Optional properties\r\n\r\nAdmins can choose to show or hide certain properties on the profile cards. They're hidden by default, but admins can configure their visibility by navigating to **Settings &gt; Org settings &gt; People settings &gt; Profile card &gt; Contact info** in the Microsoft 365 admin center.\r\n\r\nWhen enabled, these properties appear in the **Profile** tab of the profile cards in Outlook Web, Outlook for Windows, Teams, Microsoft Copilot app and People Companion app. They're visible to users viewing their own profile and when viewing the profiles of others.\r\n\r\n- Division\r\n- Role\r\n- Employee number\r\n- Employee type\r\n- Cost center\r\n- User principal name\r\n- Alias\r\n- Fax\r\n- Street address\r\n- State\r\n- Postal code\r\n\r\nAfter an admin changes the visibility of these properties, it can take up to 24 hours for changes to be reflected on profile cards.\r\n\r\nNote\r\n\r\nIf enabled, street address, state, and postal code are shown under the Business address attribute on the cards.\r\n\r\nNote\r\n\r\nHiding a property removes it from profile cards but doesn't delete the underlying data from Microsoft 365 profiles or stop the property from appearing in other Microsoft 365 experiences. To permanently delete the data, admins need to remove it from the source system.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-                "bodySha256": "d07743688065f43475d5edda3d72300dcb31a60d4505569b98355de8fdb7308e",
-                "reviewedAt": "2026-11-16T02:14:35.495424+00:00"
+                "bodySha256": "0b4df5b1795aeb5192a300d10cbe9f326da57efa2661108869cd912e3804cee7",
+                "reviewedAt": "2026-12-17T02:31:20.493051+00:00"
               }
             }
           ],
@@ -12098,21 +12098,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:35.495433+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:20.493058+00:00"
         },
         "ac9918be99d408b3fa16e38b10e1006d5e6b039433bfa33f1b4b737f3b238a8b": {
           "sourceHashes": [
             "ac9918be99d408b3fa16e38b10e1006d5e6b039433bfa33f1b4b737f3b238a8b"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:35.793269+00:00",
+          "checkedAt": "2026-12-17T02:31:20.752820+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-              "title": "organization's profile cards の強化とカスタマイズ",
+              "title": "組織のプロファイル カードの強化とカスタマイズ",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:14:34.860723+00:00",
-              "bodySha256": "e3a6a1f36752d03a924d0c6fa784dd843869524d73cf60e179d27b3119852c41",
+              "checkedAt": "2026-12-17T02:31:19.954783+00:00",
+              "bodySha256": "b1428e5423f297271de22cba07483df4446523d1464283e9fddbc51cb8d86285",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12139,8 +12139,8 @@
                 "score": 1.033,
                 "articleExcerpt": "### Optional properties\r\n\r\nAdmins can choose to show or hide certain properties on the profile cards. They're hidden by default, but admins can configure their visibility by navigating to **Settings &gt; Org settings &gt; People settings &gt; Profile card &gt; Contact info** in the Microsoft 365 admin center.\r\n\r\nWhen enabled, these properties appear in the **Profile** tab of the profile cards in Outlook Web, Outlook for Windows, Teams, Microsoft Copilot app and People Companion app. They're visible to users viewing their own profile and when viewing the profiles of others.\r\n\r\n- Division\r\n- Role\r\n- Employee number\r\n- Employee type\r\n- Cost center\r\n- User principal name\r\n- Alias\r\n- Fax\r\n- Street address\r\n- State\r\n- Postal code\r\n\r\nAfter an admin changes the visibility of these properties, it can take up to 24 hours for changes to be reflected on profile cards.\r\n\r\nNote\r\n\r\nIf enabled, street address, state, and postal code are shown under the Business address attribute on the cards.\r\n\r\nNote\r\n\r\nHiding a property removes it from profile cards but doesn't delete the underlying data from Microsoft 365 profiles or stop the property from appearing in other Microsoft 365 experiences. To permanently delete the data, admins need to remove it from the source system.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-                "bodySha256": "d07743688065f43475d5edda3d72300dcb31a60d4505569b98355de8fdb7308e",
-                "reviewedAt": "2026-11-16T02:14:35.800757+00:00"
+                "bodySha256": "0b4df5b1795aeb5192a300d10cbe9f326da57efa2661108869cd912e3804cee7",
+                "reviewedAt": "2026-12-17T02:31:20.758908+00:00"
               }
             }
           ],
@@ -12164,21 +12164,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:35.800766+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:20.758916+00:00"
         },
         "2b5ed4a68f32b8fdc396d42c69e8b6df7d115f4333259fcc30713065f4ca670b": {
           "sourceHashes": [
             "2b5ed4a68f32b8fdc396d42c69e8b6df7d115f4333259fcc30713065f4ca670b"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:29.603479+00:00",
+          "checkedAt": "2026-12-17T02:31:14.226570+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-              "title": "organization's profile cards の強化とカスタマイズ",
+              "title": "組織のプロファイル カードの強化とカスタマイズ",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:14:34.860723+00:00",
-              "bodySha256": "e3a6a1f36752d03a924d0c6fa784dd843869524d73cf60e179d27b3119852c41",
+              "checkedAt": "2026-12-17T02:31:19.954783+00:00",
+              "bodySha256": "b1428e5423f297271de22cba07483df4446523d1464283e9fddbc51cb8d86285",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12205,8 +12205,8 @@
                 "score": 1.033,
                 "articleExcerpt": "### Optional properties\r\n\r\nAdmins can choose to show or hide certain properties on the profile cards. They're hidden by default, but admins can configure their visibility by navigating to **Settings &gt; Org settings &gt; People settings &gt; Profile card &gt; Contact info** in the Microsoft 365 admin center.\r\n\r\nWhen enabled, these properties appear in the **Profile** tab of the profile cards in Outlook Web, Outlook for Windows, Teams, Microsoft Copilot app and People Companion app. They're visible to users viewing their own profile and when viewing the profiles of others.\r\n\r\n- Division\r\n- Role\r\n- Employee number\r\n- Employee type\r\n- Cost center\r\n- User principal name\r\n- Alias\r\n- Fax\r\n- Street address\r\n- State\r\n- Postal code\r\n\r\nAfter an admin changes the visibility of these properties, it can take up to 24 hours for changes to be reflected on profile cards.\r\n\r\nNote\r\n\r\nIf enabled, street address, state, and postal code are shown under the Business address attribute on the cards.\r\n\r\nNote\r\n\r\nHiding a property removes it from profile cards but doesn't delete the underlying data from Microsoft 365 profiles or stop the property from appearing in other Microsoft 365 experiences. To permanently delete the data, admins need to remove it from the source system.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/customize-profile-cards?view=o365-worldwide",
-                "bodySha256": "d07743688065f43475d5edda3d72300dcb31a60d4505569b98355de8fdb7308e",
-                "reviewedAt": "2026-11-16T02:14:34.860772+00:00"
+                "bodySha256": "0b4df5b1795aeb5192a300d10cbe9f326da57efa2661108869cd912e3804cee7",
+                "reviewedAt": "2026-12-17T02:31:19.954819+00:00"
               }
             }
           ],
@@ -12230,7 +12230,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:34.860779+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:19.954824+00:00"
         }
       }
     },
@@ -12239,13 +12239,13 @@
         "1f6aa62850509b991b8a82c5d9601241e5e5d6e6857e462263601ced0631cd5b"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:14:36.390346+00:00",
+      "checkedAt": "2026-12-17T02:31:21.289436+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-authentication-passkeys-fido2",
           "title": "Microsoft Entra IDでFIDO2パスキーを有効にする方法",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:14:39.128491+00:00",
+          "checkedAt": "2026-12-17T02:31:24.915775+00:00",
           "bodySha256": "67fab985b37935e8b915fe09ea3089ee73012e634870abca4fa1fcaf54b4da6b",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -12268,15 +12268,15 @@
             "score": 1.2,
             "articleExcerpt": "### Passkey (FIDO2) Authenticator Attestation GUID (AAGUID)\r\n\r\nThe FIDO2 specification requires each passkey vendor to provide an Authenticator Attestation GUID (AAGUID) during registration. An AAGUID is a 128-bit identifier indicating the key type, such as the make and model. Passkey (FIDO2) providers on desktop and mobile devices are also expected to provide an AAGUID during registration.\r\n\r\nNote\r\n\r\nThe vendor must ensure that the AAGUID is identical across all substantially identical security keys or passkey (FIDO2) providers made by that vendor, and different (with high probability) from the AAGUIDs of all other types of security keys or passkey (FIDO2) providers. To ensure this, the AAGUID for a given security key model or passkey (FIDO2) provider should be randomly generated. For more information, see [Web Authentication: An API for accessing Public Key Credentials - Level 2 (w3.org)](https://w3c.github.io/webauthn/).\r\n\r\nYou can work with your passkey vendor to determine the AAGUID of the passkey (FIDO2), or see [FIDO2 security keys eligible for attestation with Microsoft Entra ID](concept-fido2-hardware-vendor#fido2-security-keys-eligible-for-attestation-with-microsoft-entra-id). If the passkey (FIDO2) is already registered, you can find the AAGUID by viewing the authentication method details of the passkey (FIDO2) for the user.\r\n\r\n![Screenshot of how to view the AAGUID for a passkey.](media/how-to-enable-passkey-fido2/security-key-aaguid-details.png)\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2",
-            "bodySha256": "905d8080b3527f2b5b77471bed8047b15c3f85ffc4ded47b5544219316516d69",
-            "reviewedAt": "2026-11-16T02:14:39.128608+00:00"
+            "bodySha256": "a1008448bf1cf0bdc7186a19d9a8395fb4f903090d4bd2b6404e7706a332fafb",
+            "reviewedAt": "2026-12-17T02:31:24.915895+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-entra-passkey-windows",
           "title": "WindowsにMicrosoft Entraパスキーを登録する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:33:47.696269+00:00",
+          "checkedAt": "2026-12-02T12:39:07.400515+00:00",
           "bodySha256": "9f8d4001823adb1c06be14bd466477016ce9e1b9c22efa74bdd7426ab81dde3a",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -12300,15 +12300,15 @@
             "articleExcerpt": "## Register a passkey on Windows\r\n\r\nTo register a passkey on your Windows device, follow these steps:\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n\r\n    ![Screenshot of the dialog where to save your passkey (FIDO2) in My Security info.](media/how-to-register-passkey-with-security-key/choose-where-store-passkey.png)\r\n\r\nAfter verification, Windows creates the passkey and stores it in the local Windows Hello container. You can now use this passkey to sign in to Microsoft Entra ID.\r\n\r\nNote\r\n\r\nIf a Windows Hello for Business credential already exists for the same account, passkey registration might fail. For more information, see [Microsoft Entra passkey on Windows](how-to-authentication-entra-passkeys-on-windows#faq).",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-entra-passkey-windows",
             "bodySha256": "3e1e98c3215f22b01482149967c64c579b79ce3734941725d479bc5c7dda35d7",
-            "reviewedAt": "2026-11-16T02:14:39.129403+00:00"
+            "reviewedAt": "2026-12-17T02:31:24.916492+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-mfa-registration-campaign",
           "title": "登録キャンペーンを実行してパスキーまたはMicrosoft Authenticatorを設定する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-12T03:04:20.089787+00:00",
-          "bodySha256": "2b30c526296fa2c74adfafeac49c5c9f104823a7d4cbfcdd5c29b24e169d8ea8",
+          "checkedAt": "2026-12-12T17:16:53.729838+00:00",
+          "bodySha256": "9a0d4349ad05a7c9469966b5649983a0cde37792879dd1a64fe83d52ade3c0e6",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -12328,10 +12328,10 @@
             "coverage": 1.0,
             "platforms": [],
             "score": 1.2,
-            "articleExcerpt": "## Enable the registration campaign policy by using the Microsoft Entra admin center\r\n\r\nTo enable a registration campaign in the Microsoft Entra admin center, follow these steps:\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Registration campaign**, and select **Edit**.\r\n3. For **State**:\r\n\r\n    - Select **Enabled** to enable and configure the registration campaign. When the state is set to **Enabled**, you can configure the target authentication method, snooze duration, limited number of snoozes, and included or excluded targets.\r\n    - Select **Microsoft managed** to enable the registration campaign with Microsoft-recommended defaults. When **Microsoft managed** is selected, the target authentication method, snooze duration, and limited number of snoozes are set automatically and can't be configured. You can still configure included or excluded targets. For more information, see [Protecting authentication methods in Microsoft Entra ID](concept-authentication-default-enablement).\r\n4. For **Authentication method**, select the method to target:\r\n\r\n    - **Microsoft Authenticator**: Nudges users to set up Authenticator.\r\n    - **Passkey**: Nudges users to register a passkey that meets the requirements of at least one passkey profile configuration they're scoped to.\r\n5. Select the users or groups to include in or exclude from the registration campaign, and then select **Save**.\r\n\r\n    [![Screenshot that shows the Registration campaign page in the Microsoft Entra admin center showing an enabled passkey campaign with authentication method, snooze settings, and include/exclude targets.](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png)](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png#lightbox)\r\n\r\n",
+            "articleExcerpt": "## Enable the registration campaign policy by using the Microsoft Entra admin center\r\n\r\nTo enable a registration campaign in the Microsoft Entra admin center, follow these steps:\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Registration campaign**, and select **Edit**.\r\n3. For **State**:\r\n\r\n    - Select **Enabled** to enable and configure the registration campaign. When the state is set to **Enabled**, you can configure the target authentication method, snooze duration, limited number of snoozes, and included or excluded targets.\r\n    - Select **Microsoft managed** to enable the registration campaign with Microsoft-recommended defaults. When **Microsoft managed** is selected, the target authentication method, snooze duration, and limited number of snoozes are set automatically and can't be configured. You can still configure included or excluded targets. For more information, see [Protecting authentication methods in Microsoft Entra ID](concept-authentication-default-enablement).\r\n4. For **Authentication method**, select the method to target:\r\n\r\n    - **Microsoft Authenticator**: Nudges users to set up Authenticator.\r\n    - **Passkey**: Nudges users to register passkeys until every passkey profile they're scoped into is satisfied.\r\n5. Select the users or groups to include in or exclude from the registration campaign, and then select **Save**.\r\n\r\n    [![Screenshot that shows the Registration campaign page in the Microsoft Entra admin center showing an enabled passkey campaign with authentication method, snooze settings, and include/exclude targets.](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png)](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png#lightbox)\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign",
-            "bodySha256": "77d8ac07c887c1da73eecaf8a2328cf034b613fcea2f56dd5aa54528b8dfba11",
-            "reviewedAt": "2026-11-16T02:14:39.136098+00:00"
+            "bodySha256": "119566c5a29b0bc6ef33406a67f755250ddb2063ec49ef66d36d47c4b37881d7",
+            "reviewedAt": "2026-12-17T02:31:24.921937+00:00"
           }
         }
       ],
@@ -12367,20 +12367,20 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:14:39.136107+00:00",
+      "nextAttemptAt": "2027-01-16T02:31:24.921943+00:00",
       "variants": {
         "7833c656af3fb02bc048de24434b229db85d61bd9c4c2278f8172b8ce59b0b1d": {
           "sourceHashes": [
             "7833c656af3fb02bc048de24434b229db85d61bd9c4c2278f8172b8ce59b0b1d"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:39.459861+00:00",
+          "checkedAt": "2026-12-17T02:31:25.188102+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-authentication-passkeys-fido2",
               "title": "Microsoft Entra IDでFIDO2パスキーを有効にする方法",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:14:39.128491+00:00",
+              "checkedAt": "2026-12-17T02:31:24.915775+00:00",
               "bodySha256": "67fab985b37935e8b915fe09ea3089ee73012e634870abca4fa1fcaf54b4da6b",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -12403,15 +12403,15 @@
                 "score": 1.2,
                 "articleExcerpt": "### Passkey (FIDO2) Authenticator Attestation GUID (AAGUID)\r\n\r\nThe FIDO2 specification requires each passkey vendor to provide an Authenticator Attestation GUID (AAGUID) during registration. An AAGUID is a 128-bit identifier indicating the key type, such as the make and model. Passkey (FIDO2) providers on desktop and mobile devices are also expected to provide an AAGUID during registration.\r\n\r\nNote\r\n\r\nThe vendor must ensure that the AAGUID is identical across all substantially identical security keys or passkey (FIDO2) providers made by that vendor, and different (with high probability) from the AAGUIDs of all other types of security keys or passkey (FIDO2) providers. To ensure this, the AAGUID for a given security key model or passkey (FIDO2) provider should be randomly generated. For more information, see [Web Authentication: An API for accessing Public Key Credentials - Level 2 (w3.org)](https://w3c.github.io/webauthn/).\r\n\r\nYou can work with your passkey vendor to determine the AAGUID of the passkey (FIDO2), or see [FIDO2 security keys eligible for attestation with Microsoft Entra ID](concept-fido2-hardware-vendor#fido2-security-keys-eligible-for-attestation-with-microsoft-entra-id). If the passkey (FIDO2) is already registered, you can find the AAGUID by viewing the authentication method details of the passkey (FIDO2) for the user.\r\n\r\n![Screenshot of how to view the AAGUID for a passkey.](media/how-to-enable-passkey-fido2/security-key-aaguid-details.png)\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-authentication-passkeys-fido2",
-                "bodySha256": "905d8080b3527f2b5b77471bed8047b15c3f85ffc4ded47b5544219316516d69",
-                "reviewedAt": "2026-11-16T02:14:39.466357+00:00"
+                "bodySha256": "a1008448bf1cf0bdc7186a19d9a8395fb4f903090d4bd2b6404e7706a332fafb",
+                "reviewedAt": "2026-12-17T02:31:25.192939+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-entra-passkey-windows",
               "title": "WindowsにMicrosoft Entraパスキーを登録する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-02T01:33:47.696269+00:00",
+              "checkedAt": "2026-12-02T12:39:07.400515+00:00",
               "bodySha256": "9f8d4001823adb1c06be14bd466477016ce9e1b9c22efa74bdd7426ab81dde3a",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -12435,15 +12435,15 @@
                 "articleExcerpt": "## Register a passkey on Windows\r\n\r\nTo register a passkey on your Windows device, follow these steps:\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n\r\n    ![Screenshot of the dialog where to save your passkey (FIDO2) in My Security info.](media/how-to-register-passkey-with-security-key/choose-where-store-passkey.png)\r\n\r\nAfter verification, Windows creates the passkey and stores it in the local Windows Hello container. You can now use this passkey to sign in to Microsoft Entra ID.\r\n\r\nNote\r\n\r\nIf a Windows Hello for Business credential already exists for the same account, passkey registration might fail. For more information, see [Microsoft Entra passkey on Windows](how-to-authentication-entra-passkeys-on-windows#faq).",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-entra-passkey-windows",
                 "bodySha256": "3e1e98c3215f22b01482149967c64c579b79ce3734941725d479bc5c7dda35d7",
-                "reviewedAt": "2026-11-16T02:14:39.467044+00:00"
+                "reviewedAt": "2026-12-17T02:31:25.193435+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-mfa-registration-campaign",
               "title": "登録キャンペーンを実行してパスキーまたはMicrosoft Authenticatorを設定する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-12T03:04:20.089787+00:00",
-              "bodySha256": "2b30c526296fa2c74adfafeac49c5c9f104823a7d4cbfcdd5c29b24e169d8ea8",
+              "checkedAt": "2026-12-12T17:16:53.729838+00:00",
+              "bodySha256": "9a0d4349ad05a7c9469966b5649983a0cde37792879dd1a64fe83d52ade3c0e6",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -12463,10 +12463,10 @@
                 "coverage": 1.0,
                 "platforms": [],
                 "score": 1.2,
-                "articleExcerpt": "## Enable the registration campaign policy by using the Microsoft Entra admin center\r\n\r\nTo enable a registration campaign in the Microsoft Entra admin center, follow these steps:\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Registration campaign**, and select **Edit**.\r\n3. For **State**:\r\n\r\n    - Select **Enabled** to enable and configure the registration campaign. When the state is set to **Enabled**, you can configure the target authentication method, snooze duration, limited number of snoozes, and included or excluded targets.\r\n    - Select **Microsoft managed** to enable the registration campaign with Microsoft-recommended defaults. When **Microsoft managed** is selected, the target authentication method, snooze duration, and limited number of snoozes are set automatically and can't be configured. You can still configure included or excluded targets. For more information, see [Protecting authentication methods in Microsoft Entra ID](concept-authentication-default-enablement).\r\n4. For **Authentication method**, select the method to target:\r\n\r\n    - **Microsoft Authenticator**: Nudges users to set up Authenticator.\r\n    - **Passkey**: Nudges users to register a passkey that meets the requirements of at least one passkey profile configuration they're scoped to.\r\n5. Select the users or groups to include in or exclude from the registration campaign, and then select **Save**.\r\n\r\n    [![Screenshot that shows the Registration campaign page in the Microsoft Entra admin center showing an enabled passkey campaign with authentication method, snooze settings, and include/exclude targets.](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png)](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png#lightbox)\r\n\r\n",
+                "articleExcerpt": "## Enable the registration campaign policy by using the Microsoft Entra admin center\r\n\r\nTo enable a registration campaign in the Microsoft Entra admin center, follow these steps:\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Registration campaign**, and select **Edit**.\r\n3. For **State**:\r\n\r\n    - Select **Enabled** to enable and configure the registration campaign. When the state is set to **Enabled**, you can configure the target authentication method, snooze duration, limited number of snoozes, and included or excluded targets.\r\n    - Select **Microsoft managed** to enable the registration campaign with Microsoft-recommended defaults. When **Microsoft managed** is selected, the target authentication method, snooze duration, and limited number of snoozes are set automatically and can't be configured. You can still configure included or excluded targets. For more information, see [Protecting authentication methods in Microsoft Entra ID](concept-authentication-default-enablement).\r\n4. For **Authentication method**, select the method to target:\r\n\r\n    - **Microsoft Authenticator**: Nudges users to set up Authenticator.\r\n    - **Passkey**: Nudges users to register passkeys until every passkey profile they're scoped into is satisfied.\r\n5. Select the users or groups to include in or exclude from the registration campaign, and then select **Save**.\r\n\r\n    [![Screenshot that shows the Registration campaign page in the Microsoft Entra admin center showing an enabled passkey campaign with authentication method, snooze settings, and include/exclude targets.](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png)](media/how-to-mfa-registration-campaign/enabled-passkey-campaign.png#lightbox)\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign",
-                "bodySha256": "77d8ac07c887c1da73eecaf8a2328cf034b613fcea2f56dd5aa54528b8dfba11",
-                "reviewedAt": "2026-11-16T02:14:39.473545+00:00"
+                "bodySha256": "119566c5a29b0bc6ef33406a67f755250ddb2063ec49ef66d36d47c4b37881d7",
+                "reviewedAt": "2026-12-17T02:31:25.198764+00:00"
               }
             }
           ],
@@ -12502,7 +12502,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:39.473552+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:25.198771+00:00"
         }
       }
     },
@@ -12576,14 +12576,14 @@
             "6c5bbd9ad5300918759d7120a4fc9f18a03fb3846c519a319ae186c943f99cf2"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:40.082264+00:00",
+          "checkedAt": "2026-12-17T02:31:25.736711+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
               "title": "Copilot の新しいタブ ページを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:08.685561+00:00",
-              "bodySha256": "106da45424c40b14c0bd6f4137055445db1cf6a2dd6c22014cb901eb91f615fb",
+              "checkedAt": "2026-12-16T13:42:28.925501+00:00",
+              "bodySha256": "c7247f75cc249980d8a3383cee747074b1b62f3826983c67062e9d6dc70fb56e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12606,8 +12606,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Configure the Copilot new tab page\r\n\r\n![image1.](media/microsoft-edge-configure-the-copilot-new-tab-page/img11.png)\r\n\r\nThe Copilot new tab page introduces a refreshed start surface that transforms the browser into a productivity-focused workspace. The experience unifies Microsoft 365 Copilot chat, web search, and work content into a single-entry point. The Copilot side rail provides convenient access to chat, agents and skills, tasks, and Cowork. Through proactive work cards and suggested prompts, the new tab page surfaces important organizational content, such as files and calendar events, to help users prioritize and initiate tasks more efficiently while maintaining enterprise-grade security and compliance standards.\r\n\r\nImportant\r\n\r\nStarting Microsoft Edge version 153, Discover feed and feed toggle functionality will be limited. We will continue to update and expand functionality as the Copilot new tab page evolves.\r\n\r\nImportant\r\n\r\nIn Microsoft Edge version 148, some users may not see the Work feed, Discover feed, or feed toggle on the Copilot new tab page if their tenant or user locale is outside supported language markets. Feed experiences depend on supported language and market availability.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
-                "bodySha256": "0fedb36b46ace9321be032a6ddcc52688f7da9cea3d1f769be3efd2f8ab48cb5",
-                "reviewedAt": "2026-11-16T02:14:40.088499+00:00"
+                "bodySha256": "61f929542f4e254c9f350091df70e78da6eaab4fe5c4fae1ab3ba91956108593",
+                "reviewedAt": "2026-12-17T02:31:25.741395+00:00"
               }
             }
           ],
@@ -12631,21 +12631,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:40.088509+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:25.741402+00:00"
         },
         "c8d34821241ca1129db83b2a97be716dfb09054b6bb77c9ed3627469498c6cb4": {
           "sourceHashes": [
             "c8d34821241ca1129db83b2a97be716dfb09054b6bb77c9ed3627469498c6cb4"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:41.116193+00:00",
+          "checkedAt": "2026-12-17T02:31:26.279556+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
               "title": "Copilot の新しいタブ ページを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:08.685561+00:00",
-              "bodySha256": "106da45424c40b14c0bd6f4137055445db1cf6a2dd6c22014cb901eb91f615fb",
+              "checkedAt": "2026-12-16T13:42:28.925501+00:00",
+              "bodySha256": "c7247f75cc249980d8a3383cee747074b1b62f3826983c67062e9d6dc70fb56e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12668,8 +12668,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Configure the Copilot new tab page\r\n\r\n![image1.](media/microsoft-edge-configure-the-copilot-new-tab-page/img11.png)\r\n\r\nThe Copilot new tab page introduces a refreshed start surface that transforms the browser into a productivity-focused workspace. The experience unifies Microsoft 365 Copilot chat, web search, and work content into a single-entry point. The Copilot side rail provides convenient access to chat, agents and skills, tasks, and Cowork. Through proactive work cards and suggested prompts, the new tab page surfaces important organizational content, such as files and calendar events, to help users prioritize and initiate tasks more efficiently while maintaining enterprise-grade security and compliance standards.\r\n\r\nImportant\r\n\r\nStarting Microsoft Edge version 153, Discover feed and feed toggle functionality will be limited. We will continue to update and expand functionality as the Copilot new tab page evolves.\r\n\r\nImportant\r\n\r\nIn Microsoft Edge version 148, some users may not see the Work feed, Discover feed, or feed toggle on the Copilot new tab page if their tenant or user locale is outside supported language markets. Feed experiences depend on supported language and market availability.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
-                "bodySha256": "0fedb36b46ace9321be032a6ddcc52688f7da9cea3d1f769be3efd2f8ab48cb5",
-                "reviewedAt": "2026-11-16T02:14:41.122316+00:00"
+                "bodySha256": "61f929542f4e254c9f350091df70e78da6eaab4fe5c4fae1ab3ba91956108593",
+                "reviewedAt": "2026-12-17T02:31:26.284272+00:00"
               }
             }
           ],
@@ -12693,21 +12693,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:41.122324+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:26.284280+00:00"
         },
         "83b671be8ba44a6118bc7590980195d2b6114525e600b625ea244d6af7df6f09": {
           "sourceHashes": [
             "83b671be8ba44a6118bc7590980195d2b6114525e600b625ea244d6af7df6f09"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:40.389786+00:00",
+          "checkedAt": "2026-12-17T02:31:26.007834+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
               "title": "Copilot の新しいタブ ページを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:08.685561+00:00",
-              "bodySha256": "106da45424c40b14c0bd6f4137055445db1cf6a2dd6c22014cb901eb91f615fb",
+              "checkedAt": "2026-12-16T13:42:28.925501+00:00",
+              "bodySha256": "c7247f75cc249980d8a3383cee747074b1b62f3826983c67062e9d6dc70fb56e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12730,8 +12730,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Configure the Copilot new tab page\r\n\r\n![image1.](media/microsoft-edge-configure-the-copilot-new-tab-page/img11.png)\r\n\r\nThe Copilot new tab page introduces a refreshed start surface that transforms the browser into a productivity-focused workspace. The experience unifies Microsoft 365 Copilot chat, web search, and work content into a single-entry point. The Copilot side rail provides convenient access to chat, agents and skills, tasks, and Cowork. Through proactive work cards and suggested prompts, the new tab page surfaces important organizational content, such as files and calendar events, to help users prioritize and initiate tasks more efficiently while maintaining enterprise-grade security and compliance standards.\r\n\r\nImportant\r\n\r\nStarting Microsoft Edge version 153, Discover feed and feed toggle functionality will be limited. We will continue to update and expand functionality as the Copilot new tab page evolves.\r\n\r\nImportant\r\n\r\nIn Microsoft Edge version 148, some users may not see the Work feed, Discover feed, or feed toggle on the Copilot new tab page if their tenant or user locale is outside supported language markets. Feed experiences depend on supported language and market availability.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
-                "bodySha256": "0fedb36b46ace9321be032a6ddcc52688f7da9cea3d1f769be3efd2f8ab48cb5",
-                "reviewedAt": "2026-11-16T02:14:40.395976+00:00"
+                "bodySha256": "61f929542f4e254c9f350091df70e78da6eaab4fe5c4fae1ab3ba91956108593",
+                "reviewedAt": "2026-12-17T02:31:26.012526+00:00"
               }
             }
           ],
@@ -12755,21 +12755,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:40.395986+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:26.012533+00:00"
         },
         "283308d0d322c57fbdc499e6e209b4a559d5e2cf3ba828969cbadfdc21a8705a": {
           "sourceHashes": [
             "283308d0d322c57fbdc499e6e209b4a559d5e2cf3ba828969cbadfdc21a8705a"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:39.773964+00:00",
+          "checkedAt": "2026-12-17T02:31:25.464845+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
               "title": "Copilot の新しいタブ ページを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:08.685561+00:00",
-              "bodySha256": "106da45424c40b14c0bd6f4137055445db1cf6a2dd6c22014cb901eb91f615fb",
+              "checkedAt": "2026-12-16T13:42:28.925501+00:00",
+              "bodySha256": "c7247f75cc249980d8a3383cee747074b1b62f3826983c67062e9d6dc70fb56e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12792,8 +12792,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Configure the Copilot new tab page\r\n\r\n![image1.](media/microsoft-edge-configure-the-copilot-new-tab-page/img11.png)\r\n\r\nThe Copilot new tab page introduces a refreshed start surface that transforms the browser into a productivity-focused workspace. The experience unifies Microsoft 365 Copilot chat, web search, and work content into a single-entry point. The Copilot side rail provides convenient access to chat, agents and skills, tasks, and Cowork. Through proactive work cards and suggested prompts, the new tab page surfaces important organizational content, such as files and calendar events, to help users prioritize and initiate tasks more efficiently while maintaining enterprise-grade security and compliance standards.\r\n\r\nImportant\r\n\r\nStarting Microsoft Edge version 153, Discover feed and feed toggle functionality will be limited. We will continue to update and expand functionality as the Copilot new tab page evolves.\r\n\r\nImportant\r\n\r\nIn Microsoft Edge version 148, some users may not see the Work feed, Discover feed, or feed toggle on the Copilot new tab page if their tenant or user locale is outside supported language markets. Feed experiences depend on supported language and market availability.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
-                "bodySha256": "0fedb36b46ace9321be032a6ddcc52688f7da9cea3d1f769be3efd2f8ab48cb5",
-                "reviewedAt": "2026-11-16T02:14:39.780350+00:00"
+                "bodySha256": "61f929542f4e254c9f350091df70e78da6eaab4fe5c4fae1ab3ba91956108593",
+                "reviewedAt": "2026-12-17T02:31:25.469550+00:00"
               }
             }
           ],
@@ -12817,21 +12817,21 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:39.780360+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:25.469557+00:00"
         },
         "d142ab1f6998645df75d38c0a2ac901fb15ab64d8217dc88a7c8209c49a34804": {
           "sourceHashes": [
             "d142ab1f6998645df75d38c0a2ac901fb15ab64d8217dc88a7c8209c49a34804"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:41.411508+00:00",
+          "checkedAt": "2026-12-17T02:31:26.551091+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
               "title": "Copilot の新しいタブ ページを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:08.685561+00:00",
-              "bodySha256": "106da45424c40b14c0bd6f4137055445db1cf6a2dd6c22014cb901eb91f615fb",
+              "checkedAt": "2026-12-16T13:42:28.925501+00:00",
+              "bodySha256": "c7247f75cc249980d8a3383cee747074b1b62f3826983c67062e9d6dc70fb56e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -12854,8 +12854,8 @@
                 "score": 0.95,
                 "articleExcerpt": "# Configure the Copilot new tab page\r\n\r\n![image1.](media/microsoft-edge-configure-the-copilot-new-tab-page/img11.png)\r\n\r\nThe Copilot new tab page introduces a refreshed start surface that transforms the browser into a productivity-focused workspace. The experience unifies Microsoft 365 Copilot chat, web search, and work content into a single-entry point. The Copilot side rail provides convenient access to chat, agents and skills, tasks, and Cowork. Through proactive work cards and suggested prompts, the new tab page surfaces important organizational content, such as files and calendar events, to help users prioritize and initiate tasks more efficiently while maintaining enterprise-grade security and compliance standards.\r\n\r\nImportant\r\n\r\nStarting Microsoft Edge version 153, Discover feed and feed toggle functionality will be limited. We will continue to update and expand functionality as the Copilot new tab page evolves.\r\n\r\nImportant\r\n\r\nIn Microsoft Edge version 148, some users may not see the Work feed, Discover feed, or feed toggle on the Copilot new tab page if their tenant or user locale is outside supported language markets. Feed experiences depend on supported language and market availability.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-management-configure-the-copilot-new-tab-page",
-                "bodySha256": "0fedb36b46ace9321be032a6ddcc52688f7da9cea3d1f769be3efd2f8ab48cb5",
-                "reviewedAt": "2026-11-16T02:14:41.417812+00:00"
+                "bodySha256": "61f929542f4e254c9f350091df70e78da6eaab4fe5c4fae1ab3ba91956108593",
+                "reviewedAt": "2026-12-17T02:31:26.556422+00:00"
               }
             }
           ],
@@ -12879,7 +12879,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:41.417822+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:26.556432+00:00"
         }
       }
     },
@@ -13197,14 +13197,14 @@
         "eb6d4d3940bc691584a8cafc8bd7c6ddb77b91028c9192942022cf99b2622052"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:14:41.729981+00:00",
+      "checkedAt": "2026-12-17T02:31:26.822649+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/manage/scheduled-prompts",
           "title": "Microsoft Copilot のスケジュールされたプロンプトを管理する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:14:47.849916+00:00",
-          "bodySha256": "a10b1f8e1cb0a962104e6567ba8b7098876581e149ea19065790585fb9748c56",
+          "checkedAt": "2026-12-17T02:31:34.213622+00:00",
+          "bodySha256": "9b255ed11c6e7c28e41273889f57b12c6345599b7cbe61c2f30bdcb83556dd2f",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "reviewed_candidate",
@@ -13224,17 +13224,17 @@
             "coverage": 1.0,
             "platforms": [],
             "score": 1.2,
-            "articleExcerpt": "## Before you begin\r\n\r\nTo manage scheduled prompts, you need the Microsoft Copilot license in the Copilot subscription. Scheduled tasks are not a connected experience and are not controlled by the **Allow the use of connected experiences in Office** policy setting. Scheduled task data is processed and stored within the Microsoft 365 compliance boundary.\r\n\r\nUntil legacy scheduled prompts are retired on December 31, 2026, legacy scheduled prompts remain subject to connected experiences settings detailed below:\r\n\r\n- Scheduled prompts will move from Optional Connected Experiences to Connected Experiences effective August 2026.\r\n- Connected experiences are enabled by default, but some organizations disable them.\r\n- To confirm, review your cloud policy settings for the following setting: **Allow the use of connected experiences in Office**. For more information, see [Cloud Policy service for Microsoft 365](/en-us/microsoft-365-apps/admin-center/overview-cloud-policy).\r\n- This change doesn't affect how users create, edit, or use scheduled prompts. Existing scheduled prompts continue to run as expected.\r\n\r\n",
+            "articleExcerpt": "## Before you begin\r\n\r\nTo manage scheduled prompts, you need the Microsoft Copilot license in the Copilot subscription. Scheduled tasks are not a connected experience and are not controlled by the **Allow the use of connected experiences in Office** policy setting. Scheduled task data is processed and stored within the Microsoft 365 compliance boundary.\r\n\r\nUntil legacy scheduled prompts are retired on January 25, 2027, legacy scheduled prompts remain subject to connected experiences settings detailed below:\r\n\r\n- Scheduled prompts will move from Optional Connected Experiences to Connected Experiences effective August 2026.\r\n- Connected experiences are enabled by default, but some organizations disable them.\r\n- To confirm, review your cloud policy settings for the following setting: **Allow the use of connected experiences in Office**. For more information, see [Cloud Policy service for Microsoft 365](/en-us/microsoft-365-apps/admin-center/overview-cloud-policy).\r\n- This change doesn't affect how users create, edit, or use scheduled prompts. Existing scheduled prompts continue to run as expected.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/scheduled-prompts",
-            "bodySha256": "0176a2d685cf59f6f1765c24ca20865cd84404a17ecaf40e693bad9b720f586b",
-            "reviewedAt": "2026-11-16T02:14:47.849969+00:00"
+            "bodySha256": "2ee9362068de974af342fb4acd8513fb0f8e5e2b01395877e1795181b3bc96a1",
+            "reviewedAt": "2026-12-17T02:31:34.213668+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/privacy/connected-experiences",
           "title": "Officeでの接続環境",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:14:53.679127+00:00",
+          "checkedAt": "2026-12-17T02:31:41.384463+00:00",
           "bodySha256": "1d2d081ced285867f22923c28a0f33c96c76ad6c834133f03b43ab20014573e2",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -13258,7 +13258,7 @@
             "articleExcerpt": "5e2aacd)*(for users)*[Safe Documents in Microsoft 365 A5 or E5 Security](/en-us/microsoft-365/security/office-365-security/safe-documents-in-e5-plus-security-about)*(for admins)* |\r\n| Safe Links | [Advanced Outlook.com security for Microsoft 365 subscribers](https://support.microsoft.com/office/882d2243-eab9-4545-a58a-b36fee4a46e2)*(for users)*[Safe Links in Microsoft Defender for Office 365](/en-us/microsoft-365/security/office-365-security/safe-links-about)*(for admins)* |\r\n| Scheduled prompts ^[11]^ | [Schedule Copilot prompts](https://support.microsoft.com/topic/29dfd5fb-211a-4515-88a6-730b8074e489)*(for users)*[Manage scheduled prompts for Microsoft Copilot](/en-us/microsoft-365/copilot/scheduled-prompts)*(for admins)* |\r\n| Sensitivity labels ^[12]^ | [Apply sensitivity labels to your files and email in Office](https://support.microsoft.com/office/2f96e7cd-d5a4-403b-8bd7-4cc636bae0f9) |\r\n| Share | [Share your Excel workbook with others](https://support.microsoft.com/office/8d8a52bb-03c3-4933-ab6c-330aabf1e589)[Share a presentation (PowerPoint)](https://support.microsoft.com/office/fdcad9ad-4f13-4f5b-9910-12b4108a4c86)[Share a document (Word)](https://support.microsoft.com/office/d39f3cd8-0aa0-412f-9a35-1abba926d354) |\r\n| Shared with me | [See files others have shared with you](https://support.microsoft.com/office/e0476dc7-bf2f-4203-b9ad-c809578b03e7) |\r\n| SharePoint site mailbox | [Show or hide a site mailbox in Outlook](https://support.microsoft.com/office/a9c4b8c7-a1a9-43c0-bd05-7513ca092863#__toc341877075) |\r\n| Timeline import and export | [Import and export timeline data between Visio and Project](https://support.microsoft.com/office/bc09becb-8c77-49b1-8e47-af3cf8cb7242) |\r\n| Version history | [View previous versions of Office files](https://support.microsoft.com/office/5c1e076f-a9c9-41b8-8ace-f77b9642e2c2) |\r\n| While you were away | [Get notified when members of your team update your shared file](https://support.microsoft.com/office/9cc94893-02d5-4d96-9b3f-8b9414d5047a) |\r\n\r\nNote\r\n\r\n^[11]^ When users are signed in with a work or school account, these connected experiences are optional connected experiences and are provided under the terms of the [Micro",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/privacy/connected-experiences",
             "bodySha256": "0d7da171b3ddcc62901a20e5cbcdf12fdc7f5b78ad5f6029b8f58f002d9fd66b",
-            "reviewedAt": "2026-11-16T02:14:53.679253+00:00"
+            "reviewedAt": "2026-12-17T02:31:41.384572+00:00"
           }
         }
       ],
@@ -13293,7 +13293,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:14:53.679261+00:00",
+      "nextAttemptAt": "2027-01-16T02:31:41.384579+00:00",
       "variants": {}
     },
     "MC1448374": {
@@ -13301,14 +13301,14 @@
         "f2b8febeef1879ccca4dfe33494c655ad41bf75ec80808785c6bd7d2a7b92e48"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:14:54.002979+00:00",
+      "checkedAt": "2026-12-17T02:31:41.651915+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/howto-authentication-sms-signin",
-          "title": "Microsoft Entra IDを使用して SMS ベースの認証を行うユーザーを構成して有効にする",
+          "title": "Microsoft Entra ID での認証方法 - SMS",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-15T19:56:46.637060+00:00",
-          "bodySha256": "b78dacecc3f0419e13ad0436176f69a23bb96502686ebd5a7a7a73c5be5ed73a",
+          "checkedAt": "2026-12-15T22:05:19.269097+00:00",
+          "bodySha256": "54779276bad2258e6f38d9cbb96b0e4c066b1d9ebc8e616cd981c4a02fb9bc35",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "reviewed_candidate",
@@ -13335,10 +13335,10 @@
             "coverage": 0.857,
             "platforms": [],
             "score": 1.057,
-            "articleExcerpt": "## Enable the SMS-based authentication method\r\n\r\nThere are three main steps to enable and use SMS-based authentication in your organization:\r\n\r\n- Enable the authentication method policy.\r\n- Select users or groups that can use the SMS-based authentication method.\r\n- Assign a phone number for each user account.\r\n    - This phone number can be assigned in the Microsoft Entra admin center (which is shown in this article), and in *My Staff* or *My Account*.\r\n\r\nNote\r\n\r\nTo reduce phishing and fraud risks, Microsoft will disable SMS first-factor sign-in for tenants with no SMS first-factor sign-in traffic in the last 30 days. Tenant administrators can re-enable SMS first-factor sign-in at any time by selecting the **Enable first factor sign-in** checkbox.\r\n\r\nFirst, let's enable SMS-based authentication for your Microsoft Entra tenant.\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Policies**.\r\n3. From the list of available authentication methods, select **SMS**.\r\n\r\n    ![Screenshot that shows how to select the SMS authentication method.](media/howto-authentication-sms-signin/authentication-methods-policy.png)\r\n4. Select **Enable** and select **Target users**. You can choose to enable SMS-based authentication for *All users* or groups.\r\n\r\n    Note\r\n\r\n    To configure SMS-based authentication for first-factor (that is, to allow users to sign in with this method), check the **Enable first factor sign-in** checkbox. Leaving this unchecked makes SMS-based authentication available for multifactor authentication and Self-Service Password Reset only.\r\n\r\n    ![Screenshot of SMS settings with the Enable first factor sign-in checkbox selected.](media/howto-authentication-sms-signin/enable-sms-authentication-method.png)\r\n\r\n",
+            "articleExcerpt": "## Configure the SMS authentication method policy\r\n\r\nFirst, enable the SMS authentication method and choose which users can use it. These steps make SMS available for MFA and SSPR. They don't enable SMS first-factor sign-in unless you also select **Enable first factor sign-in**.\r\n\r\nNote\r\n\r\nTo reduce phishing and fraud risks, Microsoft will disable SMS first-factor sign-in for tenants with no SMS first-factor sign-in traffic in the last 30 days. Tenant administrators can re-enable SMS first-factor sign-in at any time by selecting the **Enable first factor sign-in** checkbox.\r\n\r\n1. Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as at least an [Authentication Policy Administrator](../role-based-access-control/permissions-reference#authentication-policy-administrator).\r\n2. Browse to **Entra ID** &gt; **Authentication methods** &gt; **Policies**.\r\n3. From the list of available authentication methods, select **SMS**.\r\n\r\n    ![Screenshot that shows how to select the SMS authentication method.](media/howto-authentication-sms-signin/authentication-methods-policy.png)\r\n4. Select **Enable**.\r\n5. Under **Target**, select **All users** or **Select users**. If you choose **Select users**, add the groups that should be able to use SMS.\r\n\r\n    ![Screenshot of SMS settings with the Enable first factor sign-in checkbox selected.](media/howto-authentication-sms-signin/enable-sms-authentication-method.png)\r\n6. Select **Save**.\r\n\r\nIf users need SMS only for MFA and SSPR, don't select **Enable first factor sign-in**. Users still need to register a phone number before they can use SMS.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-sms-signin",
-            "bodySha256": "f08dd1471868a78c62a4d10658856b729dd278e6373231e103a6df03d6f19bcc",
-            "reviewedAt": "2026-11-16T02:14:54.010659+00:00"
+            "bodySha256": "f13ac6129486ba26cad783086259a16f319aaf2ca1ced413bf057aa18f356bb0",
+            "reviewedAt": "2026-12-17T02:31:41.657358+00:00"
           }
         }
       ],
@@ -13362,7 +13362,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:14:54.010670+00:00",
+      "nextAttemptAt": "2027-01-16T02:31:41.657365+00:00",
       "variants": {}
     },
     "MC1449170": {
@@ -13501,13 +13501,13 @@
             "84e3d280e00731141528adb4b0abde1627a5323dd6542e5008af971e81e0e56f"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:54.302155+00:00",
+          "checkedAt": "2026-12-17T02:31:41.926319+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-edge/web-platform/release-notes/152",
               "title": "Microsoft Edge 152 Web プラットフォーム リリース ノート (2026 年 8 月 27 日)",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:17.583197+00:00",
+              "checkedAt": "2026-12-16T13:42:38.118923+00:00",
               "bodySha256": "d253d26c940d342fdc5ed318dc04e1dc20eac955288b57c4ad154f2afbab9c26",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -13529,15 +13529,15 @@
                 "articleExcerpt": "# Microsoft Edge 152 web platform release notes (Aug. 27, 2026)\r\n\r\nThe following are the new web platform features and updates in Microsoft Edge 152, which releases on Aug. 27, 2026.\r\n\r\nTo stay up-to-date and get the latest web platform features, download a preview channel of Microsoft Edge (Beta, Dev, or Canary); go to [Become a Microsoft Edge Insider](https://www.microsoft.com/edge/download/insider).\r\n\r\n**Detailed contents:**\r\n\r\n- Microsoft Edge DevTools\r\n- WebView2\r\n- CSS features\r\n    - CSS `alpha()` function\r\n    - CSS `window-drag` property\r\n- HTML features\r\n    - Reference target\r\n    - `autocorrect` global html attribute\r\n- Web APIs\r\n    - Planned deprecation of the unload event\r\n    - `encryptionScheme` attribute for `navigator.mediaCapabilities.decodingInfo()`\r\n    - CPU Performance API\r\n    - CSSPseudoElement support for `::backdrop`, `::scroll-marker`, and `::view-transitions`\r\n    - Connection allowlists\r\n    - `OpaqueRange` for form control text\r\n    - WebGPU: Subgroup Size Control\r\n    - `audioSelection:preferred` option for `getDisplayMedia()`\r\n- Origin trials\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-edge/web-platform/release-notes/152",
                 "bodySha256": "a8b3639788ca5e2cc77cab9df670537ada671bf4d2bce8969e2fb71735a0295f",
-                "reviewedAt": "2026-11-16T02:14:54.307177+00:00"
+                "reviewedAt": "2026-12-17T02:31:41.929732+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-archive-stable-channel",
               "title": "Microsoft Edge Stable チャネルのアーカイブされたリリース ノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:23.137904+00:00",
-              "bodySha256": "55ec85bca93128e07402e3611eb3d3c5a5deac33a9fcf591dec826c31893da23",
+              "checkedAt": "2026-12-16T13:42:44.106296+00:00",
+              "bodySha256": "3137942ea31b3c9fcf8152c9bf8badf66944cbbdcc1f7f705dc2725345ee93ed",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -13557,16 +13557,16 @@
                 "score": 1.0,
                 "articleExcerpt": "### Announcements\r\n\r\n- **Deprecating the 'unload' event**. Microsoft Edge is changing the default behavior of the web platform 'unload' event. As the rollout progresses, pages will no longer run 'unload' event handlers unless the site explicitly permits them.\r\n\r\n    - In Edge 152 and 153, unload handlers will stop firing by default for 60% of page loads unless the site explicitly enables them through Permissions Policy.\r\n    - In Edge 154, the rollout will increase to 80% of page loads.\r\n    - In Edge 155, the rollout will reach 100% of page loads.\r\n\r\n    The 'unload' event is not a dependable way to save data, perform cleanup, or report the end of a session. Browsers and operating systems can suspend or terminate pages without firing it, and this can prevent pages from using the back/forward cache, which may make back and forward navigation slower.\r\n\r\n    Web developers should migrate to lifecycle events and APIs designed for these scenarios. The long-term direction of the web platform is to remove support for unload.\r\n- **Retiring legacy sign-in implementation on Windows**. Microsoft Edge plans to retire its legacy direct-WAM sign-in implementation on Windows in version 157, completing the transition to OneAuth. OneAuth continues to use Windows Web Account Manager (WAM) internally; WAM itself is not being deprecated.\r\n\r\n    The vast majority of users have already transitioned automatically with no interruption. For remaining profiles that have not yet migrated, the transition will complete upon updating to version 157. In rare cases, some users may need to sign in to Microsoft Edge again.\r\n\r\n    **Action recommended for administrators:**\r\n\r\n    - Check `edge://signin-internals` under Edge Auth Library Information → Library to see if any managed profiles still show WAM.\r\n    - Organizations wishing to validate early or test profiles that previously disabled the transition can launch `msedge.exe --enable-features=msForceOneAuthWAM` after closing all Microsoft Edge processes, including background processes, as the flag won’t take effect if Microsoft Edge is already running.\r\n    - Report any sign-in issues to Microsoft Support prior to the Microsoft Edge 157 rele",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-archive-stable-channel",
-                "bodySha256": "4b824fdf87d12f35caea59e73f42f61e64cb36a0932b4be7b221b11bc3e4150c",
-                "reviewedAt": "2026-11-16T02:14:54.433522+00:00"
+                "bodySha256": "6823413e8b5d6693ec243d3ce25e2e214b7ada3fec53f289c6d95e4cb697e1aa",
+                "reviewedAt": "2026-12-17T02:31:42.025140+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-beta-channel",
               "title": "Microsoft Edge Beta チャネルのリリースノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:03:03.194007+00:00",
-              "bodySha256": "0c9a25c8880bebaba0e0c774cf34278919968e935b647f192b307910f1423063",
+              "checkedAt": "2026-12-16T13:45:42.929300+00:00",
+              "bodySha256": "e185618f23fe268d706597018d19a906b251839e646617351066f5fc47f96f25",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -13586,8 +13586,8 @@
                 "score": 1.0,
                 "articleExcerpt": "### Announcements\r\n\r\n- **Update allow lists to \\*.cloud.microsoft before the Copilot URL redirect.** Review your organization’s allow/block list configurations for Microsoft 365 Copilot Chat in Edge. Tenant admins can find additional details in the Message Center section of the Microsoft 365 Admin Center under MC1462915.\r\n- **Retiring legacy sign-in implementation on Windows.** Microsoft Edge plans to retire its legacy direct-WAM sign-in implementation on Windows in version 157, completing the transition to OneAuth. OneAuth continues to use Windows Web Account Manager (WAM) internally; WAM itself is not being deprecated.\r\n\r\n    The vast majority of users have already transitioned automatically with no interruption. For remaining profiles that have not yet migrated, the transition will complete upon updating to version 157. In rare cases, some users may need to sign in to Microsoft Edge again.\r\n\r\n    **Action recommended for administrators:**\r\n\r\n    - Check `edge://signin-internals` under Edge Auth Library Information → Library to see if any managed profiles still show WAM.\r\n    - Organizations wishing to validate early or test profiles that previously disabled the transition can launch `msedge.exe --enable-features=msForceOneAuthWAM` after closing all Microsoft Edge processes, including background processes, as the flag won’t take effect if Microsoft Edge is already running.\r\n    - Report any sign-in issues to Microsoft Support prior to the Microsoft Edge 157 release.\r\n\r\n- **Deprecating the `unload` event.** Microsoft Edge is changing the default behavior of the web platform `unload` event. As the rollout progresses, pages will no longer run `unload` event handlers unless the site explicitly permits them.\r\n\r\n    - In Edge 152 and 153, `unload` handlers will stop firing by default for 60% of page loads unless the site explicitly enables them through Permissions Policy.\r\n    - In Edge 154, the rollout will increase to 80% of page loads.\r\n    - In Edge 155, the rollout will reach 100% of page loads.\r\n\r\n        The `unload` event is not a dependable way to save data, perform cleanup, or report the end of a session because browsers and operating systems can suspend o",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-beta-channel",
-                "bodySha256": "e85dfcbb8cbb7719138e61aceceef649e592746852c7913a1bd2657cada08bce",
-                "reviewedAt": "2026-11-16T02:14:54.457988+00:00"
+                "bodySha256": "dc0a378ca3440c320ff7fb401ced54fc85b0af07ebc29b391e973d04d9c0a7b0",
+                "reviewedAt": "2026-12-17T02:31:42.045810+00:00"
               }
             }
           ],
@@ -13623,7 +13623,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:54.458003+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:42.045825+00:00"
         }
       }
     },
@@ -13774,13 +13774,13 @@
             "babf69a99e33aa715025f4153e118fe492e10e6be83bb3246a213bfe83a486c6"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:55.378528+00:00",
+          "checkedAt": "2026-12-17T02:31:42.867166+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
               "title": "Microsoft Entra ID で耐フィッシング パスワードレス認証の展開を計画する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:53.061326+00:00",
+              "checkedAt": "2026-11-28T10:48:53.021026+00:00",
               "bodySha256": "bdf903fb0f527795ce5ea504e29116bcc65fc750b0be0b66c0dc282056241069",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -13815,14 +13815,14 @@
                 "articleExcerpt": "### Step 2: Bootstrap a portable credential\r\n\r\nTo bootstrap existing users to phishing-resistant passwordless credentials, first determine if your users are registered for traditional MFA already. Users with traditional MFA methods registered can be targeted with phishing-resistant passwordless registration policies. They can use their traditional MFA to register for their first portable phishing-resistant credential, and then move on to register for local credentials as needed. It's best practice to use the Microsoft Entra Verified ID integration in order to register a phishing-resistant authentication method using a Temporary Access Pass (TAP).\r\n\r\nFor new users or users without MFA, go through a process to issue users a TAP. You can issue a TAP the same way you give new users their first credential, or by using Microsoft Entra Verified ID integrations. Once users have a TAP, they're ready to bootstrap their first phishing-resistant credential.\r\n\r\nIt's important for the user’s first passwordless credential to be a portable credential that can be used to authenticate on other computing devices. For example, passkeys can be used to authenticate locally on an iOS phone, but they can also be used to authenticate on a Windows PC using a cross-device authentication flow. This cross-device capability allows portable passkeys to be used to bootstrap Windows Hello for Business on the Windows PC, when using a device joined to Microsoft Entra ID and [Web sign-in for Windows](/en-us/windows/security/identity-protection/web-sign-in).\r\n\r\nThe following table lists recommended portable credentials for different personas:\r\n\r\n| User Persona | Recommended portable credential | Alternative portable credentials |\r\n| --- | --- | --- |\r\n| Admins and highly regulated users | FIDO2 security keys | Passkey for Microsoft Authenticator, Certificate-based authentication (Smart Card) |\r\n| Any other user | Synced passkey | FIDO2 security key, Passkeys for Microsoft Authenticator App |\r\n\r\nThe passkey authentication credential can be scoped to specific user groups using [passkey profiles](how-to-authentication-passkeys-fido2). A passkey profile should be set up for each persona with the recomm",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
                 "bodySha256": "dbc24dd6c9ef9b16abe6904d4ec2e8e15937ff5e2363b472d48cfb446d2674cf",
-                "reviewedAt": "2026-11-16T02:14:55.391289+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.876483+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-passkey-with-security-key",
               "title": "パスキーを FIDO2 セキュリティ キーに登録する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:58.718427+00:00",
+              "checkedAt": "2026-11-28T10:48:56.686286+00:00",
               "bodySha256": "4cc69a5f4379a8f06551ac922dc93fa36d531e2da69a04ea2865be2501c9290f",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -13856,7 +13856,7 @@
                 "articleExcerpt": "## First-time registration\r\n\r\nTo register a passkey for the first time, open [Security info](https://mysignins.microsoft.com/security-info) in a web browser to complete the registration.\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n6. (Optional) If you previously set up a passkey (FIDO2) on a mobile device and selected the option to remember that device for quicker sign-in, the device name might appear as a selectable option. In this case, do the following steps:\r\n\r\n    1. Choose **Security key**.\r\n    2. Follow the prompts to connect your security key and provide a PIN or biometric method.\r\n    3. After you complete these steps, you're redirected to the **My Security info** screen, where you can change the default name for the new sign-in method.\r\n    4. Select **Done** to finish registering the new method.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-with-security-key",
                 "bodySha256": "90d64ad703282366d1439c73d655f8dfc15b42cf216cfbde2c2956f6518462b1",
-                "reviewedAt": "2026-11-16T02:14:55.392000+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.877012+00:00"
               }
             }
           ],
@@ -13886,20 +13886,20 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:55.392006+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:42.877017+00:00"
         },
         "a066556b309b565b5f3485a79fe7ccfa69ca2da35e17058466b28fea1998397f": {
           "sourceHashes": [
             "a066556b309b565b5f3485a79fe7ccfa69ca2da35e17058466b28fea1998397f"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:54.760759+00:00",
+          "checkedAt": "2026-12-17T02:31:42.313377+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
               "title": "Microsoft Entra ID で耐フィッシング パスワードレス認証の展開を計画する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:53.061326+00:00",
+              "checkedAt": "2026-11-28T10:48:53.021026+00:00",
               "bodySha256": "bdf903fb0f527795ce5ea504e29116bcc65fc750b0be0b66c0dc282056241069",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -13934,14 +13934,14 @@
                 "articleExcerpt": "### Step 2: Bootstrap a portable credential\r\n\r\nTo bootstrap existing users to phishing-resistant passwordless credentials, first determine if your users are registered for traditional MFA already. Users with traditional MFA methods registered can be targeted with phishing-resistant passwordless registration policies. They can use their traditional MFA to register for their first portable phishing-resistant credential, and then move on to register for local credentials as needed. It's best practice to use the Microsoft Entra Verified ID integration in order to register a phishing-resistant authentication method using a Temporary Access Pass (TAP).\r\n\r\nFor new users or users without MFA, go through a process to issue users a TAP. You can issue a TAP the same way you give new users their first credential, or by using Microsoft Entra Verified ID integrations. Once users have a TAP, they're ready to bootstrap their first phishing-resistant credential.\r\n\r\nIt's important for the user’s first passwordless credential to be a portable credential that can be used to authenticate on other computing devices. For example, passkeys can be used to authenticate locally on an iOS phone, but they can also be used to authenticate on a Windows PC using a cross-device authentication flow. This cross-device capability allows portable passkeys to be used to bootstrap Windows Hello for Business on the Windows PC, when using a device joined to Microsoft Entra ID and [Web sign-in for Windows](/en-us/windows/security/identity-protection/web-sign-in).\r\n\r\nThe following table lists recommended portable credentials for different personas:\r\n\r\n| User Persona | Recommended portable credential | Alternative portable credentials |\r\n| --- | --- | --- |\r\n| Admins and highly regulated users | FIDO2 security keys | Passkey for Microsoft Authenticator, Certificate-based authentication (Smart Card) |\r\n| Any other user | Synced passkey | FIDO2 security key, Passkeys for Microsoft Authenticator App |\r\n\r\nThe passkey authentication credential can be scoped to specific user groups using [passkey profiles](how-to-authentication-passkeys-fido2). A passkey profile should be set up for each persona with the recomm",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
                 "bodySha256": "dbc24dd6c9ef9b16abe6904d4ec2e8e15937ff5e2363b472d48cfb446d2674cf",
-                "reviewedAt": "2026-11-16T02:14:54.773362+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.322338+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-passkey-with-security-key",
               "title": "パスキーを FIDO2 セキュリティ キーに登録する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:58.718427+00:00",
+              "checkedAt": "2026-11-28T10:48:56.686286+00:00",
               "bodySha256": "4cc69a5f4379a8f06551ac922dc93fa36d531e2da69a04ea2865be2501c9290f",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -13975,7 +13975,7 @@
                 "articleExcerpt": "## First-time registration\r\n\r\nTo register a passkey for the first time, open [Security info](https://mysignins.microsoft.com/security-info) in a web browser to complete the registration.\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n6. (Optional) If you previously set up a passkey (FIDO2) on a mobile device and selected the option to remember that device for quicker sign-in, the device name might appear as a selectable option. In this case, do the following steps:\r\n\r\n    1. Choose **Security key**.\r\n    2. Follow the prompts to connect your security key and provide a PIN or biometric method.\r\n    3. After you complete these steps, you're redirected to the **My Security info** screen, where you can change the default name for the new sign-in method.\r\n    4. Select **Done** to finish registering the new method.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-with-security-key",
                 "bodySha256": "90d64ad703282366d1439c73d655f8dfc15b42cf216cfbde2c2956f6518462b1",
-                "reviewedAt": "2026-11-16T02:14:54.774066+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.322848+00:00"
               }
             }
           ],
@@ -14005,20 +14005,20 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:54.774073+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:42.322852+00:00"
         },
         "b6f251d125b523413d91996401e85c563ba10d788169081ce706861852e2776b": {
           "sourceHashes": [
             "b6f251d125b523413d91996401e85c563ba10d788169081ce706861852e2776b"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:55.073629+00:00",
+          "checkedAt": "2026-12-17T02:31:42.588519+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
               "title": "Microsoft Entra ID で耐フィッシング パスワードレス認証の展開を計画する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:53.061326+00:00",
+              "checkedAt": "2026-11-28T10:48:53.021026+00:00",
               "bodySha256": "bdf903fb0f527795ce5ea504e29116bcc65fc750b0be0b66c0dc282056241069",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -14053,14 +14053,14 @@
                 "articleExcerpt": "### Step 2: Bootstrap a portable credential\r\n\r\nTo bootstrap existing users to phishing-resistant passwordless credentials, first determine if your users are registered for traditional MFA already. Users with traditional MFA methods registered can be targeted with phishing-resistant passwordless registration policies. They can use their traditional MFA to register for their first portable phishing-resistant credential, and then move on to register for local credentials as needed. It's best practice to use the Microsoft Entra Verified ID integration in order to register a phishing-resistant authentication method using a Temporary Access Pass (TAP).\r\n\r\nFor new users or users without MFA, go through a process to issue users a TAP. You can issue a TAP the same way you give new users their first credential, or by using Microsoft Entra Verified ID integrations. Once users have a TAP, they're ready to bootstrap their first phishing-resistant credential.\r\n\r\nIt's important for the user’s first passwordless credential to be a portable credential that can be used to authenticate on other computing devices. For example, passkeys can be used to authenticate locally on an iOS phone, but they can also be used to authenticate on a Windows PC using a cross-device authentication flow. This cross-device capability allows portable passkeys to be used to bootstrap Windows Hello for Business on the Windows PC, when using a device joined to Microsoft Entra ID and [Web sign-in for Windows](/en-us/windows/security/identity-protection/web-sign-in).\r\n\r\nThe following table lists recommended portable credentials for different personas:\r\n\r\n| User Persona | Recommended portable credential | Alternative portable credentials |\r\n| --- | --- | --- |\r\n| Admins and highly regulated users | FIDO2 security keys | Passkey for Microsoft Authenticator, Certificate-based authentication (Smart Card) |\r\n| Any other user | Synced passkey | FIDO2 security key, Passkeys for Microsoft Authenticator App |\r\n\r\nThe passkey authentication credential can be scoped to specific user groups using [passkey profiles](how-to-authentication-passkeys-fido2). A passkey profile should be set up for each persona with the recomm",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
                 "bodySha256": "dbc24dd6c9ef9b16abe6904d4ec2e8e15937ff5e2363b472d48cfb446d2674cf",
-                "reviewedAt": "2026-11-16T02:14:55.086159+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.597484+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-passkey-with-security-key",
               "title": "パスキーを FIDO2 セキュリティ キーに登録する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:58.718427+00:00",
+              "checkedAt": "2026-11-28T10:48:56.686286+00:00",
               "bodySha256": "4cc69a5f4379a8f06551ac922dc93fa36d531e2da69a04ea2865be2501c9290f",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -14094,7 +14094,7 @@
                 "articleExcerpt": "## First-time registration\r\n\r\nTo register a passkey for the first time, open [Security info](https://mysignins.microsoft.com/security-info) in a web browser to complete the registration.\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n6. (Optional) If you previously set up a passkey (FIDO2) on a mobile device and selected the option to remember that device for quicker sign-in, the device name might appear as a selectable option. In this case, do the following steps:\r\n\r\n    1. Choose **Security key**.\r\n    2. Follow the prompts to connect your security key and provide a PIN or biometric method.\r\n    3. After you complete these steps, you're redirected to the **My Security info** screen, where you can change the default name for the new sign-in method.\r\n    4. Select **Done** to finish registering the new method.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-with-security-key",
                 "bodySha256": "90d64ad703282366d1439c73d655f8dfc15b42cf216cfbde2c2956f6518462b1",
-                "reviewedAt": "2026-11-16T02:14:55.086848+00:00"
+                "reviewedAt": "2026-12-17T02:31:42.598018+00:00"
               }
             }
           ],
@@ -14124,20 +14124,20 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:55.086854+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:42.598023+00:00"
         },
         "bd49438cc7f9ec9d9dbc13a52476b3e329e1d908361329549e445f22d77f1814": {
           "sourceHashes": [
             "bd49438cc7f9ec9d9dbc13a52476b3e329e1d908361329549e445f22d77f1814"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:14:55.697645+00:00",
+          "checkedAt": "2026-12-17T02:31:43.142327+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
               "title": "Microsoft Entra ID で耐フィッシング パスワードレス認証の展開を計画する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:53.061326+00:00",
+              "checkedAt": "2026-11-28T10:48:53.021026+00:00",
               "bodySha256": "bdf903fb0f527795ce5ea504e29116bcc65fc750b0be0b66c0dc282056241069",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -14172,14 +14172,14 @@
                 "articleExcerpt": "### Step 2: Bootstrap a portable credential\r\n\r\nTo bootstrap existing users to phishing-resistant passwordless credentials, first determine if your users are registered for traditional MFA already. Users with traditional MFA methods registered can be targeted with phishing-resistant passwordless registration policies. They can use their traditional MFA to register for their first portable phishing-resistant credential, and then move on to register for local credentials as needed. It's best practice to use the Microsoft Entra Verified ID integration in order to register a phishing-resistant authentication method using a Temporary Access Pass (TAP).\r\n\r\nFor new users or users without MFA, go through a process to issue users a TAP. You can issue a TAP the same way you give new users their first credential, or by using Microsoft Entra Verified ID integrations. Once users have a TAP, they're ready to bootstrap their first phishing-resistant credential.\r\n\r\nIt's important for the user’s first passwordless credential to be a portable credential that can be used to authenticate on other computing devices. For example, passkeys can be used to authenticate locally on an iOS phone, but they can also be used to authenticate on a Windows PC using a cross-device authentication flow. This cross-device capability allows portable passkeys to be used to bootstrap Windows Hello for Business on the Windows PC, when using a device joined to Microsoft Entra ID and [Web sign-in for Windows](/en-us/windows/security/identity-protection/web-sign-in).\r\n\r\nThe following table lists recommended portable credentials for different personas:\r\n\r\n| User Persona | Recommended portable credential | Alternative portable credentials |\r\n| --- | --- | --- |\r\n| Admins and highly regulated users | FIDO2 security keys | Passkey for Microsoft Authenticator, Certificate-based authentication (Smart Card) |\r\n| Any other user | Synced passkey | FIDO2 security key, Passkeys for Microsoft Authenticator App |\r\n\r\nThe passkey authentication credential can be scoped to specific user groups using [passkey profiles](how-to-authentication-passkeys-fido2). A passkey profile should be set up for each persona with the recomm",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-deploy-phishing-resistant-passwordless-authentication",
                 "bodySha256": "dbc24dd6c9ef9b16abe6904d4ec2e8e15937ff5e2363b472d48cfb446d2674cf",
-                "reviewedAt": "2026-11-16T02:14:55.710029+00:00"
+                "reviewedAt": "2026-12-17T02:31:43.151301+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-register-passkey-with-security-key",
               "title": "パスキーを FIDO2 セキュリティ キーに登録する",
               "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:51:58.718427+00:00",
+              "checkedAt": "2026-11-28T10:48:56.686286+00:00",
               "bodySha256": "4cc69a5f4379a8f06551ac922dc93fa36d531e2da69a04ea2865be2501c9290f",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -14213,7 +14213,7 @@
                 "articleExcerpt": "## First-time registration\r\n\r\nTo register a passkey for the first time, open [Security info](https://mysignins.microsoft.com/security-info) in a web browser to complete the registration.\r\n\r\n1. Open a web browser and sign in to [Security info](https://mysignins.microsoft.com/security-info).\r\n2. Sign in with multifactor authentication (MFA).\r\n3. Tap **Add sign-in method** &gt; **Choose a method** &gt; **Passkey**.\r\n4. Tap **Next**.\r\n5. Select where you want to save your passkey (FIDO2).\r\n\r\n    Note\r\n\r\n    Options displayed vary depending on your browser and device operating system. If the device where you started the registration process supports passkeys (FIDO2), you'll be asked to save the passkey to that device. Select **Use another device** or **More options** to display additional ways for you to save the passkey.\r\n6. (Optional) If you previously set up a passkey (FIDO2) on a mobile device and selected the option to remember that device for quicker sign-in, the device name might appear as a selectable option. In this case, do the following steps:\r\n\r\n    1. Choose **Security key**.\r\n    2. Follow the prompts to connect your security key and provide a PIN or biometric method.\r\n    3. After you complete these steps, you're redirected to the **My Security info** screen, where you can change the default name for the new sign-in method.\r\n    4. Select **Done** to finish registering the new method.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-register-passkey-with-security-key",
                 "bodySha256": "90d64ad703282366d1439c73d655f8dfc15b42cf216cfbde2c2956f6518462b1",
-                "reviewedAt": "2026-11-16T02:14:55.710719+00:00"
+                "reviewedAt": "2026-12-17T02:31:43.151813+00:00"
               }
             }
           ],
@@ -14243,7 +14243,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:14:55.710726+00:00"
+          "nextAttemptAt": "2027-01-16T02:31:43.151817+00:00"
         },
         "a169ab0028be5f2af239f49e585fa0cc7a1cabbe47e3fb004fc82db0498b477b": {
           "sourceHashes": [
@@ -15244,14 +15244,14 @@
         "6b69afcb9e0069d539ff7c817aefc03cd5dd7735386d14462e9a4bc8adac2841"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:14:56.011050+00:00",
+      "checkedAt": "2026-12-17T02:31:43.415150+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/agent-multi-tenant?view=o365-worldwide",
           "title": "Microsoft 365 管理センターで複数のテナントにまたがるエージェントを管理する (プレビュー)",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:02.789498+00:00",
-          "bodySha256": "50319f08c2a3eda8b27de213b631ecb2d4cc9cb62ccdf1099c04ccd0335c7d62",
+          "checkedAt": "2026-12-17T02:31:50.978585+00:00",
+          "bodySha256": "89be1e3c421972c8066e2454c7f9443aea28e1f433c6655196f2f12fe62caedc",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "reviewed_candidate",
@@ -15274,14 +15274,14 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-multi-tenant?view=o365-worldwide",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-11-16T02:15:02.789568+00:00"
+            "reviewedAt": "2026-12-17T02:31:50.978647+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/partner-center/announcements/2026-august",
           "title": "2026 年 8 月のお知らせ",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:06.347800+00:00",
+          "checkedAt": "2026-12-17T02:31:55.503980+00:00",
           "bodySha256": "49015e27e91bcebcb2d0f627ad5f7dd5c131204bec6a8afc31c3ee876386c318",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -15305,15 +15305,15 @@
             "articleExcerpt": "## Manage agents across multiple tenants\r\n\r\n*Manage agents across customer and subsidiary tenants from a new, single experience in the Microsoft 365 admin center.*\r\n\r\n- **Date**: August 10, 2026\r\n- **Workspace**: General\r\n- **Impacted audience**: CSP distributors, CSP indirect resellers, CSP direct bill partners, and systems integrators (SIs)/global systems integrators (GSIs)\r\n\r\nAs organizations scale their use of agents, consistent management across multiple customer or subsidiary tenants becomes increasingly important.\r\n\r\nNow in public preview, multi-tenant agent management in the Microsoft 365 admin center enables administrators to view and manage agents across the tenants they govern from a single experience. Administrators can view a consolidated agent inventory, add agents, install or block agents across eligible tenants, review tenant-specific risk, and activity insights (Agent 365 license required), use the tenant switcher to move directly into a governed tenant without signing out or maintaining separate administrator accounts.\r\n\r\nFor Cloud Solution Provider (CSP) partners managing customer tenants through Granular Delegated Admin Privileges (GDAP), multi-tenant agent management reduces repetitive administrative tasks, streamlines deployments, and supports consistent governance across customer environments. Actions remain scoped to the administrator’s delegated role in each customer tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-august",
             "bodySha256": "955edcde7fc0badad53165298d0e60cbd1d5f83581b6b4c7e20a98e85a55e7ff",
-            "reviewedAt": "2026-11-16T02:15:06.348086+00:00"
+            "reviewedAt": "2026-12-17T02:31:55.504223+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/agent-multi-tenant",
           "title": "Microsoft 365 管理センターで複数のテナントにまたがるエージェントを管理する (プレビュー)",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:10.620717+00:00",
-          "bodySha256": "50319f08c2a3eda8b27de213b631ecb2d4cc9cb62ccdf1099c04ccd0335c7d62",
+          "checkedAt": "2026-12-17T02:31:59.756426+00:00",
+          "bodySha256": "89be1e3c421972c8066e2454c7f9443aea28e1f433c6655196f2f12fe62caedc",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -15336,7 +15336,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-11-16T02:15:10.620796+00:00"
+            "reviewedAt": "2026-12-17T02:31:59.756494+00:00"
           }
         }
       ],
@@ -15372,7 +15372,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:15:10.620803+00:00",
+      "nextAttemptAt": "2027-01-16T02:31:59.756502+00:00",
       "variants": {}
     },
     "MC1457229": {
@@ -15580,13 +15580,13 @@
             "1affea0abf4b0931c997a61a2f267b6441194909967a77b947055aef8142760d"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:15:10.946876+00:00",
+          "checkedAt": "2026-12-17T02:32:00.027396+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/reference-company-branding-css-template",
               "title": "CSS テンプレート リファレンス ガイド",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:34.810035+00:00",
+              "checkedAt": "2026-12-15T22:07:20.746842+00:00",
               "bodySha256": "052926a0b2c3c3d7ac6f57ad656cfd950fa9b83bd5ac7b1c89e212e5d8e1275c",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -15620,14 +15620,14 @@
                 "articleExcerpt": "## Deprecation of custom CSS layout and positioning properties\r\n\r\nTo align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. These properties control where elements appear on the sign-in page and how they're layered, sized, and displayed. For example, they can move, overlap, resize, or hide page content. Retiring them keeps sign-in page layouts consistent and predictable in Microsoft Entra ID.\r\n\r\nThis change is the first step toward retiring the custom CSS feature entirely. Microsoft plans to provide advance notice, recommended migration paths, and future advanced customization options before that retirement.\r\n\r\nFor more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/reference-company-branding-css-template",
                 "bodySha256": "f5940c72d19f3e80f9748b621e19e2102edea0c4d3e77cb4cd2af31fd252acbc",
-                "reviewedAt": "2026-11-16T02:15:10.951961+00:00"
+                "reviewedAt": "2026-12-17T02:32:00.031028+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding",
               "title": "会社のブランドを構成する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:27.809092+00:00",
+              "checkedAt": "2026-12-15T22:07:12.457160+00:00",
               "bodySha256": "8722b8603dcace7f9809aa95ddd72adf44363446be6d7f6caa56f17c2e2ed6aa",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -15661,15 +15661,15 @@
                 "articleExcerpt": "### Layout\r\n\r\n- **Visual Templates**: Customize the layout of your sign-in page using templates or a custom CSS file.\r\n\r\n    - Choose one of two **Templates**: Full-screen or partial-screen background. The full-screen background could obscure your background image, so choose the partial-screen background if your background image is important.\r\n    - The details of the **Header** and **Footer** options are set on the next two sections of the process.\r\n\r\n    ![Screenshot of the Layout tab for customizing branding.](media/how-to-customize-branding/layout-visual-templates.png)\r\n- **Custom CSS**: Upload a custom CSS file to replace the Microsoft default style of the page.\r\n\r\n    - [Download the CSS template](https://download.microsoft.com/download/7/2/7/727f287a-125d-4368-a673-a785907ac5ab/custom-styles-template-013023.css).\r\n    - View the [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n    Important\r\n\r\n    Tenants created after January 5, 2026, don't have custom CSS available for company branding in Microsoft Entra ID. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS.\r\n\r\n    To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* (such as `position`, `margin`, `transform`, and `overflow`). Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. If your custom CSS uses these properties, remove them from your configuration. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding",
                 "bodySha256": "f335030a464ec5517b26e3a166eac3498a963d2ab57996aa81ca735e8b4937e3",
-                "reviewedAt": "2026-11-16T02:15:10.955469+00:00"
+                "reviewedAt": "2026-12-17T02:32:00.033555+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/fundamentals/how-to-customize-branding-themes-apps",
               "title": "ブランド化テーマを使用してアプリケーションのサインイン エクスペリエンスをカスタマイズする",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:58:31.193046+00:00",
-              "bodySha256": "a1659ebe643763fe5e105c9d80fcea82ceeb45e4396cdbd313d8875a37d14799",
+              "checkedAt": "2026-12-15T22:07:16.774685+00:00",
+              "bodySha256": "13e1383e841e83c484e356017a6fd416c29d20b716e0fe693f0b130953733037",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -15701,8 +15701,8 @@
                 "score": 1.0,
                 "articleExcerpt": " web browser tab.\r\n    - **Banner logo** – Displays on the sign-in page and in the user's access panel.\r\n    - **Square logo (light theme)** – Represents user accounts in your tenant.\r\n    - **Square logo (dark theme)** – If the light theme square logo displays poorly on dark backgrounds, you can upload a logo to be used in its place when dark backgrounds are used.\r\n    - **Custom CSS** – Upload your own CSS file to replace default Microsoft styling with your own styling for: color, font, text size, position of elements, and displays for different devices and screen sizes. For more information, see [CSS template reference guide](reference-company-branding-css-template).\r\n\r\n        Important\r\n\r\n        To align with the [Microsoft Secure Future Initiative](https://www.microsoft.com/trust-center/security/secure-future-initiative) and its focus on identity security and phishing resistance, Microsoft Entra ID is retiring support for custom CSS *layout and positioning properties* in company branding. After July 21, 2026, tenants created before January 6, 2026, that don't already use custom CSS can't configure custom CSS. Later, the properties will be deprecated globally and stop functioning. Eventually, custom CSS will be retired entirely. For the full list of deprecated properties and steps to update your CSS, see [CSS template reference guide](reference-company-branding-css-template#deprecation-of-custom-css-positioning-properties). For more information, see the blog post [Microsoft Entra ID enhances security of branded sign-ins](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-id-enhances-security-of-branded-sign-ins/4537471).\r\n\r\n    [![Screenshot of the Create a theme page and the Styling tab settings.](media/how-to-customize-branding-themes-apps/styling-tab.png)](media/how-to-customize-branding-themes-apps/styling-tab.png#lightbox)\r\n10. Select the **Preview** button to see your styling changes.\r\n\r\n    [![Screenshot of the customized Sign in experience.](media/how-to-customize-branding-themes-apps/sign-in.png)](media/how-to-customize-branding-themes-apps/sign-in.png#lightbox)\r\n11. On the **Custom text** tab, select the **Default** lin",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/fundamentals/how-to-customize-branding-themes-apps",
-                "bodySha256": "fdeaf6c89d04d26f070e87682d8779e18f9a8ebeb8490cc95f5b63505e500ab3",
-                "reviewedAt": "2026-11-16T02:15:10.959568+00:00"
+                "bodySha256": "a1abe96ce62b10f03a77a2a5c2bde7e15e90038d15706d2d7295a1087a7d1ac8",
+                "reviewedAt": "2026-12-17T02:32:00.036381+00:00"
               }
             }
           ],
@@ -15738,7 +15738,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:15:10.959576+00:00"
+          "nextAttemptAt": "2027-01-16T02:32:00.036387+00:00"
         }
       }
     },
@@ -15981,13 +15981,13 @@
             "6381d9f394c471802903d4dbaeb2e29c62f9df73c160e284cffce4b644f56909"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:15:11.273222+00:00",
+          "checkedAt": "2026-12-17T02:32:00.302454+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-security-windows-defender-application-guard",
               "title": "Microsoft Edge での Microsoft Defender Application Guard のサポート",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-16T02:15:14.917055+00:00",
+              "checkedAt": "2026-12-17T02:32:04.594176+00:00",
               "bodySha256": "ae620f628dd180a6ddcaea79c5c1acdf06be4ccbaa3e8983faf582fae1ce452f",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -16016,15 +16016,15 @@
                 "articleExcerpt": "Because Application Guard is deprecated there will not be a migration to Edge Manifest V3. The corresponding extensions and associated [Windows Store app](https://apps.microsoft.com/detail/9N8GNLC8Z9C8?hl=en-us&amp;gl=US) will not be available after May 2024. This affects the following browsers: *Chrome* and *Firefox*. If you want to block unprotected browsers until you are ready to retire MDAG usage in your enterprise, we recommend using AppLocker policies or [Microsoft Edge management service](/en-us/deployedge/microsoft-edge-management-service).\r\n\r\nTip\r\n\r\nDownload the [Microsoft Edge for Business Security Whitepaper](https://aka.ms/EdgeSecurityWhitepaper/Docs) to learn more about the capabilities that make Edge for Business a secure enterprise browser.\r\n\r\nThe additional security features in Edge make it very secure without needing Application Guard. The growing list of security features includes:\r\n\r\n- Defender SmartScreen for the anti-phishing and malware support and URL scanning and blocking.\r\n- Enhanced security mode for protecting against memory-related vulnerabilities by disabling just-in-time JavaScript compilation (and other protections).\r\n- Website typo protection for misspelled websites.\r\n- Data Loss Prevention to identify, monitor, and automatically protect sensitive items.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-security-windows-defender-application-guard",
                 "bodySha256": "98b8cca98d0612da5a0169ca225905a3b27804879c03043ac05bc89d2eed6dc5",
-                "reviewedAt": "2026-11-16T02:15:14.917137+00:00"
+                "reviewedAt": "2026-12-17T02:32:04.594243+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-beta-channel",
               "title": "Microsoft Edge Beta チャネルのリリースノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:03:03.194007+00:00",
-              "bodySha256": "0c9a25c8880bebaba0e0c774cf34278919968e935b647f192b307910f1423063",
+              "checkedAt": "2026-12-16T13:45:42.929300+00:00",
+              "bodySha256": "e185618f23fe268d706597018d19a906b251839e646617351066f5fc47f96f25",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -16052,16 +16052,16 @@
                 "score": 1.0,
                 "articleExcerpt": "### Announcements\r\n\r\n- **Retiring Windows Information Protection (WIP) and Microsoft Defender Application Guard (MDAG) in Microsoft Edge.** The WIP and MDAG code paths are being retired from Microsoft Edge, aligning Edge with the Windows platform. Windows deprecated both technologies and [removed them in Windows 11, version 24H2](https://techcommunity.microsoft.com/blog/windows-itpro-blog/announcing-the-sunset-of-windows-information-protection-wip/3579282).\r\n\r\n    Only tenants that configured WIP or MDAG in Microsoft Edge are impacted by this change. Both features are off by default and require an admin to turn them on, so tenants that never enabled them are not affected. In practice this is a small, Windows 10 population. Both features were committed for Windows 10 only, and both are already unavailable on Windows 11, version 24H2.\r\n\r\n    For organizations using WIP, use [Microsoft Purview Information Protection](/en-us/purview/information-protection), [Microsoft Purview endpoint DLP](/en-us/purview/endpoint-dlp-getting-started), and [Data Loss Prevention](/en-us/purview/dlp-learn-about-dlp?view=o365-worldwide) and also [Intune app protection policies](/en-us/deployedge/microsoft-edge-cross-tenant-support-using-intune-mam) for data protections instead of WIP.\r\n\r\n    For organizations using MDAG, use the built-in [Microsoft Edge for Business](/en-us/deployedge/ms-edge-security-for-business) security capabilities and [Microsoft Edge browser natively supports hardware isolation](/en-us/deployedge/ms-edge-security-for-business#the-microsoft-edge-browser-natively-supports-hardware-isolation) instead. Also further, [Microsoft Defender SmartScreen](/en-us/deployedge/microsoft-edge-security-smartscreen), [Enhanced Security Mode](/en-us/deployedge/microsoft-edge-security-browse-safer), [Data Loss Prevention](/en-us/deployedge/microsoft-edge-security-dlp), and [website typo protection](https://explore.microsoft.com/en-us/edge/features/website-typo-protection?form=MT0160) is available.\r\n\r\n    This change rolls out through the normal Microsoft Edge release channels, and will reach general availability with Microsoft Edge Stable 154 around September 24, 2026.\r\n- **Deprecati",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-beta-channel",
-                "bodySha256": "e85dfcbb8cbb7719138e61aceceef649e592746852c7913a1bd2657cada08bce",
-                "reviewedAt": "2026-11-16T02:15:14.941974+00:00"
+                "bodySha256": "dc0a378ca3440c320ff7fb401ced54fc85b0af07ebc29b391e973d04d9c0a7b0",
+                "reviewedAt": "2026-12-17T02:32:04.614499+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-archive-stable-channel",
               "title": "Microsoft Edge Stable チャネルのアーカイブされたリリース ノート",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:00:23.137904+00:00",
-              "bodySha256": "55ec85bca93128e07402e3611eb3d3c5a5deac33a9fcf591dec826c31893da23",
+              "checkedAt": "2026-12-16T13:42:44.106296+00:00",
+              "bodySha256": "3137942ea31b3c9fcf8152c9bf8badf66944cbbdcc1f7f705dc2725345ee93ed",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -16089,8 +16089,8 @@
                 "score": 1.0,
                 "articleExcerpt": "### Announcements\r\n\r\n- **Deprecating the unload event**. Microsoft Edge is changing the default behavior of the web platform unload event. As the rollout progresses, pages will no longer run unload event handlers unless the site explicitly permits them.\r\n\r\n    - In Edge 152 and 153, unload handlers will stop firing by default for 60% of page loads unless the site explicitly enables them through Permissions Policy.\r\n    - In Edge 154, the rollout will increase to 80% of page loads.\r\n    - In Edge 155, the rollout will reach 100% of page loads.\r\n\r\n    The unload event is not a dependable way to save data, perform cleanup, or report the end of a session. Browsers and operating systems can suspend or terminate pages without firing it, and this can prevent pages from using the back/forward cache, which may make back and forward navigation slower.\r\n\r\n    Web developers should migrate to lifecycle events and APIs designed for these scenarios. The long-term direction of the web platform is to remove support for unload.\r\n- **Retiring Windows Information Protection (WIP) and Microsoft Defender Application Guard (MDAG) in Microsoft Edge**. The WIP and MDAG code paths are being retired from Microsoft Edge, aligning Edge with the Windows platform. Windows deprecated both technologies and [removed them in Windows 11, version 24H2.](https://techcommunity.microsoft.com/blog/windows-itpro-blog/announcing-the-sunset-of-windows-information-protection-wip/3579282)\r\n\r\n    Only tenants that configured WIP or MDAG in Microsoft Edge are impacted by this change. Both features are off by default and require an admin to turn them on, so tenants that never enabled them are not affected. In practice this is a small, Windows 10 population. Both features were committed for Windows 10 only, and both are already unavailable on Windows 11, version 24H2.\r\n\r\n    For organizations using WIP, use [Microsoft Purview Information Protection](/en-us/purview/information-protection), [Microsoft Purview endpoint DLP](/en-us/purview/endpoint-dlp-getting-started), and [Data Loss Prevention](/en-us/purview/dlp-learn-about-dlp) and also [Intune app protection policies](/en-us/deployedge/microsoft-edge-cross-te",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-archive-stable-channel",
-                "bodySha256": "4b824fdf87d12f35caea59e73f42f61e64cb36a0932b4be7b221b11bc3e4150c",
-                "reviewedAt": "2026-11-16T02:15:15.063078+00:00"
+                "bodySha256": "6823413e8b5d6693ec243d3ce25e2e214b7ada3fec53f289c6d95e4cb697e1aa",
+                "reviewedAt": "2026-12-17T02:32:04.704686+00:00"
               }
             }
           ],
@@ -16126,7 +16126,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:15:15.063098+00:00"
+          "nextAttemptAt": "2027-01-16T02:32:04.704702+00:00"
         }
       }
     },
@@ -16875,13 +16875,13 @@
         "41349ae678cceacbf43e3e5bc82e14fb665905e2983ca6d1b564096ffc500c85"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:15:15.383729+00:00",
+      "checkedAt": "2026-12-17T02:32:04.971740+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/planner-activity?view=o365-worldwide",
           "title": "Microsoft Planner の使用状況レポート",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:20.536318+00:00",
+          "checkedAt": "2026-12-17T02:32:11.042454+00:00",
           "bodySha256": "4cbaa94a6b8b750769260fbd84c61eeeabaa0c636669e38edca223e23039e20e",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -16905,15 +16905,15 @@
             "articleExcerpt": "# Microsoft Planner usage report\r\n\r\nThe Microsoft Planner usage report gives you a view of how people in your organization are using Planner. You can see the number of active users across your tenant, how that number trends over time, and per-user activity details such as how many days each person was active and when they were last active.\r\n\r\nNote\r\n\r\nThis report covers Planner Usage only for basic and premium plans. Planner Agent is included in the Microsoft Copilot Agents report: [Microsoft 365 Copilot Agents reports](microsoft-365-copilot-agents-new?view=o365-worldwide).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/planner-activity?view=o365-worldwide",
             "bodySha256": "a779d30526d59b031e123d8bf911398a3f787c789863cbcef9e89182ca3e5929",
-            "reviewedAt": "2026-11-16T02:15:20.536372+00:00"
+            "reviewedAt": "2026-12-17T02:32:11.042505+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/activity-reports?view=o365-worldwide",
           "title": "Microsoft 365 管理センターの使用状況レポートの概要",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:24.006442+00:00",
-          "bodySha256": "764cee6f386a8d8ce292399f7f06668261ef0dccb54ee23ffeac0dadaf22f9d8",
+          "checkedAt": "2026-12-17T02:32:16.729697+00:00",
+          "bodySha256": "733c01f42dab819289e0250ffa129c0c258e04b9ef097d29fa67bd5836b170b9",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -16935,8 +16935,8 @@
             "score": 1.2,
             "articleExcerpt": "worldwide) | Yes | Yes | Yes | Yes | N/A^1^ |\r\n| [Microsoft Teams team activity](microsoft-teams-usage-activity?view=o365-worldwide) | Yes | Yes | Yes | Yes | N/A^1^ |\r\n| [Viva Engage activity](viva-engage-activity-report-ww?view=o365-worldwide) | Yes | Yes | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Viva Engage device usage](viva-engage-device-usage-report-ww?view=o365-worldwide) | Yes | Yes | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Viva Engage groups activity](viva-engage-groups-activity-report-ww?view=o365-worldwide) | Yes | Yes | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Forms activity](forms-activity-ww?view=o365-worldwide) | Yes | Yes | N/A^1^ | N/A^1^ | N/A^1^ |\r\n| [Dynamics 365 Customer Voice activity](forms-pro-activity-ww?view=o365-worldwide) | Yes | Yes | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Skype for Business Online activity](/en-us/SkypeForBusiness/skype-for-business-online-reporting/activity-report) | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Skype for Business Online conference organized activity](/en-us/SkypeForBusiness/skype-for-business-online-reporting/conference-organizer-activity-report) | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Skype for Business Online conference participant activity](/en-us/SkypeForBusiness/skype-for-business-online-reporting/conference-participant-activity-report) | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Skype for Business Online peer-to-peer activity](/en-us/SkypeForBusiness/skype-for-business-online-reporting/peer-to-peer-activity-report) | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Viva Learning activity](viva-learning-activity?view=o365-worldwide) | Yes | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n| [Viva Insights activity](viva-insights-activity?view=o365-worldwide) | Yes | Yes | N/A^1^ | N/A^1^ | N/A^2^ |\r\n| [Planner activity](planner-activity?view=o365-worldwide) | Yes | Yes | Yes | Yes | N/A^2^ |\r\n| [Project activity](project-activity?view=o365-worldwide) | Yes | Yes | N/A^1^ | N/A^1^ | N/A^2^ |\r\n| [Visio activity](visio-activity?view=o365-worldwide) | Yes | Yes | N/A^1^ | N/A^1^ | N/A^2^ |\r\n| [Viva Goals activity](viva-goals-activity?view=o365-worldwide) | Yes | N/A^2^ | N/A^2^ | N/A^2^ | N/A^2^ |\r\n\r\nN/A^1^: The report wil",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/activity-reports?view=o365-worldwide",
-            "bodySha256": "10bf76aac866a5fe823f95cd4ac9ca1fa1149336080ee538dde1dbf26a003962",
-            "reviewedAt": "2026-11-16T02:15:24.006517+00:00"
+            "bodySha256": "7b46ec70b92054db42b142d43d2cdd9a021d3f99e41413b8c4f42528520238b6",
+            "reviewedAt": "2026-12-17T02:32:16.729761+00:00"
           }
         }
       ],
@@ -16966,7 +16966,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:15:24.006524+00:00",
+      "nextAttemptAt": "2027-01-16T02:32:16.729768+00:00",
       "variants": {}
     },
     "MC1466760": {
@@ -17325,14 +17325,14 @@
             "040b36b9e17ca349342ff7a16052c1d0ac159e96a176e36bc23f1aab74b66feb"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:15:24.332164+00:00",
+          "checkedAt": "2026-12-17T02:32:17.005509+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/how-to-mfa-registration-campaign",
               "title": "登録キャンペーンを実行してパスキーまたはMicrosoft Authenticatorを設定する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-12T03:04:20.089787+00:00",
-              "bodySha256": "2b30c526296fa2c74adfafeac49c5c9f104823a7d4cbfcdd5c29b24e169d8ea8",
+              "checkedAt": "2026-12-12T17:16:53.729838+00:00",
+              "bodySha256": "9a0d4349ad05a7c9469966b5649983a0cde37792879dd1a64fe83d52ade3c0e6",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -17352,41 +17352,10 @@
                 "coverage": 1.0,
                 "platforms": [],
                 "score": 1.2,
-                "articleExcerpt": "# Run a registration campaign to set up a passkey or Microsoft Authenticator\r\n\r\nThe registration campaign allows you to nudge users to set up a passkey or Microsoft Authenticator during sign-in. When a user performs an interactive sign-in with multifactor authentication (MFA), they can be prompted to set up the targeted authentication method. You can include or exclude users or groups to control who gets nudged and create targeted campaigns that move users from less secure authentication methods to passkeys or Authenticator.\r\n\r\nThe registration campaign supports two authentication methods:\r\n\r\n- **Passkey (FIDO2)**: Nudges users to register a passkey.\r\n- **Authenticator**: Nudges users to download and set up Authenticator for push notifications.\r\n\r\nThe registration campaign can target one authentication method at a time.\r\n\r\n",
+                "articleExcerpt": "# Run a registration campaign to set up a passkey or Microsoft Authenticator\r\n\r\nThe registration campaign allows you to nudge users to set up a passkey or Microsoft Authenticator during sign-in. When a user performs an interactive sign-in with multifactor authentication (MFA), they can be prompted to set up the targeted authentication method. You can include or exclude users or groups to control who gets nudged and create targeted campaigns that move users from less secure authentication methods to passkeys or Authenticator.\r\n\r\nThe registration campaign supports two authentication methods:\r\n\r\n- **Passkey (FIDO2)**: Nudges users to register a passkey.\r\n- **Authenticator**: Nudges users to download and set up Authenticator for push notifications.\r\n\r\nThe registration campaign can target one authentication method at a time.\r\n\r\nImportant\r\n\r\nIf passkeys are automatically enabled and your registration campaign changes to **Microsoft managed**, these changes are part of the retirement of Microsoft-provided SMS and voice authentication. Users enabled for SMS or voice are automatically enabled for passkeys and targeted for passkey registration. You can temporarily opt out of this automatic passkey enablement and registration campaign rollout. For instructions and the limits of the opt-out, see [Temporarily opt out of automatic passkey enablement](concept-sms-voice-retirement#temporarily-opt-out-of-the-automatic-passkey-enablement). The temporary opt-out doesn't exempt users from enforcement on their applicable retirement date.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/how-to-mfa-registration-campaign",
-                "bodySha256": "77d8ac07c887c1da73eecaf8a2328cf034b613fcea2f56dd5aa54528b8dfba11",
-                "reviewedAt": "2026-11-16T02:15:24.340991+00:00"
-              }
-            },
-            {
-              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-sms-voice-retirement",
-              "title": "既定でのパスキーと、Microsoftが提供する SMS および音声認証の廃止",
-              "locale": "ja-jp",
-              "checkedAt": "2026-10-22T00:43:51.140481+00:00",
-              "bodySha256": "065e40588dae2ff7ec7f6dd578d03180d34e4c6e384f459b3bc2d7385849e5b9",
-              "localeEvidence": "GET locale metadata and fetched article body",
-              "localeFallback": [],
-              "source": "automatic_learn_search",
-              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
-              "featureEvidence": {
-                "product": "entra",
-                "matchedTerms": [
-                  "campaign",
-                  "passkey",
-                  "registration"
-                ],
-                "requiredFeatureTerms": [
-                  "campaign",
-                  "passkey",
-                  "registration"
-                ],
-                "coverage": 1.0,
-                "platforms": [],
-                "score": 1.0,
-                "articleExcerpt": "### 2. Move users to passkeys\r\n\r\nPasskeys are the default phishing-resistant credential for Microsoft Entra ID. They're tied to a device or a synced credential store, use cryptographic keys instead of shared secrets, and are resistant to phishing, SIM-swap, and replay attacks.\r\n\r\nMicrosoft Entra ID supports two types of [passkeys](concept-authentication-passkeys-fido2):\r\n\r\n- [Synced passkeys](concept-authentication-passkeys-fido2#types-of-passkeys) — passkeys saved to a platform credential manager (such as iCloud Keychain, or Google Password Manager) and synced across the user's devices. Best for users who already use a platform credential manager.\r\n- [Device bound passkey](howto-authentication-passwordless-security-key-windows) — the passkey is created and stored on a user's device, such as Passkey in Microsoft Authenticator, Entra Passkey on Windows, FIDO2 hardware security key, and so on.\r\n\r\nTo enable passkeys for your tenant and plan your rollout, see [Plan a passkey deployment in Microsoft Entra ID](how-to-deploy-phishing-resistant-passwordless-authentication) and [Enable passkeys (FIDO2) for your organization](how-to-authentication-passkeys-fido2).\r\n\r\nTo view the full list of passwordless authentication methods that Entra ID supports, see [Microsoft authentication overview](overview-authentication).\r\n\r\nImportant\r\n\r\nOn September 1, 2026, users enabled for SMS or Voice in the Entra Authentication Methods Policy (AMP), or in legacy MFA settings, will be auto-enabled for passkeys in AMP. These in scope users will be put into a passkey profile allowing all types of passkeys. Your Registration Campaign settings will be set to Microsoft Managed state targeting passkeys, and will automatically bring these users into scope.\r\n\r\nWhen these users next sign-in and complete MFA, the registration campaign will nudge them to register a passkey. By default, users will have unlimited snoozes of the nudge prompt. If you do not want this to occur, move users out of SMS or Voice in AMP before September 1st.\r\n\r\n",
-                "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
-                "bodySha256": "94edf8bd9d7b4cb31748634d2e9ef097b3cc5b79372e9fa645c11153c92054c2",
-                "reviewedAt": "2026-11-16T02:15:24.343843+00:00"
+                "bodySha256": "119566c5a29b0bc6ef33406a67f755250ddb2063ec49ef66d36d47c4b37881d7",
+                "reviewedAt": "2026-12-17T02:32:17.012482+00:00"
               }
             }
           ],
@@ -17402,12 +17371,6 @@
               "source": "reviewed_candidate",
               "decision": "adopted",
               "score": 1.2
-            },
-            {
-              "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
-              "source": "automatic_learn_search",
-              "decision": "adopted",
-              "score": 1.0
             }
           ],
           "searchEvidenceKey": "search:Microsoft entra passkey registration campaign",
@@ -17416,7 +17379,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:15:24.343850+00:00"
+          "nextAttemptAt": "2027-01-16T02:32:17.012491+00:00"
         }
       }
     },
@@ -17951,13 +17914,13 @@
         "0994427f08edc387428087793507087788b7db088c7703fbf2eedda39f92dc9c"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:15:28.129267+00:00",
+      "checkedAt": "2026-12-17T02:32:17.280678+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/activity-reports/browser-usage-report?view=o365-worldwide",
           "title": "Microsoft Browser 使用状況レポート",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:34.474122+00:00",
+          "checkedAt": "2026-12-17T02:32:24.641477+00:00",
           "bodySha256": "ff455ee325a34a9ccd02e2c71883528137da8ff297e90f85bc15dc41f3b2e75d",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -17982,7 +17945,7 @@
             "articleExcerpt": "# Microsoft Browser usage report\r\n\r\nThe Microsoft Browser usage report shows if users access Microsoft 365 online services through Microsoft Edge. This report insight can help you migrate your organization to Microsoft Edge. Usage reporting is based on an aggregate count of users in your organization that sign in to their Microsoft 365 account and use the Microsoft Edge browser to access Microsoft 365 services.\r\n\r\nFor general information about usage reports in the Microsoft 365 admin center, and to see a list of all available reports, see [Microsoft 365 admin center usage reports overview](activity-reports?view=o365-worldwide).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/browser-usage-report?view=o365-worldwide",
             "bodySha256": "d4f0a9d3bfc8f1256943ead8ebf6a95f76f1cb0a03684f538fe9daa12194df2d",
-            "reviewedAt": "2026-11-16T02:15:34.474165+00:00"
+            "reviewedAt": "2026-12-17T02:32:24.641518+00:00"
           }
         }
       ],
@@ -18011,7 +17974,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:15:34.474172+00:00",
+      "nextAttemptAt": "2027-01-16T02:32:24.641525+00:00",
       "variants": {}
     },
     "MC1473151": {
@@ -18379,13 +18342,13 @@
             "4448c595ad0bafb84fbfde59171c7b8d7bec7ecbce8093176a4d03fc6fec9243"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:15:34.789801+00:00",
+          "checkedAt": "2026-12-17T02:32:24.915604+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/companions/companion-app-retirement",
               "title": "Microsoft 365 コンパニオン アプリの廃止",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:02:07.555921+00:00",
+              "checkedAt": "2026-12-16T13:44:37.730556+00:00",
               "bodySha256": "af9c8d2ddee61fb809dd264d96e7e52cbfd916951f2737098fa7a24857fb9fd2",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -18405,14 +18368,14 @@
                 "articleExcerpt": "# Microsoft 365 companion apps retirement\r\n\r\nMicrosoft will retire the following Microsoft 365 companion apps on December 16, 2026:\r\n\r\n- Calendar companion\r\n- People companion\r\n- Files companion\r\n\r\nMicrosoft provided the companion apps at no extra cost with eligible Microsoft 365 or Office 365 licenses.\r\n\r\nThe companion apps were an additional way to find calendar information, people, and files. Removing them doesn't delete or affect any existing capabilities or Microsoft 365 data. You can continue finding the same information by using existing Microsoft 365 and Windows experiences.\r\n\r\n**When will the apps retire?**\r\n\r\nThe apps will be fully retired and nonfunctional before December 16, 2026. The apps might be removed sooner, depending on when your organization decides to remove them.\r\n\r\nNote\r\n\r\nTenant admins must remove the companion apps from all devices where they're installed. See the **Guidance for admins** section for instructions.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/companions/companion-app-retirement",
                 "bodySha256": "32dec1d57e0e4719333838d9f95ec6653281b38b9b9f03d4a08a1e8f7135018e",
-                "reviewedAt": "2026-11-16T02:15:34.795236+00:00"
+                "reviewedAt": "2026-12-17T02:32:24.920034+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/companions/overview",
               "title": "Microsoft 365 コンパニオン アプリの概要",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T20:02:11.165114+00:00",
+              "checkedAt": "2026-12-16T13:44:41.361397+00:00",
               "bodySha256": "2661b1d74abe504a16ee3ef6f105b9ff2a3e11cc646d913c9a0b34b6a0f986c9",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -18432,7 +18395,7 @@
                 "articleExcerpt": "# Overview of Microsoft 365 companion apps\r\n\r\nNote\r\n\r\nThe Microsoft 365 companion apps will be retired on December 16, 2026. For more information, see [Microsoft 365 companion app retirement](companion-app-retirement).\r\n\r\nMicrosoft 365 companions are a suite of apps designed to enhance productivity by providing quick access to people, files, and calendar- powered by the Microsoft Graph, directly from the Windows 11 taskbar.\r\n\r\nThe suite includes:\r\n\r\n- **People companion**: Find people in the organization (and others they have communicated with), pin close collaborators to accelerate workflows, and quickly learn about people in current meetings without disrupting workflow.\r\n- **Files companion**: Find your Microsoft 365 files, preview file contents, share files with colleagues, and access recently used documents.\r\n- **Calendar companion**: Access Microsoft 365 calendar, view upcoming events, join meetings, and search appointments directly from the taskbar.\r\n\r\nThese apps integrate seamlessly with Microsoft 365, allowing users to efficiently look up contacts, locate files, manage schedules, and streamline workflows without disruptions.\r\n\r\nLearn more about the companion apps in [Get started with Microsoft 365 companions](https://support.microsoft.com/office/get-started-with-microsoft-365-companions-a27df74a-cc41-4e74-8216-51091dc30194).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/companions/overview",
                 "bodySha256": "6e5c3c3ce52633d8a88b61e68f40d788156e192ce62fa9fd7d449d567b1f255c",
-                "reviewedAt": "2026-11-16T02:15:34.796810+00:00"
+                "reviewedAt": "2026-12-17T02:32:24.921242+00:00"
               }
             }
           ],
@@ -18462,7 +18425,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:15:34.796816+00:00"
+          "nextAttemptAt": "2027-01-16T02:32:24.921247+00:00"
         }
       }
     },
@@ -18912,13 +18875,13 @@
         "5b669b3c42d5f0cbed59934d7987c214908b25aa670273d8d27f74911b43926a"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:15:35.100929+00:00",
+      "checkedAt": "2026-12-17T02:32:25.192116+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/security/security-copilot-inclusion",
           "title": "Microsoft 365 E5および E7 に含まれる顧客のSecurity Copilotについて説明します",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:40.888056+00:00",
+          "checkedAt": "2026-12-17T02:32:30.781897+00:00",
           "bodySha256": "447502ef8f329a7b1b7f3ba7d04771ca6168c156fedecb65406498205ed01e5f",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -18947,7 +18910,7 @@
             "articleExcerpt": "# Learn about Security Copilot for Microsoft 365 E5 and E7 included customers\r\n\r\nAt Ignite 2025, Microsoft announced that Security Copilot agents will be directly built into the flow of work for security teams using Microsoft Defender, Microsoft Entra, Microsoft Intune, and Microsoft Purview.\r\n\r\nWe introduced dozen new agents across these products to bring agentic defense across workflows, enabling autonomous and proactive protection.\r\n\r\n![Image showing security agents in your daily workflow](media/agents-in-workflow.png)\r\n\r\nTo make the agents easily accessible and help security teams get started more quickly, we're excited to announce that Security Copilot will be available to all eligible Microsoft 365 E5 and E7 customers.\r\n\r\nRollout started November 18, 2025, for existing Security Copilot customers with Microsoft 365 E5 as of November 18, 2025, and will continue in the upcoming months for all eligible Microsoft 365 E5 and E7 customers. For more information on what's included, see What capacity is included?.\r\n\r\nMicrosoft 365 E5 and E7 customers who already have Security Copilot can get started today with:\r\n\r\n- Security operations in Microsoft Defender: https://security.microsoft.com\r\n- Data security in Microsoft Purview: https://purview.microsoft.com\r\n- Identity and access in Microsoft Entra: https://entra.microsoft.com\r\n- Endpoint management in Microsoft Intune: https://intune.microsoft.com\r\n\r\nAll other Microsoft 365 E5 and E7 customers can get access to Security Copilot as part of a phased rollout in the upcoming months. Read the FAQ for more information.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/copilot/security/security-copilot-inclusion",
             "bodySha256": "7b7fd930e86ad929ecb28151f9d9c9b03c332fcc407c571fa95f786115d294ea",
-            "reviewedAt": "2026-11-16T02:15:40.888147+00:00"
+            "reviewedAt": "2026-12-17T02:32:30.781979+00:00"
           }
         }
       ],
@@ -18971,7 +18934,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:15:40.888154+00:00",
+      "nextAttemptAt": "2027-01-16T02:32:30.781985+00:00",
       "variants": {}
     },
     "MC1478946": {
@@ -18979,13 +18942,13 @@
         "64cadbad24356155b9e7c2eecfa9618d814beb1d2b3d8dd5d1be3e1499b1e09f"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:15:41.215147+00:00",
+      "checkedAt": "2026-12-17T02:32:31.053060+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/admin-center/cloud-update-enhancements",
           "title": "クラウド更新プログラムに新しい変更が加えられます",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:47.910436+00:00",
+          "checkedAt": "2026-12-17T02:32:38.298601+00:00",
           "bodySha256": "cab915eef8f6cff382348bb866a41b0cd554bc64e91915675d2f59edfe102428",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -19015,14 +18978,14 @@
             "articleExcerpt": "## Extended rollback support for Monthly Enterprise Channel\r\n\r\nNote\r\n\r\nRolling out September 2026.\r\n\r\n| Date added | Message Center | Microsoft 365 |\r\n| --- | --- | --- |\r\n| September 21, 2026 | [MC1478946](https://admin.cloud.microsoft/?ref=MessageCenter/:/messages/MC1478946) | [572673](https://www.microsoft.com/microsoft-365/roadmap?id=572673) |\r\n\r\nWe’re extending rollback support for Monthly Enterprise Channel in cloud update. The enhanced experience gives you more flexibility to choose a rollback target, keep devices rolled back across later releases, and apply newer security updates while you continue to investigate an issue. For more information, see [Pause and rollback](/en-us/microsoft-365-apps/admin-center/cloud-update-pause-rollback).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/cloud-update-enhancements",
             "bodySha256": "db30bfd823bd2a81c5d52aca1d7087d98865fa2c1d2b1e767b9d229b7083392e",
-            "reviewedAt": "2026-11-16T02:15:47.910530+00:00"
+            "reviewedAt": "2026-12-17T02:32:38.298681+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/updates/unified-update-channels",
           "title": "今後のチャネル統合: エンタープライズ チャネル Semi-Annual 月次エンタープライズ チャネルへ",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:51.690012+00:00",
+          "checkedAt": "2026-12-17T02:32:42.248494+00:00",
           "bodySha256": "def9f54bb58e6f431daf491679ee5045e171e227f7213ce7306736e97a1b811c",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -19051,7 +19014,7 @@
             "articleExcerpt": "### What to expect with Cloud Update\r\n\r\n[Cloud Update](/en-us/microsoft-365-apps/admin-center/cloud-update-enhancements) in the [Microsoft 365 Apps admin center](https://config.office.com/) is optimized for this change and is designed to support the transition through inventory, onboarding, and channel change.\r\n\r\n- Cloud Update evaluates devices as Monthly Enterprise Channel after version 2606 is installed.\r\n- If your tenant uses Cloud Update for Monthly Enterprise Channel, eligible devices will become available for Cloud Update management after the transition.\r\n- Devices that onboard may receive a second update notification in July to complete the channel change to Monthly Enterprise Channel.\r\n- Existing Cloud Update configuration continues to apply, including update profiles, rollout waves, exclusion windows, pause, rollback, and device exclusions.\r\n- If specific devices should not be managed through Cloud Update, use existing controls in Cloud Update, such as [exclusion groups](/en-us/microsoft-365-apps/admin-center/cloud-update-exclusions) or update [profile configuration](/en-us/microsoft-365-apps/admin-center/cloud-update-profiles-channels) changes.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/updates/unified-update-channels",
             "bodySha256": "ac93cf491977b19f2b462404b46e7bdfdf834e44d7e993c66386f69f81efd35c",
-            "reviewedAt": "2026-11-16T02:15:51.690088+00:00"
+            "reviewedAt": "2026-12-17T02:32:42.248557+00:00"
           }
         }
       ],
@@ -19086,7 +19049,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:15:51.690095+00:00",
+      "nextAttemptAt": "2027-01-16T02:32:42.248563+00:00",
       "variants": {}
     },
     "MC1478957": {
@@ -19226,14 +19189,14 @@
         "8294788352658d9606864326a956196f0a8b0421fee50fa19f74f35cab7160d7"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-16T02:15:52.019622+00:00",
+      "checkedAt": "2026-12-17T02:32:42.516451+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-mobile-stable-channel",
           "title": "Microsoft Edge モバイルの Stable チャネルのリリース ノート",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:15:56.974439+00:00",
-          "bodySha256": "3f2c785b4399454e41676b03041d75a21d6033f7acd001fada7dd17e6f5fdd17",
+          "checkedAt": "2026-12-17T02:32:48.687528+00:00",
+          "bodySha256": "e3a25e52fb96adea11d1f39278456060451ee6a6e3272d316cd1c3025a64af27",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "reviewed_candidate",
@@ -19255,16 +19218,16 @@
             "score": 1.0,
             "articleExcerpt": "### General updates\r\n\r\n- **[Android]** Deprecation of Citrix mVPN Support in Microsoft Edge\r\n- **[iOS]** Upgrade Intune SDK to version 21.8.0\r\n- **[iOS & Android]** Upgrade OneAuth SDK to version 11.1.1\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-mobile-stable-channel",
-            "bodySha256": "35ed1b999bb4f2d0ed0751376301bb27500b75caff5f0b2018612f072a0b1ffa",
-            "reviewedAt": "2026-11-16T02:15:56.974581+00:00"
+            "bodySha256": "4b1d1730aa2cc465f737e005c53a515c78bc77081eab3dd19ad868387b97dd6c",
+            "reviewedAt": "2026-12-17T02:32:48.687658+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-mobile-beta-channel",
           "title": "Microsoft Edge モバイル ベータ チャネルのリリース ノート",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-16T02:16:00.680010+00:00",
-          "bodySha256": "a0239b3b95d1447d9c4f4946cefefe9c60cde50eda508c210c23453e01ce0421",
+          "checkedAt": "2026-12-17T02:32:53.309071+00:00",
+          "bodySha256": "fe68251f16626769064d01102b116d3cf42235f05618c2c60ac15a154384109c",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -19286,8 +19249,8 @@
             "score": 1.0,
             "articleExcerpt": "### General updates\r\n\r\n- **[Android]** Deprecation of Citrix mVPN Support in Microsoft Edge\r\n- **[iOS]** Upgrade Intune SDK to version 21.8.0\r\n- **[iOS & Android]** Upgrade OneAuth SDK to version 11.1.1\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-mobile-beta-channel",
-            "bodySha256": "5da59358a2b74640d84728248774fd48bdfc3b2948fca89ae1a74010bc18d782",
-            "reviewedAt": "2026-11-16T02:16:00.680315+00:00"
+            "bodySha256": "f1a4d50e726e3b0b1c6a273767c5efd5d5dd1f5946e5000b91fb8b9de698c155",
+            "reviewedAt": "2026-12-17T02:32:53.309332+00:00"
           }
         }
       ],
@@ -19317,7 +19280,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-16T02:16:00.680324+00:00",
+      "nextAttemptAt": "2027-01-16T02:32:53.309339+00:00",
       "variants": {}
     },
     "MC1478975": {
@@ -19807,14 +19770,14 @@
             "05b479feafd2c32ae28c921e69254393e67b1eef38da87b7b7d5a929fce80422"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-16T02:16:01.012652+00:00",
+          "checkedAt": "2026-12-17T02:32:53.578827+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/third-party-agent-observability",
-              "title": "Microsoft Agent 365 (Frontier)によるサードパーティエージェントの可観測性",
+              "title": "Microsoft Agent 365(プレビュー版)でサードパーティエージェントの活動を監視する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:56:03.142145+00:00",
-              "bodySha256": "f2d5553e295be85c99fbd8fbad6017d287884acbc0ce45db8e1f8751dcb6f69d",
+              "checkedAt": "2026-12-15T22:04:24.735712+00:00",
+              "bodySha256": "7c8da6fce003b6fcf994294c4df2fcb94a6ecd8599d1411ad3f0164c78e0308b",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "reviewed_candidate",
@@ -19839,18 +19802,18 @@
                 "coverage": 0.833,
                 "platforms": [],
                 "score": 1.033,
-                "articleExcerpt": "# Third-party agent observability with Microsoft Agent 365 (Frontier)\r\n\r\nImportant\r\n\r\n- This is a preview feature.\r\n- Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so that customers can get early access and provide feedback.\r\n\r\nImportant\r\n\r\nThis feature is part of [Frontier preview program](https://adoption.microsoft.com/copilot/frontier-program/). Frontier connects you directly with Microsoft’s latest AI innovations. Frontier previews are subject to the existing preview terms of your customer agreements. As these features are still in development, their availability and capabilities may change over time.\r\n\r\nAfter you connect a supported third-party platform and synchronize its agents into the Microsoft 365 agent registry, Microsoft Agent 365 can collect available activity telemetry and present it in a common monitoring experience.\r\n\r\nUse this capability to:\r\n\r\n- View third-party agents alongside Microsoft agents.\r\n- Review sessions and executions.\r\n- Investigate exceptions and runtime behavior.\r\n- Analyze operational trends.\r\n- Review available tool and execution activity.\r\n\r\nFor platform-specific permissions and telemetry setup, see the relevant [Connected platforms](connected-platforms) configuration guide.\r\n\r\n",
+                "articleExcerpt": "# Monitor third-party agent activity in Microsoft Agent 365 (preview)\r\n\r\nImportant\r\n\r\n- This is a preview feature.\r\n- Preview features aren't meant for production use and might have restricted functionality. These features are subject to [supplemental terms of use](/en-us/legal/microsoft-365/supplemental-terms), and are available before an official release so that customers can get early access and provide feedback.\r\n- Preview features are rolling out gradually and might not yet be available in your region.\r\n\r\nAfter Microsoft Agent 365 synchronizes agents from a connected platform, you can see how those agents are used and whether they're working, without signing in to each platform. Agent 365 reads the activity telemetry that the source platform records and shows it on the agent's **Activity** tab, next to your Microsoft agents.\r\n\r\nUse activity data to:\r\n\r\n- Find agents that nobody uses.\r\n- Spot agents that fail often.\r\n- Compare workload across agents and platforms.\r\n\r\nThis article covers the day-to-day monitoring task. For what observability is and which platforms support it, see [Observability](connected-platforms#observability).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/third-party-agent-observability",
-                "bodySha256": "a108dc73227d69e596a885fe72d7de99625db8d11854af837b958a7d8fd5f945",
-                "reviewedAt": "2026-11-16T02:16:01.018570+00:00"
+                "bodySha256": "3f1f491bba4f2f18b485fa579ace4c3b3976de66f52efd84d06466ae33fd9537",
+                "reviewedAt": "2026-12-17T02:32:53.582705+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/microsoft-agent-365/admin/connected-platforms",
-              "title": "Microsoft Agent 365における接続プラットフォーム",
+              "title": "Microsoft Agent 365 (プレビュー版) の接続済みプラットフォーム",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:56:06.683534+00:00",
-              "bodySha256": "b3aabd65a5eef075822169a5f0367d80a8ff691164580f033af56d47faf1932a",
+              "checkedAt": "2026-12-15T22:04:28.508313+00:00",
+              "bodySha256": "0e827e59af3cbb56f9f07cecd018a60cca0f4b31a459dc5a32253065d027a2af",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -19875,10 +19838,10 @@
                 "coverage": 0.833,
                 "platforms": [],
                 "score": 1.033,
-                "articleExcerpt": "# Connected platforms in Microsoft Agent 365\r\n\r\nUse the **Connected platforms** page to connect supported third-party agent platforms to Microsoft Agent 365. After you create a connection, Agent 365 can discover supported agents and add them to the Microsoft 365 agent registry. Synchronization, management, and observability capabilities vary by platform.\r\n\r\nSetting up a connection is a shared task:\r\n\r\n- The **Agent 365 AI administrator** creates and manages the connection in the Microsoft 365 admin center.\r\n- The **platform administrator** creates the source-platform credentials, grants the required permissions, and enables platform-side telemetry when applicable.\r\n\r\n",
+                "articleExcerpt": "### Observability\r\n\r\nObservability is the ability to see what an agent does while it runs. For connected platforms, Agent 365 reads activity telemetry that the source platform already records, such as agent sessions, exceptions, runtime, and tool calls. Agent 365 shows this data on the agent's **Activity** tab in the Microsoft 365 admin center, and it's available to **Defender Alerts & insights**.\r\n\r\nObservability helps you answer operational questions that an inventory can't, such as whether an agent is used, whether it fails, and which tools it calls.\r\n\r\nKeep these points in mind:\r\n\r\n- Agent 365 doesn't create telemetry. The platform administrator must turn on telemetry in the source platform, such as trace capture or log export. The configuration guide for each platform lists the required steps.\r\n- The metrics available differ by platform. To view activity and learn what each metric means for third-party agents, see [Monitor third-party agent activity (preview)](third-party-agent-observability).\r\n- Reading telemetry can incur data access or query charges from the source platform's provider.\r\n- You can turn collection on or off for each connection. See [Turn observability data collection on or off (preview)](manage-platform-connections#turn-observability-data-collection-on-or-off-preview).\r\n\r\nWhen observability is **Coming soon** for a platform, synchronized agents still appear in the agent registry, but their **Activity** tab doesn't show data. Use the source platform's own monitoring tools until support is available.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/connected-platforms",
-                "bodySha256": "81cb1c091ea2b9b85dfbc346781b11f228c33fa4593857b33568ff897ebcefb3",
-                "reviewedAt": "2026-11-16T02:16:01.021353+00:00"
+                "bodySha256": "94bc94c1ef57f5add7fb8fcaf071aa57e06b175a64aff0ee92cdea3193931566",
+                "reviewedAt": "2026-12-17T02:32:53.586391+00:00"
               }
             }
           ],
@@ -19908,7 +19871,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-16T02:16:01.021363+00:00"
+          "nextAttemptAt": "2027-01-16T02:32:53.586397+00:00"
         }
       }
     },
@@ -25200,38 +25163,279 @@
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
       "nextAttemptAt": "2026-12-19T22:19:03.247919+00:00",
       "variants": {}
+    },
+    "MC1596381": {
+      "sourceHashes": [
+        "eda08314be45b9a1dbc429b559f0c2a542a249151adc4835231e66ab4149b713"
+      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-17T02:30:45.466140+00:00",
+      "documents": [],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft retirement messages files profile cards",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [],
+      "searchEvidenceKey": "search:Microsoft retirement messages files profile cards",
+      "searchedQueries": [
+        "Microsoft retirement messages files profile cards",
+        "microsoft messages files profile cards",
+        "microsoft retirement messages files profile"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2026-12-20T02:30:50.602917+00:00",
+      "variants": {}
+    },
+    "MC1596378": {
+      "sourceHashes": [
+        "6ae842d22bacc2d7fd9938c8acde212d6a1f386f3c6a3fae7bd1e20e07db1b96"
+      ],
+      "status": "verified",
+      "checkedAt": "2026-12-17T02:30:50.874855+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/relaunchnotification",
+          "title": "RelaunchNotification",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-17T02:30:58.773382+00:00",
+          "bodySha256": "559ced6ab42e5f128c1915406e8a1710ead7353c6955e85203ab12c33d17691a",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "explicit_message_link",
+          "rationale": "Explicit official article from this approved notification.",
+          "featureEvidence": {
+            "product": "edge",
+            "matchedTerms": [
+              "apply",
+              "away",
+              "idle",
+              "pending"
+            ],
+            "requiredFeatureTerms": [
+              "apply",
+              "away",
+              "idle",
+              "pending"
+            ],
+            "coverage": 1.0,
+            "platforms": [],
+            "score": 1.0,
+            "articleExcerpt": "## Description\r\n\r\nNotify users that they need to restart Microsoft Edge to apply a pending update.\r\n\r\nIf you don't configure this policy, Microsoft Edge adds a recycle icon at the far right of the top menu bar to prompt users to restart the browser to apply the update.\r\n\r\nIf you enable this policy and set it to 'Recommended', a recurring warning prompts users that a restart is recommended. Users can dismiss this warning and defer the restart.\r\n\r\nIf you set the policy to 'Required', a recurring warning prompts users that the browser will be restarted automatically as soon as a notification period passes. The default period is seven days. You can configure this period with the [RelaunchNotificationPeriod](relaunchnotificationperiod) policy.\r\n\r\nIf you set the policy to 'Smart', Microsoft Edge attempts to restart while the user is idle or away. If idle restart does not occur, the browser shows a required restart warning in the final hour of the notification period. The default period is seven days. You can configure this period with the [RelaunchNotificationPeriod](relaunchnotificationperiod) policy. Users have at least one hour after this warning appears before the browser restarts automatically, including when the warning appears after the notification period ends. 'Smart' behaves like 'Required' on platforms that can't restart on idle.\r\n\r\nThe user's session is restored when the browser restarts.\r\n\r\nPolicy options mapping:\r\n\r\n- Recommended (1) = Recommended - Show a recurring prompt to the user indicating that a restart is recommended\r\n- Required (2) = Required - Show a recurring prompt to the user indicating that a restart is required\r\n- Smart (5) = Smart - Restart when the user is idle or away, or automatically after a required restart warning\r\n\r\nUse the preceding information when configuring this policy.\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/relaunchnotification",
+            "bodySha256": "3580587d9befe8886f88f255e61a52877456b1cbf30062dd9fee97f557dd46c7",
+            "reviewedAt": "2026-12-17T02:30:58.773426+00:00"
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-policies/relaunchnotificationperiod",
+          "title": "RelaunchNotificationPeriod",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-17T02:31:02.966789+00:00",
+          "bodySha256": "27b2cae0f8db65413b89ad5ab76df5fdfb698443fccb6685ed0aeba3dc035d4b",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "explicit_message_link",
+          "rationale": "Explicit official article from this approved notification.",
+          "featureEvidence": {
+            "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-policies/relaunchnotificationperiod",
+            "bodySha256": "aaa045e96c63f7c069569ca079ff3b2ecf5e4cee8e1a45cfbd2e4cf3ff13d808",
+            "reviewedAt": "2026-12-17T02:31:02.966827+00:00"
+          }
+        }
+      ],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft edge users",
+      "explicitUrls": [
+        "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotification",
+        "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotificationperiod"
+      ],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [
+        {
+          "url": "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotification",
+          "source": "explicit_message_link",
+          "decision": "adopted",
+          "score": 1.0
+        },
+        {
+          "url": "https://learn.microsoft.com/deployedge/microsoft-edge-policies/relaunchnotificationperiod",
+          "source": "explicit_message_link",
+          "decision": "adopted"
+        }
+      ],
+      "searchEvidenceKey": "search:Microsoft edge users",
+      "searchedQueries": [
+        "Microsoft edge users",
+        "edge users"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-16T02:31:02.966834+00:00",
+      "variants": {}
+    },
+    "MC1596377": {
+      "sourceHashes": [
+        "ad0a54e82d0ba6844cd0fb20c88757bbf2cbdbc0c44dd288c391fe11b0372e86"
+      ],
+      "status": "verified",
+      "checkedAt": "2026-12-17T02:31:03.238341+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-channels",
+          "title": "Microsoft Edge チャネルの概要",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-17T02:31:09.381912+00:00",
+          "bodySha256": "239400b612c71ed60377fee4f4603825be334d7a33e4518caa589b290b3d6a2d",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "explicit_message_link",
+          "rationale": "Explicit official article from this approved notification.",
+          "featureEvidence": {
+            "product": "edge",
+            "matchedTerms": [
+              "channel",
+              "extended",
+              "stable"
+            ],
+            "requiredFeatureTerms": [
+              "channel",
+              "extended",
+              "stable"
+            ],
+            "coverage": 1.0,
+            "platforms": [
+              "mac"
+            ],
+            "score": 1.0,
+            "articleExcerpt": "##### Opting in to Extended Stable on macOS\r\n\r\nEnable the [Target Channel](/en-us/deployedge/microsoft-edge-edgeupdater-policies-mac#targetchannel) policy and set it to 'Extended Stable'. For more information, see our guide on [configuring Microsoft Edge for macOS](/en-us/deployedge/configure-microsoft-edge-on-mac).\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-channels",
+            "bodySha256": "e4826a7ebc5f80540f2e3279c5b93ea68c8a77a00e35576a748f3ef6904c3dd9",
+            "reviewedAt": "2026-12-17T02:31:09.381979+00:00"
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-edgeupdater-policies-mac",
+          "title": "Microsoft Edge - macOS の EdgeUpdater ポリシー",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-17T02:31:13.653183+00:00",
+          "bodySha256": "0e159cd92f6506801b035e3f57d8512b308973125a7b0c32c9b553b8ca279ea9",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "explicit_message_link",
+          "rationale": "Explicit official article from this approved notification.",
+          "featureEvidence": {
+            "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-edgeupdater-policies-mac",
+            "bodySha256": "0479a60c6c8b6d97b60191cdf3206ee9f593339e7a9aa18a93729bada0e3ad09",
+            "reviewedAt": "2026-12-17T02:31:13.653237+00:00"
+          }
+        },
+        {
+          "url": "https://learn.microsoft.com/ja-jp/deployedge/microsoft-edge-relnote-beta-channel",
+          "title": "Microsoft Edge Beta チャネルのリリースノート",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-16T13:45:42.929300+00:00",
+          "bodySha256": "e185618f23fe268d706597018d19a906b251839e646617351066f5fc47f96f25",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "automatic_learn_search",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "edge",
+            "matchedTerms": [
+              "channel",
+              "extended",
+              "stable"
+            ],
+            "requiredFeatureTerms": [
+              "channel",
+              "extended",
+              "stable"
+            ],
+            "coverage": 1.0,
+            "platforms": [
+              "mac"
+            ],
+            "score": 1.0,
+            "articleExcerpt": "### Feature updates\r\n\r\n- **Qualified website identity information.** Microsoft Edge will support Qualified Website Authentication Certificates (QWACs), allowing users to view verified organization identity information in Page Info for websites that successfully complete qualified certificate verification. This provides additional website identity information alongside existing HTTPS connection security. Users can manually check for updates to the PKI Metadata component at `edge://components`.\r\n- **Smarter and faster update application.** Microsoft Edge can now apply pending updates when your browser is idle. We've updated the [RelaunchNotification](/en-us/deployedge/microsoft-edge-policies/relaunchnotification) policy to allow you to manage idle restarts for your organization.\r\n- **Extended Stable channel support for macOS.** Organizations managing macOS devices will be able to select the Microsoft Edge Extended Stable channel starting in Microsoft Edge 160, providing a slower 8-week major release cycle, compared to the two-week major release cycle for Stable.\r\n- **Copilot actions directly in Edge context menus.** Eligible Microsoft Entra ID users can access an embedded Copilot composer and contextual quick actions, including summarization, explanation, and rewriting, directly from supported Edge right-click menus. Existing administrator policies, page-context consent, and DLP protections continue to apply.\r\n- **Improved Strong Password Suggestions.** The password-generation experience has been improved with a redesigned dialog that makes strong passwords easier to accept during signup and password changes. The update introduces clearer actions, pre-fills suggested passwords and removes the password-strength indicator while preserving existing sign-in eligibility, password-saving behavior, and enterprise policy controls. Administrators can manage availability through the existing [PasswordGeneratorEnabled](/en-us/deployedge/microsoft-edge-policies/passwordgeneratorenabled) policy. **Note:** This is a controlled feature rollout. If you don't see this change, check back as we continue the rollout.\r\n- **Select Password from the context menu.** Users can now manuall",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-relnote-beta-channel",
+            "bodySha256": "dc0a378ca3440c320ff7fb401ced54fc85b0af07ebc29b391e973d04d9c0a7b0",
+            "reviewedAt": "2026-12-17T02:31:13.673335+00:00"
+          }
+        }
+      ],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft edge macos channel support",
+      "explicitUrls": [
+        "https://learn.microsoft.com/deployedge/microsoft-edge-channels",
+        "https://learn.microsoft.com/deployedge/microsoft-edge-edgeupdater-policies-mac"
+      ],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [
+        {
+          "url": "https://learn.microsoft.com/deployedge/microsoft-edge-channels",
+          "source": "explicit_message_link",
+          "decision": "adopted",
+          "score": 1.0
+        },
+        {
+          "url": "https://learn.microsoft.com/deployedge/microsoft-edge-edgeupdater-policies-mac",
+          "source": "explicit_message_link",
+          "decision": "adopted"
+        },
+        {
+          "url": "https://learn.microsoft.com/deployedge/microsoft-edge-relnote-beta-channel",
+          "source": "automatic_learn_search",
+          "decision": "adopted",
+          "score": 1.0
+        }
+      ],
+      "searchEvidenceKey": "search:Microsoft edge macos channel support",
+      "searchedQueries": [
+        "Microsoft edge macos channel support"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-16T02:31:13.673343+00:00",
+      "variants": {}
     }
   },
   "audit": {
-    "uniqueMessages": 189,
-    "snapshotOccurrences": 5300,
-    "snapshots": 62,
+    "uniqueMessages": 192,
+    "snapshotOccurrences": 5388,
+    "snapshots": 63,
     "publicationStart": "2025-01-22T02:03:58+00:00",
-    "publicationEnd": "2026-12-09T23:27:58+00:00",
-    "checkedAt": "2026-12-16T22:22:39.455028+00:00",
+    "publicationEnd": "2026-12-16T23:41:50+00:00",
+    "checkedAt": "2026-12-17T02:32:54.028915+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 74,
+      "no_verified_document": 75,
       "not_researched": 0,
-      "verified": 115
+      "verified": 117
     },
     "latestCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 29,
+      "no_verified_document": 30,
       "not_researched": 0,
       "verified": 57
     },
-    "latestTotal": 86,
-    "pendingAttempts": 31,
-    "processedThisRun": 100,
+    "latestTotal": 87,
+    "pendingAttempts": 0,
+    "processedThisRun": 34,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 174,
+      "no_verified_document": 175,
       "not_researched": 0,
-      "verified": 230
+      "verified": 232
     },
     "retrievalErrors": 0,
-    "coverage": "partial",
+    "coverage": "complete",
     "researchVersion": 4
   }
 }
