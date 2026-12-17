@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:40:21.6679623+00:00",
+  "generatedAt": "2026-12-17T16:46:09.7623741+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
   "headline": "Entra認証方式の刷新(SMS/音声廃止・SSPR厳格化)とCopilot管理設定、Edge変更が今週の重点",
   "executiveSummary": "今週は87件のメッセージを確認。最優先はMicrosoft Entraの認証関連変更です。MC1325414はSSPRで明示登録された認証方式のみを要求し、2027年3月に強制開始とされています。MC1536049/MC1528000はMicrosoft提供のSMS・音声認証の廃止に伴いSSPRでも使えなくなる内容で、MC1536049では2027年2月に展開、サインイン廃止後50日の移行期間と記載されています。パスキーの初回MFA登録(MC1450133)やWHfB/macOS PSSOの単独MFA要素化(MC1450134)はタイムライン更新済みです。Copilot関連では、Copilot Coworkの外部メール送信を制御する新しい管理設定(MC1583195)が12月中旬〜下旬にGA展開予定です。Edgeでは新規のMC1596378(RelaunchNotification=Smart時のアイドル再起動)、MC1596377(macOS Extended Stable)、およびMV2拡張機能の廃止(MC1585913、MC1467356。企業向け廃止は2027年1月末開始・4月末完了目標)があります。MC1596381ではプロファイルカードのファイル/メッセージ/ハイライトが2027年4月に廃止開始とされています。抜粋は切り詰められているため、記載のない詳細は不明として元メッセージで確認が必要です。",
@@ -1975,9 +1975,57 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
+    },
+    {
+      "id": "MC1596377",
+      "japaneseTitle": "Edge for macOSがExtended Stableチャンネルに対応",
+      "japaneseFacts": {
+        "change": "Edge バージョン160以降、macOS で8週間サイクルの Extended Stable チャンネルをサポートします。",
+        "impact": "macOS デバイスで Edge を管理する組織が対象です。",
+        "timing": "Worldwide の GA で2027年1月上旬に開始し、2027年1月中旬に完了予定です。",
+        "action": "事前の対応は不要で、利用する場合は TargetChannel ポリシーを Extended Stable に設定します。"
+      },
+      "japaneseDetailedSummary": "Microsoft Edge バージョン160以降、macOS で Extended Stable チャンネルがサポートされます。Stable チャンネルの2週間サイクルに対し、8週間の長いメジャーリリースサイクルを選べます。管理者は TargetChannel ポリシーを Extended Stable に設定して利用できます。切り替えは、インストール済みより高いバージョンの更新が当該チャンネルで提供されたときに有効になります。既定ではダウングレードされず、Stable が最新の Extended Stable より新しい場合は、次の Extended Stable リリースまで機能更新を受け取りませんが、セキュリティと品質更新は適用されます。GA(Worldwide)で2027年1月上旬に開始し、1月中旬に完了予定です。事前の管理者対応は不要です。",
+      "japaneseBodyTranslation": "[内容と理由]\nMicrosoft Edge バージョン160以降、macOS で Microsoft Edge の Extended Stable チャンネルのサポートを導入します。macOS デバイスを管理する組織は、Stable チャンネルの2週間のメジャーリリースサイクルに比べ、8週間というより長いサイクルを選択できます。\n[展開スケジュール]\n• 一般提供(Worldwide):展開は2027年1月上旬に開始し、2027年1月中旬に完了する見込みです。\n[組織への影響]\n影響を受けるユーザー\n• macOS デバイス上で Microsoft Edge を管理している組織。\nプラットフォームとサービス\n• Microsoft Edge for macOS\n今後の動作\n• 管理者は TargetChannel ポリシーを Extended Stable に設定して、Extended Stable チャンネルを選択できます。設定すると、対象の更新が利用可能になった時点で Microsoft Edge は Extended Stable チャンネルに更新されます。\n• Extended Stable への切り替えは、デバイスにインストールされているバージョンより高いバージョン(メジャーまたはマイナー)の更新がそのチャンネルで提供されたときに有効になります。\n• 既定では、Microsoft Edge は以前のバージョンにダウングレードしません。最新の Extended Stable より新しい Stable バージョンが動作しているデバイスは、次の Extended Stable リリースが提供されるまで機能更新を受け取りません。セキュリティと品質の更新は、該当する場合に引き続き提供されます。\n[必要な対応と推奨事項]\n展開前の管理者の対応は不要です。Extended Stable チャンネルのサポートは展開期間中に利用可能になります。このチャンネルを使用したい管理者は、TargetChannel ポリシーを構成することでオプトインできます。\n[詳細情報]\n• Microsoft Edge channel overview | Microsoft Learn\n• Microsoft Edge - EdgeUpdater Policy Documentation - TargetChannel | Microsoft Learn\n[コンプライアンス上の考慮事項]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
+      "sourceCharacterCount": 1920,
+      "sourceTruncated": false,
+      "sourceHash": "327e9cd2588bdf0ec3dff2e657f221413e3cb3c815de5f61f9e6d98ee747c45a",
+      "validatedAt": "2026-12-17T16:46:09.7530420+00:00"
+    },
+    {
+      "id": "MC1596381",
+      "japaneseTitle": "プロファイルカードのハイライト・メッセージ・ファイルを廃止",
+      "japaneseFacts": {
+        "change": "プロファイルカードからファイル、メッセージ、ハイライトの各セクションを廃止します。",
+        "impact": "Microsoft 365 Apps、Outlook、Teams、Web、モバイルでプロファイルカードを使うユーザーが対象です。",
+        "timing": "2027年4月上旬に開始し、2027年4月下旬に完了予定です(Worldwide、GCC、GCC High、DoD)。",
+        "action": "管理者の対応は不要です。該当セクションを使うユーザーへの周知が推奨されます。"
+      },
+      "japaneseDetailedSummary": "Microsoft 365 のプロファイルカードを簡素化する取り組みの一環として、ファイル、メッセージ、ハイライトの各セクションが廃止されます。GA(Worldwide、GCC、GCC High、DoD)で2027年4月上旬に開始し、4月下旬に完了する予定です。対象は Microsoft 365 Apps、Outlook、Teams、Web、モバイルでプロファイルカードを利用するユーザーです。ファイルやメッセージの削除、既存のアクセス権限への影響はなく、その他のプロファイルカード機能は引き続き利用できます。ユーザーは検索でファイルやメッセージを探せ、ハイライトは LinkedIn プロフィールで確認できます。管理者の対応は不要ですが、これらのセクションを日常的に使うユーザーへの周知が推奨されます。",
+      "japaneseBodyTranslation": "[内容と理由]\nプロファイルカード体験を簡素化する継続的な取り組みの一環として、Microsoft 365 のプロファイルカードから「ファイル」「メッセージ」「ハイライト」セクションを廃止します。\n[展開スケジュール]\n• 一般提供(Worldwide、GCC、GCC High、DoD):廃止は2027年4月上旬に開始し、2027年4月下旬に完了する見込みです。\n[組織への影響]\n影響を受けるユーザー\n• ファイル、メッセージ、ハイライトセクションが現在利用可能な、自分や他のユーザーの Microsoft 365 プロファイルカードにアクセスするユーザー。\nプラットフォームとサービス\n• Microsoft 365 Apps\n• Microsoft Outlook\n• Microsoft Teams\n• Web\n• モバイル\n今後の動作\n• サポート対象アプリ全体のプロファイルカードから、ハイライト、メッセージ、ファイルの各セクションを削除します。\n• ユーザーは引き続き Microsoft 365 アプリの検索で関連するファイルやメッセージを見つけられます。\n• ユーザーは LinkedIn プロフィールで人物に関するハイライトや更新情報を確認できます。\n• この変更でファイルやメッセージが削除されたり、既存のアクセス権限が影響を受けたりすることはありません。\n• その他のプロファイルカード機能は引き続き利用できます。\nOutlook on the web に表示される廃止機能\n• ハイライト(Webのみ):プロファイルカードにハイライトセクションが表示されなくなります。\n• メッセージ(Webとモバイル):メッセージセクションが表示されなくなり、このセクションから人物に関連するメッセージを探せなくなります。\n• ファイル(Webとモバイル):ファイルセクションが表示されなくなり、このセクションから人物に関連するファイルを探せなくなります。\n[必要な対応と推奨事項]\n管理者の対応は不要です。特にファイル、メッセージ、ハイライトセクションを日常的に使うユーザーに、この変更を事前に周知することを推奨します。\n[詳細情報]\n• Profile cards in Microsoft 365 | Microsoft Support",
+      "sourceCharacterCount": 1956,
+      "sourceTruncated": false,
+      "sourceHash": "c954c78906491595f3302a275715d5b801de8fe15c0129b55365876e17f3a6ee",
+      "validatedAt": "2026-12-17T16:46:09.7452197+00:00"
+    },
+    {
+      "id": "MC1596378",
+      "japaneseTitle": "Edge:Smart設定時にアイドル中の保留更新を自動適用",
+      "japaneseFacts": {
+        "change": "RelaunchNotification が Smart の場合、Edge はアイドル・離席中に保留更新の適用のため再起動を試みます。",
+        "impact": "RelaunchNotification を Smart に設定している組織が対象で、Recommended/Required のデバイスに変更はありません。",
+        "timing": "Worldwide の GA で2027年1月上旬に開始し、2027年1月中旬に完了予定です。",
+        "action": "展開は自動で、事前の管理者対応は不要です。"
+      },
+      "japaneseDetailedSummary": "RelaunchNotification ポリシーが Smart の場合、Microsoft Edge はユーザーが離席・アイドル状態のときに保留中の更新を適用するため再起動を試みます。アイドル中に再起動されなければ、通知期間の最終1時間に必須の再起動警告を表示します。既定の通知期間は7日で、RelaunchNotificationPeriod ポリシーで変更できます。アイドル再起動非対応のプラットフォームでは Smart は Required と同様に動作します。Recommended または Required のデバイスに変更はありません。GA(Worldwide)で2027年1月上旬に開始し、1月中旬に完了予定です。展開は自動で、事前の管理者対応は不要です。",
+      "japaneseBodyTranslation": "[内容と理由]\nRelaunchNotification ポリシーが Smart に設定されている場合に、ユーザーがアイドル状態または離席中に Microsoft Edge が保留中の更新を適用できるよう更新します。これにより、管理者は組織のアイドル時の再起動を管理できます。\n[展開スケジュール]\n• 一般提供(Worldwide):展開は2027年1月上旬に開始し、2027年1月中旬に完了する見込みです。\n[組織への影響]\n影響を受けるユーザー\n• Microsoft Edge の RelaunchNotification ポリシーを Smart に設定している組織。\nプラットフォームとサービス\n• Microsoft Edge\n今後の動作\n• RelaunchNotification ポリシーを Smart に設定すると、Microsoft Edge はユーザーがアイドルまたは離席中に再起動を試みます。アイドル中に再起動されない場合、通知期間の最終1時間に必須の再起動警告を表示します。\n• 既定の通知期間は7日間です。RelaunchNotificationPeriod ポリシーでこの期間を設定できます。\n• アイドル再起動をサポートしないプラットフォームでは、Smart 設定は Required と同様に動作します。\n• RelaunchNotification ポリシーが Recommended または Required のデバイスでは変更はありません。\n[必要な対応と推奨事項]\nこの展開は自動的に行われます。展開開始前の管理者の対応は不要です。\n[詳細情報]\n• Microsoft Edge Browser Policy Documentation - RelaunchNotification | Microsoft Learn\n• Microsoft Edge Browser Policy Documentation - RelaunchNotificationPeriod | Microsoft Learn\n[コンプライアンス上の考慮事項]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
+      "sourceCharacterCount": 1626,
+      "sourceTruncated": false,
+      "sourceHash": "2ac3eceb02c53604d83e549680b2d9a799495bf20a42b45cb4ecdf49272000c7",
+      "validatedAt": "2026-12-17T16:46:09.7501514+00:00"
     }
   ],
-  "summarySourceHash": "44c6e131a8511dffd69eec4a7f1ddd4ed04c538f268986b241314b8a9356c878",
   "summaryGeneratedAt": "2026-12-17T08:40:21.5515763+00:00",
+  "summarySourceHash": "44c6e131a8511dffd69eec4a7f1ddd4ed04c538f268986b241314b8a9356c878",
   "sourceAgentRunId": "50011793410"
 }
