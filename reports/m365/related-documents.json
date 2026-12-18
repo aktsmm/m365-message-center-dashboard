@@ -17120,14 +17120,14 @@
             "3dc112f000ad3dbd9f16ba76a84d0dfb3631300501f6f6c020188aa533e0bfa3"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-17T22:37:18.337364+00:00",
+          "checkedAt": "2026-12-18T08:42:05.623918+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/copilot/cowork/cowork-create-manage-artifacts",
               "title": "Copilot Cowork (フロンティア) を使用してMicrosoft Copilot Studioアーティファクトを作成および管理する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-17T22:37:24.378773+00:00",
-              "bodySha256": "78bfc77ea1a2f41f09db8690b30e98f54891ead9774da7860da55c831b824b01",
+              "checkedAt": "2026-12-18T08:42:11.174780+00:00",
+              "bodySha256": "bc540d0c1441af357a3820aedfb498110033ab6a6d67aac245d4078562f0aace",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "automatic_learn_search",
@@ -17148,7 +17148,7 @@
                 "articleExcerpt": "# Create and manage Microsoft Copilot Studio artifacts with Copilot Cowork (Frontier)\r\n\r\nThe Copilot Studio skill lets you build and manage Microsoft Copilot Studio agents and workflows within Copilot Cowork, without switching to the Copilot Studio maker portal. Describe what you need in your own words. Cowork then creates or updates the artifact for you in Copilot Studio.\r\n\r\nAn artifact is a reusable item that you create and manage in Copilot Studio, such as an agent or a workflow. A one-time Cowork task ends when the work is done. An artifact keeps working after your Cowork session ends—it runs on its own trigger, serves other people, or carries out an ongoing business process. All artifacts that you create with the Copilot Studio skill live in Copilot Studio. You can open them there anytime for advanced editing, analytics, or administration.\r\n\r\nWith the Copilot Studio skill, you can:\r\n\r\n- **Create artifacts from a description**. Explain the outcome you want, and Cowork drafts an agent or a workflow that delivers it.\r\n- **Find your existing artifacts**. List and locate the agents and workflows in your environment.\r\n- **Edit and validate**. Change an artifact's instructions, steps, knowledge, or actions. Cowork checks your changes for errors before you save them.\r\n- **Compare versions**. Review what changed between your edits and the saved version.\r\n- **Test, publish and turn on**. Test an artifact, publish it, and turn it on when it's ready.\r\n- **Monitor and evaluate**. Review recent runs, check an agent's quality with evaluations, and get a summary of failures with suggested fixes.\r\n\r\nCowork helps you choose the right type of artifact. If your goal needs ongoing reasoning, conversation, or judgment, Cowork recommends an agent. If you need a repeatable process that follows defined steps, triggers, or approvals, Cowork recommends a workflow. When a job needs both, Cowork can recommend an agent that makes decisions and a workflow that carries them out reliably.\r\n\r\nImportant\r\n\r\n- This feature is in preview and is provided under [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/).\r\n- Preview features might have restricted functionality and might ",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-create-manage-artifacts",
                 "bodySha256": "2af67daad47919c12e34500d76410e2b6e0886add1b9305cb0eda851ce542355",
-                "reviewedAt": "2026-11-17T22:37:24.378828+00:00"
+                "reviewedAt": "2026-12-18T08:42:11.174839+00:00"
               }
             }
           ],
@@ -17177,7 +17177,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-17T22:37:24.378834+00:00"
+          "nextAttemptAt": "2027-01-17T08:42:11.174847+00:00"
         }
       }
     },
@@ -25412,7 +25412,7 @@
     "snapshots": 63,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-17T19:15:29.042515+00:00",
+    "checkedAt": "2026-12-18T08:42:11.580599+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 75,
@@ -25427,7 +25427,7 @@
     },
     "latestTotal": 87,
     "pendingAttempts": 0,
-    "processedThisRun": 15,
+    "processedThisRun": 1,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 175,
