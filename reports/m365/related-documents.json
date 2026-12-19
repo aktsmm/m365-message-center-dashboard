@@ -3467,9 +3467,41 @@
           "sourceHashes": [
             "42700a86f02fa482ea5b0115c0f22daeaa84b4ab6f0dcd72bd87e035b5edfea0"
           ],
-          "status": "no_verified_document",
-          "checkedAt": "2026-12-16T13:47:23.418774+00:00",
-          "documents": [],
+          "status": "verified",
+          "checkedAt": "2026-12-19T18:43:43.577923+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-mandatory-multifactor-authentication",
+              "title": "Azure と管理ポータルの必須の多要素認証",
+              "locale": "ja-jp",
+              "checkedAt": "2026-12-19T18:43:43.356248+00:00",
+              "bodySha256": "d6c503565af2044954fa17eadb071407203e7986ccd40cf2b63c35afc1636cd3",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "reviewed_candidate",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "microsoft365",
+                "matchedTerms": [
+                  "authentication",
+                  "enforcement",
+                  "multifactor"
+                ],
+                "requiredFeatureTerms": [
+                  "authentication",
+                  "enforcement",
+                  "multifactor"
+                ],
+                "coverage": 1.0,
+                "platforms": [],
+                "score": 1.2,
+                "articleExcerpt": "s?\r\n\r\n**Answer**: The system enforcement applies to all user accounts, regardless if they are a student account, break-glass account, an administrator account with activated or eligible roles, or any [user exclusions](../conditional-access/policy-all-users-mfa-strength#user-exclusions) that are enabled for them. Each of these account types can perform resource management actions in Azure, posing the same security risk if they are compromised.\r\n\r\n**Question**: Are Microsoft Graph APIs under the scope for Phase 2 enforcement?\r\n\r\n**Answer**: Generally, Microsoft Graph APIs aren't in scope for Azure MFA enforcement. Only requests sent to `https://management.azure.com/` are under scope of enforcement.\r\n\r\n**Question**: If the tenant is only used for testing, is MFA required?\r\n\r\n**Answer**: Yes, every Azure tenant will require MFA, with no exception for test environments.\r\n\r\n**Question**: How does this requirement impact the Microsoft 365 admin center?\r\n\r\n**Answer**: Mandatory MFA will roll out to the Microsoft 365 admin center starting in February 2025. Learn more about the mandatory MFA requirement for the Microsoft 365 admin center on the blog post [Announcing mandatory multifactor authentication for the Microsoft 365 admin center](https://techcommunity.microsoft.com/t5/microsoft-365-blog/microsoft-will-require-mfa-to-access-the-microsoft-365-admin/ba-p/4232568).\r\n\r\n**Question**: Do I need to complete MFA if I choose the option to **Stay signed in**?\r\n\r\n**Answer**: Yes, even if you choose **Stay signed in**, you're required to complete MFA before you can sign in to these applications.\r\n\r\n**Question**: Does the enforcement apply to B2B guest accounts?\r\n\r\n**Answer**: Yes, MFA has to be adhered to either from the partner resource tenant, or the user's home tenant if it's set up properly to send MFA claims to the resource tenant by using cross-tenant access.\r\n\r\n**Question**: Does the enforcement apply to Azure for US Government or Azure sovereign clouds?\r\n\r\n**Answer**: Microsoft enforces mandatory MFA only in the public Azure cloud. Microsoft doesn't currently enforce MFA in Azure for US Government or other Azure sovereign clouds.\r\n\r\n**Question**: How can we comply if w",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication",
+                "bodySha256": "b9949d88adc9b21fed91dcaf06ff920669adede23381eb07c3ee6e12ca74fea5",
+                "reviewedAt": "2026-12-19T18:43:43.584853+00:00"
+              }
+            }
+          ],
           "reviewHash": "ee1241dae00ba3337108cc7afeebe2cec999535166b0c34bdb5a028e1000c919",
           "query": "Microsoft admin center multifactor authentication",
           "explicitUrls": [],
@@ -3480,7 +3512,8 @@
             {
               "url": "https://learn.microsoft.com/entra/identity/authentication/concept-mandatory-multifactor-authentication",
               "source": "reviewed_candidate",
-              "decision": "rejected_feature_or_platform_mismatch"
+              "decision": "adopted",
+              "score": 1.2
             }
           ],
           "searchEvidenceKey": "search:Microsoft admin center multifactor authentication",
@@ -3488,16 +3521,48 @@
             "Microsoft admin center multifactor authentication"
           ],
           "searchSucceeded": true,
-          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-19T13:47:23.424064+00:00"
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2027-01-18T18:43:43.584865+00:00"
         },
         "1d760275ad8a25e462178f98f5c6af7efabb74e6d499d2d02b217afbdd3003f8": {
           "sourceHashes": [
             "1d760275ad8a25e462178f98f5c6af7efabb74e6d499d2d02b217afbdd3003f8"
           ],
-          "status": "no_verified_document",
-          "checkedAt": "2026-12-16T13:47:23.041098+00:00",
-          "documents": [],
+          "status": "verified",
+          "checkedAt": "2026-12-19T18:43:39.633056+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-mandatory-multifactor-authentication",
+              "title": "Azure と管理ポータルの必須の多要素認証",
+              "locale": "ja-jp",
+              "checkedAt": "2026-12-19T18:43:43.356248+00:00",
+              "bodySha256": "d6c503565af2044954fa17eadb071407203e7986ccd40cf2b63c35afc1636cd3",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "reviewed_candidate",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "microsoft365",
+                "matchedTerms": [
+                  "authentication",
+                  "enforcement",
+                  "multifactor"
+                ],
+                "requiredFeatureTerms": [
+                  "authentication",
+                  "enforcement",
+                  "multifactor"
+                ],
+                "coverage": 1.0,
+                "platforms": [],
+                "score": 1.2,
+                "articleExcerpt": "s?\r\n\r\n**Answer**: The system enforcement applies to all user accounts, regardless if they are a student account, break-glass account, an administrator account with activated or eligible roles, or any [user exclusions](../conditional-access/policy-all-users-mfa-strength#user-exclusions) that are enabled for them. Each of these account types can perform resource management actions in Azure, posing the same security risk if they are compromised.\r\n\r\n**Question**: Are Microsoft Graph APIs under the scope for Phase 2 enforcement?\r\n\r\n**Answer**: Generally, Microsoft Graph APIs aren't in scope for Azure MFA enforcement. Only requests sent to `https://management.azure.com/` are under scope of enforcement.\r\n\r\n**Question**: If the tenant is only used for testing, is MFA required?\r\n\r\n**Answer**: Yes, every Azure tenant will require MFA, with no exception for test environments.\r\n\r\n**Question**: How does this requirement impact the Microsoft 365 admin center?\r\n\r\n**Answer**: Mandatory MFA will roll out to the Microsoft 365 admin center starting in February 2025. Learn more about the mandatory MFA requirement for the Microsoft 365 admin center on the blog post [Announcing mandatory multifactor authentication for the Microsoft 365 admin center](https://techcommunity.microsoft.com/t5/microsoft-365-blog/microsoft-will-require-mfa-to-access-the-microsoft-365-admin/ba-p/4232568).\r\n\r\n**Question**: Do I need to complete MFA if I choose the option to **Stay signed in**?\r\n\r\n**Answer**: Yes, even if you choose **Stay signed in**, you're required to complete MFA before you can sign in to these applications.\r\n\r\n**Question**: Does the enforcement apply to B2B guest accounts?\r\n\r\n**Answer**: Yes, MFA has to be adhered to either from the partner resource tenant, or the user's home tenant if it's set up properly to send MFA claims to the resource tenant by using cross-tenant access.\r\n\r\n**Question**: Does the enforcement apply to Azure for US Government or Azure sovereign clouds?\r\n\r\n**Answer**: Microsoft enforces mandatory MFA only in the public Azure cloud. Microsoft doesn't currently enforce MFA in Azure for US Government or other Azure sovereign clouds.\r\n\r\n**Question**: How can we comply if w",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication",
+                "bodySha256": "b9949d88adc9b21fed91dcaf06ff920669adede23381eb07c3ee6e12ca74fea5",
+                "reviewedAt": "2026-12-19T18:43:43.356337+00:00"
+              }
+            }
+          ],
           "reviewHash": "ee1241dae00ba3337108cc7afeebe2cec999535166b0c34bdb5a028e1000c919",
           "query": "Microsoft admin center multifactor authentication",
           "explicitUrls": [],
@@ -3508,7 +3573,8 @@
             {
               "url": "https://learn.microsoft.com/entra/identity/authentication/concept-mandatory-multifactor-authentication",
               "source": "reviewed_candidate",
-              "decision": "rejected_feature_or_platform_mismatch"
+              "decision": "adopted",
+              "score": 1.2
             }
           ],
           "searchEvidenceKey": "search:Microsoft admin center multifactor authentication",
@@ -3516,8 +3582,8 @@
             "Microsoft admin center multifactor authentication"
           ],
           "searchSucceeded": true,
-          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-19T13:47:23.046416+00:00"
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2027-01-18T18:43:43.356343+00:00"
         }
       }
     },
@@ -11882,9 +11948,43 @@
       "sourceHashes": [
         "cba844aa786b3667220731ca7d94a3f2410ec90287528572ddc1e6eaee6b906e"
       ],
-      "status": "no_verified_document",
-      "checkedAt": "2026-12-16T13:45:49.372382+00:00",
-      "documents": [],
+      "status": "verified",
+      "checkedAt": "2026-12-19T18:43:33.421986+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/copilot/improve/release-notes",
+          "title": "Microsoft 365 Copilot のリリース ノート",
+          "locale": "ja-jp",
+          "checkedAt": "2026-12-15T22:04:45.824762+00:00",
+          "bodySha256": "d7a90b1481f0244c3ed967dcaee44b396695f042270c1a89a3fe88914025d34b",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "automatic_learn_search",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "copilot",
+            "matchedTerms": [
+              "capture",
+              "mobile",
+              "notes",
+              "voice"
+            ],
+            "requiredFeatureTerms": [
+              "capture",
+              "mobile",
+              "notes",
+              "voice"
+            ],
+            "coverage": 1.0,
+            "platforms": [],
+            "score": 1.0,
+            "articleExcerpt": "### Microsoft 365 Copilot app\r\n\r\n- **Record in the Microsoft 365 Copilot mobile app** [Android, iOS]\r\n\r\n    With a Microsoft 365 Copilot license, users can use Record in the Microsoft 365 Copilot mobile app to capture in-person conversations or voice notes and get an AI-generated transcript and summary in Copilot Chat. Users can access Record from the plus (+) menu in the Copilot Chat prompt box or by long-pressing the Dictate button.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Record is available in the Microsoft 365 Copilot mobile app through the plus (+) menu in the Copilot Chat prompt box or by long-pressing the Dictate button. Users can capture conversations and voice notes for up to 120 minutes, with recording continuing in the background when switching between apps. Recordings are uploaded to the user's OneDrive for Business before Copilot generates a transcript and summary in Copilot Chat.\r\n\r\n    **Why:** This change makes it easier to capture and organize spoken information. Users can record conversations and voice notes, generate transcripts and summaries, and revisit important information without manually taking notes.\r\n\r\n    **Try this:**\r\n\r\n    1. Open the Microsoft 365 Copilot mobile app.\r\n    2. Tap the plus (+) button in the Copilot Chat prompt box and select Record, or long-press the Dictate button.\r\n    3. Stop the recording to get a transcript and summary in Copilot Chat\r\n\r\n    **Why this matters:** Record helps users turn in-person conversations and spoken ideas into transcripts and summaries that make important information easier to review.\r\n\r\n    **Business impact:** Teams can document and share meeting discussions more efficiently, reducing the risk of losing important information from in-person conversations.\r\n\r\n    **Personal impact:** Users can capture and organize spoken ideas without manually transcribing conversations or taking detailed notes.\r\n\r\n    **Learn:**[What's New in Microsoft Copilot: September 2026](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--september-2026/4559107)\r\n\r\n- **Add Search results as references to your Copilot Workspaces in the Microsoft 365 Copilot ap",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/copilot/improve/release-notes",
+            "bodySha256": "da96299dbbfd6b2a9a8b52413e98deafd09a3662cdd886077cd9c55ae1268ae8",
+            "reviewedAt": "2026-12-19T18:43:37.596348+00:00"
+          }
+        }
+      ],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot mobile voice notes",
       "explicitUrls": [],
@@ -11895,7 +11995,8 @@
         {
           "url": "https://learn.microsoft.com/copilot/improve/release-notes",
           "source": "automatic_learn_search",
-          "decision": "rejected_feature_or_platform_mismatch"
+          "decision": "adopted",
+          "score": 1.0
         }
       ],
       "searchEvidenceKey": "search:Microsoft copilot mobile voice notes",
@@ -11903,8 +12004,8 @@
         "Microsoft copilot mobile voice notes"
       ],
       "searchSucceeded": true,
-      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-19T13:45:51.017968+00:00",
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-18T18:43:37.596370+00:00",
       "variants": {}
     },
     "MC1438571": {
@@ -16335,7 +16436,7 @@
             "5ce35e61086ed3656f569b76b17b6ba2b8a95f8453bfaf5189870e9ce504305b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-16T13:46:02.918312+00:00",
+          "checkedAt": "2026-12-19T18:43:37.932759+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft roadmap ai",
@@ -16350,7 +16451,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-19T13:46:02.922546+00:00"
+          "nextAttemptAt": "2026-12-22T18:43:39.419442+00:00"
         }
       }
     },
@@ -24096,7 +24197,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-19T08:29:27.804232+00:00",
+      "checkedAt": "2026-12-19T18:43:44.008766+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24111,7 +24212,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-19T08:29:40.709208+00:00"
+            "reviewedAt": "2026-12-19T18:43:46.399352+00:00"
           }
         },
         {
@@ -24127,7 +24228,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-19T08:29:44.570799+00:00"
+            "reviewedAt": "2026-12-19T18:43:46.399584+00:00"
           }
         }
       ],
@@ -24171,7 +24272,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-19T14:29:44.570804+00:00",
+      "nextAttemptAt": "2026-12-20T00:43:46.399588+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24179,7 +24280,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-19T08:29:44.847294+00:00",
+      "checkedAt": "2026-12-19T18:43:46.615224+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24207,7 +24308,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-19T08:29:54.996736+00:00"
+            "reviewedAt": "2026-12-19T18:43:47.756013+00:00"
           }
         },
         {
@@ -24223,7 +24324,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-19T08:29:59.863101+00:00"
+            "reviewedAt": "2026-12-19T18:43:47.756195+00:00"
           }
         },
         {
@@ -24252,7 +24353,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-19T08:29:59.865299+00:00"
+            "reviewedAt": "2026-12-19T18:43:47.757630+00:00"
           }
         }
       ],
@@ -24304,7 +24405,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-19T14:29:59.865305+00:00",
+      "nextAttemptAt": "2026-12-20T00:43:47.757634+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -25385,12 +25486,12 @@
     "snapshots": 63,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-19T08:30:09.009134+00:00",
+    "checkedAt": "2026-12-19T18:43:48.059168+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 74,
+      "no_verified_document": 73,
       "not_researched": 0,
-      "verified": 118
+      "verified": 119
     },
     "latestCounts": {
       "fetch_failed": 0,
@@ -25400,12 +25501,12 @@
     },
     "latestTotal": 87,
     "pendingAttempts": 0,
-    "processedThisRun": 63,
+    "processedThisRun": 6,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 174,
+      "no_verified_document": 171,
       "not_researched": 0,
-      "verified": 233
+      "verified": 236
     },
     "retrievalErrors": 2,
     "coverage": "partial",
