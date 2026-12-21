@@ -24197,7 +24197,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-21T01:25:44.016868+00:00",
+      "checkedAt": "2026-12-21T09:32:02.931252+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24212,7 +24212,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T01:25:46.308180+00:00"
+            "reviewedAt": "2026-12-21T09:32:05.171290+00:00"
           }
         },
         {
@@ -24228,7 +24228,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T01:25:46.308458+00:00"
+            "reviewedAt": "2026-12-21T09:32:05.171547+00:00"
           }
         }
       ],
@@ -24272,7 +24272,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T07:25:46.308464+00:00",
+      "nextAttemptAt": "2026-12-21T15:32:05.171553+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24280,7 +24280,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-21T01:25:46.638394+00:00",
+      "checkedAt": "2026-12-21T09:32:05.432013+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24308,7 +24308,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-21T01:25:47.944729+00:00"
+            "reviewedAt": "2026-12-21T09:32:06.534488+00:00"
           }
         },
         {
@@ -24324,7 +24324,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T01:25:47.944969+00:00"
+            "reviewedAt": "2026-12-21T09:32:06.534705+00:00"
           }
         },
         {
@@ -24353,7 +24353,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-21T01:25:47.947121+00:00"
+            "reviewedAt": "2026-12-21T09:32:06.536627+00:00"
           }
         }
       ],
@@ -24405,7 +24405,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T07:25:47.947126+00:00",
+      "nextAttemptAt": "2026-12-21T15:32:06.536634+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -25510,7 +25510,7 @@
     "snapshots": 64,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-21T01:31:51.372016+00:00",
+    "checkedAt": "2026-12-21T09:32:06.829776+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 73,
@@ -25525,7 +25525,7 @@
     },
     "latestTotal": 83,
     "pendingAttempts": 0,
-    "processedThisRun": 0,
+    "processedThisRun": 2,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 172,
