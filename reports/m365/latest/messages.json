@@ -1,27 +1,27 @@
 {
   "meta": {
-    "runId": "49959542283",
-    "generatedAt": "2026-12-17T02:28:35.5068439+00:00",
+    "runId": "50706446119",
+    "generatedAt": "2026-12-21T01:17:31.3805247+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 87,
-    "majorChanges": 28,
+    "total": 83,
+    "majorChanges": 26,
     "highSeverity": 1,
-    "actionRequired": 11,
+    "actionRequired": 10,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 6
+    "updatedLast7Days": 5
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 51
+      "count": 49
     },
     {
       "name": "Microsoft Entra",
-      "count": 26
+      "count": 24
     },
     {
       "name": "Microsoft 365 Copilot Chat",
@@ -29,6 +29,36 @@
     }
   ],
   "messages": [
+    {
+      "id": "MC1562269",
+      "title": "(Updated) Sync between Copilot desktop app and Microsoft Edge",
+      "category": "planForChange",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-11-20T23:31:32.0000000+00:00",
+      "endDateTime": "2027-03-29T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-18T22:50:47.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 Copilot Chat"
+      ],
+      "tags": [
+        "Admin impact",
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
+      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
+      "bodyText": "Updated December 18, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why:]\nThis release adds optional browser data sync between the Copilot desktop app (Windows and Mac) and Microsoft Edge. After opt-in, selected data (passwords, personal info, settings, and browsing history) stays synced across both apps for the signed-in account; payment info is not synced.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in mid-January 2027 (previously mid-December 2026) and expect to complete by end of February 2027 (previously end of December 2026).\n[Impact on Your Organization:]\nFor users, this reduces friction: they can move between Edge and Copilot with familiar browsing data already available, which saves time and improves continuity.\nFor organizations, it can improve adoption and productivity by lowering setup overhead for users, while still supporting control and transparency because sync is optional, account-based, and excludes payment info.\n[Action Required/Recommendations:]\nReview your browser/data governance posture and decide whether users should be allowed to use this optional sync behavior.\nLearn more details will be available when external rollout begins in mid-December.\n[Compliance considerations:]\nQuestionExplanation\nDoes the change alter how existing customer data is processed, stored, or accessed?Yes - once a user opts in, selected browser data (passwords, personal info, settings, and browsing history) syncs between the Copilot desktop app and Microsoft Edge for the signed-in account. Payment info is explicitly excluded from sync.\nDoes the change allow a user to enable and disable the feature themselves?Yes - sync is opt-in and account-based; users choose whether to enable it.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide from mid-January to February 2027. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivity. Review governance accordingly."
+        }
+      ],
+      "officialDocumentUrls": []
+    },
     {
       "id": "MC1596381",
       "title": "Microsoft 365: Retirement of Highlights, Messages, and Files in profile cards",
@@ -751,35 +781,6 @@
       "officialDocumentUrls": []
     },
     {
-      "id": "MC1562269",
-      "title": "Sync between Copilot desktop app and Microsoft Edge",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-20T23:31:32.0000000+00:00",
-      "endDateTime": "2027-02-17T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-20T23:31:47.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nThis release adds optional browser data sync between the Copilot desktop app (Windows and Mac) and Microsoft Edge. After opt-in, selected data (passwords, personal info, settings, and browsing history) stays synced across both apps for the signed-in account; payment info is not synced.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in mid-December 2026 and expect to complete by end of December 2026.\n[Impact on Your Organization:]\nFor users, this reduces friction: they can move between Edge and Copilot with familiar browsing data already available, which saves time and improves continuity.\nFor organizations, it can improve adoption and productivity by lowering setup overhead for users, while still supporting control and transparency because sync is optional, account-based, and excludes payment info.\n[Action Required/Recommendations:]\nReview your browser/data governance posture and decide whether users should be allowed to use this optional sync behavior.\nLearn more details will be available when external rollout begins in mid-December.\n[Compliance considerations:]\nQuestionExplanation\nDoes the change alter how existing customer data is processed, stored, or accessed?Yes - once a user opts in, selected browser data (passwords, personal info, settings, and browsing history) syncs between the Copilot desktop app and Microsoft Edge for the signed-in account. Payment info is explicitly excluded from sync.\nDoes the change allow a user to enable and disable the feature themselves?Yes - sync is opt-in and account-based; users choose whether to enable it.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Optional sync of passwords, personal info, settings, and browsing history between Copilot desktop app and Microsoft Edge will roll out worldwide in December 2026. Sync is account-based, opt-in, excludes payment info, and aims to improve user continuity and organizational productivity. Review governance before enabling."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1545694",
       "title": "(Updated) Microsoft Entra: Updated passkey registration experience in My Sign-ins",
       "category": "stayInformed",
@@ -877,39 +878,6 @@
       ],
       "officialDocumentUrls": [
         "https://learn.microsoft.com/microsoft-365/backup/backup-overview?view=o365-worldwide"
-      ]
-    },
-    {
-      "id": "MC1558033",
-      "title": "Microsoft 365 Copilot: Copilot Managed Runtime expands app building at general availability",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-17T23:01:10.0000000+00:00",
-      "endDateTime": "2026-12-17T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-17T23:01:18.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and why]\nMicrosoft Copilot Managed Runtime is an IT-governed platform for running code within the Microsoft 365 tenant boundary. It supports app creation in Copilot Cowork, Copilot Studio, Copilot Code, and the Copilot Managed Runtime CLI. Apps can use organizational data through connectors permitted by your organization's policies, and admins can manage apps through the Microsoft 365 admin center.\nMicrosoft Copilot Managed Runtime, introduced in public preview in September 2026 (MC1469329), will become generally available. App building in Copilot Cowork will no longer be limited to the Microsoft Copilot Frontier Program.\n[Rollout schedule]\n• Public Preview: Rollout began in September 2026 and is expected to be complete by mid-November 2026.\n• General Availability (Worldwide): Rollout will begin in mid-November 2026 and is expected to be complete by mid-December 2026.\n[Impact on your organization]\nWho is affected\n• Licensed users who build or run apps hosted on Microsoft Copilot Managed Runtime and admins who manage those apps, environments, governance policies, and Copilot Credits\nPlatforms and services\n• Microsoft 365 admin center\n• Microsoft Copilot Cowork\n• Microsoft Copilot Studio\n• Microsoft Copilot Code (Frontier)\n• Copilot Managed Runtime CLI\n• Power Platform environments\nWhat will happen\n• Copilot Managed Runtime will no longer be a preview feature.\n• Licensed users can build apps in Copilot Cowork without participating in the Microsoft Copilot Frontier Program.\n• Makers will continue to build in personal environments that are created when first needed and reused afterward.\n• Environment routing is enabled for Copilot Managed Runtime. If your tenant has no routing rules, users are routed to personal environments in the default environment group. Existing routing rules aren't changed.\n• Personal environments inherit the default environment group's connector, content security, and sharing policies. Makers can't override these policies. Admins can manage them under Apps > Settings in the Microsoft 365 admin center.\n• Sharing an app provides access to the app but doesn't provide access to its underlying data.\n• Draft and published apps appear under Apps > All apps, where admins can review app information and perform lifecycle operations such as blocking and deleting apps.\n[Action required and recommendations]\nBefore general availability:\n• Set up Copilot Credits: In the Microsoft 365 admin center, go to Copilot > Cost management and create a spending policy that covers all users and includes Copilot Managed Runtime. Note: A small per-user monthly limit, such as 100 Copilot Credits (US$1), covers typical use. Add policies with higher limits for groups that use apps more frequently. Users with a Power Apps Premium license can run apps without a spending policy.\n• Enable makers: For Copilot Cowork and Copilot Code, include makers in an applicable spending policy. For Copilot Studio, allocate credits to the environments where makers build.\n• Review governance: Review policies for personal environments, connectors, content security, and app sharing, as well as apps built during public preview.\n• Communicate the change: Let your organization and maker community know that app building in Copilot Cowork and Copilot Code is expanding beyond the Microsoft Copilot Frontier Program.\nLearn more\n• (PDF) Copilot Credits Guides\n• Licensing and billing\n• Environment routing for Microsoft Copilot Managed Runtime - Power Platform | Microsoft Learn\n• FAQ about Microsoft Copilot Managed Runtime - Microsoft 365 admin | Microsoft Learn\n• What is Microsoft Copilot Managed Runtime | Microsoft Learn\n[Compliance considerations]\nConsiderationExplanation\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. Apps can use organizational data through connectors permitted by your organization's policies.\nDoes the change provide end users any new way of interacting with generative AI?Yes. App building in Copilot Cowork and Copilot Code is expanding beyond the Microsoft Copilot Frontier Program.\nDoes the change include an admin control, and can it be controlled through Entra ID group membership?Yes. Admins can manage governance policies, environment routing, spending policies, and app lifecycle operations. Spending policies can be assigned to security groups.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft 365 Copilot Managed Runtime, now generally available, enables IT-governed app building within tenant boundaries across Copilot Cowork, Studio, and Code. Admins manage apps, policies, and credits via the Microsoft 365 admin center. App building expands beyond the Frontier Program with environment routing and governance controls."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365/admin/manage/apps/?view=o365-worldwide",
-        "https://learn.microsoft.com/microsoft-365/managed-apps/?view=o365-worldwide",
-        "https://learn.microsoft.com/power-platform/admin/default-environment-routing-copilot-managed-runtime"
       ]
     },
     {
@@ -1060,7 +1028,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207892Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207896Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-17T02:28:38.9207898Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.6506313Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.650632Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.6506322Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1209,34 +1177,6 @@
         "https://learn.microsoft.com/microsoft-365-apps/org-data-service/organizational-data",
         "https://learn.microsoft.com/microsoft-365/copilot/workforce-insights-agent"
       ]
-    },
-    {
-      "id": "MC1536057",
-      "title": "Increasing user exception limit to 10,000 for Standard-Deferred release preferences",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-11-03T00:10:55.0000000+00:00",
-      "endDateTime": "2026-12-20T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-11-03T00:11:07.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and Why:]\nWe heard your feedback that the 100-user exception limit was too small to support meaningful pilot and validation audiences, particularly in larger organizations. We previously introduced Microsoft Entra ID group support to simplify audience management. We are now increasing the exception limit from 100 to 10,000 users per tenant, giving administrators more flexibility to manage release readiness at scale.\nThis update lets you assign a larger audience to a release preference different from your tenant-wide selection - for example, keeping a larger validation group on Standard release while the rest of your organization uses Deferred release.\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in late October 2026 and expect to complete by mid-November 2026.\n[Impact on Your Organization:]\nWho is affected: Administrators managing Standard and Deferred release preferences in the Microsoft 365 admin center.\nWhat is changing:\n• The maximum exception audience increases to 10,000 users per tenant, counting users assigned individually and members of assigned groups together. This is not a per-group allowance or a limit on your organization total users.\n• You can continue using Microsoft Entra ID security groups to manage exceptions. Nested groups remain unsupported.\n• If your tenant uses Deferred release, you can assign a larger group of IT staff, help desk personnel, and business representatives to Standard release to evaluate eligible updates earlier.\n• If your tenant uses Standard release, you can assign a larger audience to Deferred release when those users need additional preparation time.\n• If a customer adds a group with more than 10,000 users, they will receive a message, during addition, notifying them of the limit.\n• If they add a group that later exceeds the limit, only the first 10,000 users will be included. The Release preferences in MAC will display a message asking them to remove the users who exceed the limit.\nWhat is not changing: This update increases audience capacity; it does not change which features are eligible for Deferred release or how the deferred period works. Deferred release continues to delay eligible major features by approximately 30 days after their rollout to Standard release begins, not after rollout completes or after an individual pilot user receives the feature.\n[Action Required/Recommendations:]\nNo action is required unless you want to expand your exception audience.\nOnce the increased limit is available in your tenant, review your pilot and validation needs and update your assignments in the Microsoft 365 admin center under: Copilot > Settings > View all > Copilot Release Preferences: General Availability.\nKeep the combined exception audience within 10,000 users, review group membership regularly, and update your internal rollout and readiness documentation as needed.\n[Compliance considerations:]\nWhen expanding your exception audience, review its membership against your organization change-management, validation, and governance requirements.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "The user exception limit for Standard-Deferred release preferences is increasing from 100 to 10,000 users per tenant to support larger pilot groups. This change rolls out worldwide from late October to mid-November 2026, allowing more flexible audience management using Microsoft Entra ID groups. No action is required unless expanding exceptions."
-        }
-      ],
-      "officialDocumentUrls": []
     },
     {
       "id": "MC1536049",
@@ -2456,39 +2396,6 @@
       ]
     },
     {
-      "id": "MC1458474",
-      "title": "Microsoft Entra ID: Retirement of custom CSS layout and positioning properties in company branding",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-08-21T00:37:15.0000000+00:00",
-      "endDateTime": "2026-12-20T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-21T00:38:16.0000000+00:00",
-      "actionRequiredByDateTime": "2026-10-26T07:00:00.0000000+00:00",
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年10月26日 です。",
-      "bodyText": "[What and why]\nAction required only for organizations that use custom CSS layout and positioning properties. Organizations that were not using Custom CSS as of July 21, 2026, are not affected and cannot begin using it going forward. Microsoft Entra External ID tenants are not affected by this change.\nYou're receiving this notification because you're associated with one or more Azure subscriptions that currently use Microsoft Entra ID.\nAs previously communicated in MC1435782, Microsoft is updating Microsoft Entra ID company branding to enhance the security of branded sign-in experiences. To support Microsoft's Secure Future Initiative (SFI) and strengthen protection against phishing attacks, Microsoft Entra ID will retire support for custom CSS layout and positioning properties used in company branding beginning late October 2026.\nThis change helps deliver more secure, reliable, and consistent sign-in experiences while continuing to support branding customization. By limiting the use of layout and positioning modifications that can alter the appearance of sign-in pages, Microsoft is reducing opportunities for deceptive or misleading sign-in experiences.\nNote that since the previous update in MC1435782, we are retiring an additional set of properties to further secure your branded sign-in experience and harden against phishing risk. These properties will be retired by late October 2026 and may require you to take action if they are used in your configuration.\n[Rollout schedule]\n• July 21, 2026: Organizations that are not already using these custom CSS properties can no longer begin using them in Microsoft Entra ID custom branding configurations.\n• Late October 2026: Microsoft Entra ID will retire custom CSS layout and positioning properties globally.\n• Later in 2027: Microsoft Entra plans to move towards full custom CSS retirement, with advance notice provided.\n[Impact on your organization]\nWho is affected\n• Administrators who manage Microsoft Entra ID custom branding (including Company branding and Branding themes)\n• Organizations that currently use custom CSS layout and positioning properties in custom branding configurations\nPlatforms and services\n• Microsoft Entra ID\n• Company branding\n• Branding themes\n• Web-based branded sign-in experiences\nWhat will happen\n• Beginning July 21, 2026, Microsoft Entra ID will no longer allow new use of custom CSS in custom branding configurations.\n• Existing branding customizations that use the retired properties will continue to work until October 26, 2026.\n• After late October 2026, Microsoft Entra ID will no longer honor the retired CSS layout and positioning properties.\n• Branding elements will remain visible but will revert to their default placement and presentation.\n• Branding configurations that depend on the retired properties may display differently after the retirement takes effect.\nThe following CSS properties are being retired:\n• offset\n• offset-path\n• offset-distance\n• margin-block\n• margin-block-start\n• margin-block-end\n• margin-inline\n• margin-inline-start\n• margin-inline-end\n• order\n• grid-area\n• grid-column\n• grid-column-start\n• grid-column-end\n• grid-row\n• grid-row-start\n• grid-row-end\n• isolation\n• overflow-x\n• overflow-y\n• overflow-block\n• overflow-inline\n• content-visibility\n• clip\n• mask\n• mask-image\n• -webkit-mask\n• -webkit-mask-image\n[Action required and recommendations]\nIf your organization uses any of the retired CSS properties listed above, action is required before October 26, 2026.\nRecommended actions:\n• Review Microsoft Entra ID company branding configurations.\n• To download your existing custom CSS file, navigate to the Custom branding blade in the Entra Admin Center. Then, click Edit > Layout > Custom CSS > Download.\n• Identify any branding customizations that rely on the retired CSS properties.\n• Remove or redesign customizations that depend on these properties.\n• Test branded sign-in experiences to ensure they display as expected after the retirement date.\n• Communicate any planned branding updates to internal stakeholders as needed.\nLearn more\n• Deprecation of custom CSS positioning properties - CSS template reference guide | Fundamentals | Microsoft Entra | Microsoft Learn\n• Configure your company branding | Fundamentals | Microsoft Entra | Microsoft Learn\n• Customize the sign-in experience for your application with branding themes | Fundamentals | Microsoft Entra | Microsoft Learn\n• Microsoft Entra ID enhances security of branded sign-ins | Microsoft Entra Blog\n• Microsoft Secure Future Initiative (SFI)\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra ID will retire custom CSS layout and positioning properties in company branding by late October 2026 to enhance security and reduce phishing risks. Organizations using these properties must update branding configurations before then; new use will be blocked from July 21, 2026. Branding will revert to default layouts after retirement."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/fundamentals/how-to-customize-branding",
-        "https://learn.microsoft.com/entra/fundamentals/how-to-customize-branding-themes-apps",
-        "https://learn.microsoft.com/entra/fundamentals/reference-company-branding-css-template"
-      ]
-    },
-    {
       "id": "MC1443523",
       "title": "Microsoft 365 Copilot: Planner capabilities in Copilot chat",
       "category": "stayInformed",
@@ -2524,39 +2431,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1435782",
-      "title": "Microsoft Entra ID: Retirement of custom CSS positioning properties in custom branding",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-07-21T22:20:11.0000000+00:00",
-      "endDateTime": "2026-12-20T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-07-31T17:35:58.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft Entra"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。",
-      "bodyText": "[What and Why]\nTo align with Microsoft's Secure Future Initiative (SFI) and its focus on identity security and phishing resistance, Microsoft is enhancing Microsoft Entra custom branding to support more secure, reliable, and consistent sign in experiences. Beginning in October 2026, Microsoft Entra ID will retire support for custom CSS positioning properties used in custom branding. Full retirement of all custom CSS is planned for a future date, and additional notice will be provided before that change occurs.\nThis update helps further reduce opportunities for deceptive or misleading sign in page layouts and supports trusted sign in experiences that better protect users from phishing attacks while maintaining brand customization capabilities.\n• General Availability (Worldwide and GCC): Beginning in October 2026 and expected to complete by late November 2026\n[Impact on Your Organization]\nWho is affected\n• Administrators managing Microsoft Entra ID company branding\n• Organizations currently using custom CSS positioning properties in company branding\n• Organizations that do not use custom CSS positioning properties as of July 21, 2026, are not affected and will not be able to use these properties going forward\n• Microsoft Entra External ID tenants are not affected\nPlatforms/Services\n• Microsoft Entra ID\n• Custom branding for sign-in experiences (including company branding and branding themes)\n• Web-based branded sign-in pages\nWhat will happen\n• Existing tenants that currently use custom CSS positioning properties can continue using them until October 2026.\n• Beginning on October 26, 2026, the affected positioning properties will no longer be honored and will stop functioning.\n• Branding elements on branded sign-in pages such as logos, images, and text will remain visible but may revert to their default placement and appearance.\n• There is no supported migration path or replacement for the retired positioning properties.\n• Organizations that do not already use custom CSS positioning properties cannot create new dependencies on these properties.\n• New Microsoft Entra ID tenants created after January 5, 2026, do not have custom CSS available for company branding.\n• Microsoft will notify impacted customers directly in advance of the retirement.\nThe following CSS properties are being retired:\n• position (including top, right, bottom, left, and z-index)\n• margin (including margin-top, margin-bottom, margin-left, and margin-right)\n• transform\n• opacity\n• overflow\n• filter\n• pointer-events\n• clip-path\n• mix-blend-mode\n• translate\n[Action Required/Recommendations]\nAction is required if your organization uses any of the retired positioning properties listed above.\nRecommended actions:\n• Review your Microsoft Entra ID company branding configurations before October 26, 2026.\n• Identify any usage of the retired CSS positioning properties.\n• Remove or redesign branding customizations that depend on these properties.\n• Validate your branded sign in experience after changes are made to ensure the layout remains acceptable.\n• Communicate this upcoming change to identity administrators and support teams.\nTo determine whether your tenant is using retired positioning properties:\n• Sign in using a Global Administrator or Branding Administrator account.\n• Use Microsoft Graph Explorer to retrieve your organization branding configuration.\n• Review all configured branding localizations.\n• Identify any references to the retired CSS positioning properties.\n• Remove those properties before October 2026.\nLearn more:\n• Configure your company branding | Fundamentals | Microsoft Entra | Microsoft Learn\n• CSS template reference guide | Fundamentals | Microsoft Entra | Microsoft Learn\n• Customize the sign-in experience for your application with branding themes | Fundamentals | Microsoft Entra | Microsoft Learn\n• Microsoft Entra ID enhances security of branded sign-ins | Microsoft Entra Blog\n• Science Future Initiative (SFI) | Microsoft\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft Entra ID will retire support for custom CSS positioning properties in company branding starting October 2026 to enhance security and phishing resistance. Existing users must remove these properties by then, as no migration path exists. Branding elements remain visible but may revert to default placement."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/entra/fundamentals/how-to-customize-branding",
-        "https://learn.microsoft.com/entra/fundamentals/how-to-customize-branding-themes-apps",
-        "https://learn.microsoft.com/entra/fundamentals/reference-company-branding-css-template"
-      ]
     },
     {
       "id": "MC1422061",
