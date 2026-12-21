@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-17T16:46:09.7623741+00:00",
+  "generatedAt": "2026-12-21T01:23:44.4495764+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
-  "headline": "Entra認証方式の刷新(SMS/音声廃止・SSPR厳格化)とCopilot管理設定、Edge変更が今週の重点",
-  "executiveSummary": "今週は87件のメッセージを確認。最優先はMicrosoft Entraの認証関連変更です。MC1325414はSSPRで明示登録された認証方式のみを要求し、2027年3月に強制開始とされています。MC1536049/MC1528000はMicrosoft提供のSMS・音声認証の廃止に伴いSSPRでも使えなくなる内容で、MC1536049では2027年2月に展開、サインイン廃止後50日の移行期間と記載されています。パスキーの初回MFA登録(MC1450133)やWHfB/macOS PSSOの単独MFA要素化(MC1450134)はタイムライン更新済みです。Copilot関連では、Copilot Coworkの外部メール送信を制御する新しい管理設定(MC1583195)が12月中旬〜下旬にGA展開予定です。Edgeでは新規のMC1596378(RelaunchNotification=Smart時のアイドル再起動)、MC1596377(macOS Extended Stable)、およびMV2拡張機能の廃止(MC1585913、MC1467356。企業向け廃止は2027年1月末開始・4月末完了目標)があります。MC1596381ではプロファイルカードのファイル/メッセージ/ハイライトが2027年4月に廃止開始とされています。抜粋は切り詰められているため、記載のない詳細は不明として元メッセージで確認が必要です。",
-  "thisWeek": "MC1583195: Copilot Cowork外部メール送信の新管理設定(既定はAllow)の展開時期を確認し、組織方針(承認必須/ブロック)を決定する\nMC1536049: SMS・音声認証に依存するSSPR利用ユーザーを洗い出し、代替の回復方法を準備する\nMC1325414: ディレクトリ属性(携帯電話・代替メール等)のみでSSPRを利用しているユーザーを特定する\nMC1585913: Edge MV2拡張機能の利用状況を棚卸しする(詳細はMC1467356参照)",
-  "thisMonth": "MC1528000: SMS・音声認証廃止に向け、ユーザー周知とパスキー等への移行計画を策定する\nMC1450133: パスキーを初回MFAとして登録可能になる変更について、更新されたタイムラインを踏まえ登録ポリシーを確認する\nMC1450134: WHfB/macOS PSSOを単独MFA要素として扱う変更が認証強度ポリシーに与える影響を確認する\nMC1596378: EdgeでRelaunchNotificationをSmartに設定している組織は、2027年1月の展開に備え再起動の動作を確認する\nMC1596377: macOS管理組織はExtended Stable(TargetChannelポリシー)の採用可否を検討する",
-  "watch": "MC1596381: プロファイルカードのファイル/メッセージ/ハイライト廃止(2027年4月上旬開始、下旬完了予定)\nMC1467356: Edge MV2拡張機能の廃止の進捗\nMC1450133: 更新されたパスキー展開フェーズの進捗\nMC1325414: SSPRの強制開始(2027年3月)に向けた更新",
-  "customerQuestions": "SSPRで携帯電話や代替メールなどディレクトリ属性のみに依存しているユーザーはどの程度いますか?\nSMS・音声認証を使っているユーザーや管理者に対し、代替の認証方式への移行計画はありますか?\nCopilot Coworkによる外部メール送信について、組織としてどの設定(許可/承認必須/ブロック)を想定していますか?\nEdgeでMV2拡張機能に依存している業務アプリや拡張機能はありますか?\nmacOS端末のEdgeでExtended Stableチャネルを利用する要件はありますか?",
+  "headline": "Entra認証方式(SMS/音声廃止・SSPR厳格化)とCopilot外部メール制御が今週の重点",
+  "executiveSummary": "今週は Microsoft Entra の認証関連変更が最重要です。MC1536049 では Microsoft提供のSMS/音声認証の廃止に伴い SSPR でも利用不可となり、一般ユーザー向けの廃止開始は2027年2月1日、SSPR移行期間は各テナントへの展開後50日と記載されています。MC1325414 では SSPR がディレクトリ属性ではなく明示登録された認証方式を要求し、2027年3月に強制が始まります。MC1450133 ではパスキーを最初のMFA方式として登録可能にする展開が2026年12月中旬から始まる計画です。Copilot では MC1583195 により、Copilot Cowork の外部メール送信を制御する管理設定(既定は許可)が12月中旬〜下旬にGA展開されます。Edge では MC1585913 の Manifest V2 拡張機能廃止が2027年1月末開始・4月末完了目標です。MC1562269 は Copilot デスクトップアプリと Edge の同期が2027年1月中旬開始に延期されました。各メッセージの抜粋は途中で切れているため、記載のない詳細な要件・ライセンス条件は未確認です。",
+  "thisWeek": "MC1583195: Microsoft 365 管理センター Copilot > Settings の外部メール送信設定を確認し、既定の「許可」のままでよいか方針を決める。\nMC1536049: SMS/音声を SSPR に使っているユーザーを特定し、代替の回復方法を登録済みか確認する。\nMC1325414: SSPR がディレクトリ属性(携帯電話・代替メール等)に依存しているユーザーを洗い出す。",
+  "thisMonth": "MC1450133: パスキー初回MFA登録の展開開始(2026年12月中旬)に備え、登録ポリシーとユーザー案内を準備する。\nMC1585913: Edge の MV2 拡張機能の利用状況を棚卸しし、MV3 への移行計画を立てる(詳細は MC1467356 参照とあり)。\nMC1536049: 2027年2月1日開始に向け、ヘルプデスク向けの案内とユーザー周知を準備する。",
+  "watch": "MC1562269: Copilot デスクトップアプリと Edge の同期が2027年1月中旬開始・2月末完了予定に延期。最新の更新を確認する。\nMC1596381: プロファイルカードの Files/Messages/Highlights 廃止が2027年4月上旬〜下旬の予定。\nMC1596377: Edge macOS の Extended Stable チャネル対応(Edge 160、2027年1月上旬〜中旬の展開)を注視する。\nMC1596378: Edge の RelaunchNotification=Smart でのアイドル時更新適用(2027年1月上旬〜中旬)を注視する。",
+  "customerQuestions": "SSPR でSMS・音声や、ディレクトリ属性の連絡先に依存しているユーザーはどのくらいいますか?\nグローバル管理者や外部ユーザーを含め、SMS/音声廃止後の代替回復方法の準備状況はどうですか?\nCopilot Cowork による外部メール送信を、許可・承認必須・ブロックのどれにしたいですか?\nEdge で MV2 拡張機能を利用している業務アプリや拡張機能はありますか?\nパスキーを最初のMFA方式として導入する計画や対象ユーザーはありますか?",
   "referencedIds": [
     "MC1325414",
     "MC1450133",
-    "MC1450134",
     "MC1467356",
-    "MC1528000",
     "MC1536049",
+    "MC1562269",
     "MC1583195",
     "MC1585913",
     "MC1596377",
@@ -120,13 +119,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1435782",
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1437671",
       "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
@@ -165,13 +157,6 @@
       "id": "MC1454397",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1458474",
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年10月26日 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -456,13 +441,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1536057",
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1538999",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
@@ -513,13 +491,6 @@
     },
     {
       "id": "MC1558024",
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1558033",
       "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
       "messageUrl": null,
@@ -857,22 +828,6 @@
       "validatedAt": "2026-10-20T18:38:05.5844264+00:00"
     },
     {
-      "id": "MC1435782",
-      "japaneseTitle": "Entra ID:カスタムブランドのCSS配置プロパティを廃止",
-      "japaneseFacts": {
-        "change": "Entra IDのカスタムブランドで、position、margin、transformなどのCSS配置プロパティのサポートが廃止されます。",
-        "impact": "これらを使用中のテナントの管理者が対象で、ロゴや画像、テキストが既定の配置や外観に戻る可能性があります。",
-        "timing": "2026年10月に開始し11月下旬に完了予定で、10月26日以降は適用されなくなります。",
-        "action": "原文の提示範囲に明示的な対応は記載なし。移行パスや代替はなく、Microsoftが影響顧客へ事前に通知します。"
-      },
-      "japaneseDetailedSummary": "Microsoft Secure Future Initiativeに沿って、Microsoft Entra IDはカスタムブランドで使われるCSS配置プロパティのサポートを2026年10月から廃止します。すべてのカスタムCSSの完全廃止は将来予定で、別途通知されます。対象はカスタムCSS配置プロパティを使用している企業ブランドの管理者です。2026年7月21日時点で未使用の組織は影響を受けず、今後も使用できません。External IDテナントは対象外です。2026年10月26日以降、対象プロパティは機能せず、ロゴ、画像、テキストは表示されるものの既定の配置や外観に戻る可能性があります。移行パスや代替はなく、Microsoftは影響を受ける顧客に事前に直接通知します。GAは全世界とGCCで2026年10月に開始し11月下旬に完了予定です。本文は途中までのため、廃止プロパティの全一覧は不明です。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoftのSecure Future Initiative(SFI)が重視するIDセキュリティとフィッシング耐性に沿って、Microsoftは、より安全で信頼性が高く一貫したサインイン体験をサポートするため、Microsoft Entraのカスタムブランドを強化しています。2026年10月から、Microsoft Entra IDはカスタムブランドで使用されるカスタムCSSの配置プロパティのサポートを廃止します。すべてのカスタムCSSの完全廃止は将来の日付で予定されており、その変更の前に追加で通知されます。\nこの更新は、欺瞞的または誤解を招くサインインページのレイアウトが生じる機会をさらに減らし、ブランドのカスタマイズ機能を維持しながら、フィッシング攻撃からユーザーをより適切に保護する信頼できるサインイン体験を支援します。\n• 一般提供(全世界およびGCC):2026年10月に開始し、2026年11月下旬に完了予定\n[組織への影響]\n影響を受ける対象\n• Microsoft Entra IDの企業ブランドを管理する管理者\n• 企業ブランドでカスタムCSS配置プロパティを現在使用している組織\n• 2026年7月21日時点でカスタムCSS配置プロパティを使用していない組織は影響を受けず、今後これらのプロパティを使用することもできません\n• Microsoft Entra External IDテナントは影響を受けません\nプラットフォーム/サービス\n• Microsoft Entra ID\n• サインイン体験のカスタムブランド(企業ブランドとブランドテーマを含む)\n• Webベースのブランド付きサインインページ\n何が起こるか\n• 現在カスタムCSS配置プロパティを使用している既存テナントは、2026年10月まで引き続き使用できます。\n• 2026年10月26日から、対象の配置プロパティは適用されなくなり、機能しなくなります。\n• ブランド付きサインインページのロゴ、画像、テキストなどの要素は表示されたままですが、既定の配置や外観に戻る可能性があります。\n• 廃止される配置プロパティには、サポートされる移行パスや代替手段はありません。\n• すでにカスタムCSS配置プロパティを使用していない組織は、これらのプロパティへの新たな依存関係を作成できません。\n• 2026年1月5日以降に作成された新しいMicrosoft Entra IDテナントでは、企業ブランドでカスタムCSSを使用できません。\n• Microsoftは、廃止前に影響を受ける顧客へ直接通知します。\n廃止されるCSSプロパティは次のとおりです。\n• position(top、right、bottom、left、z-indexを含む)\n• margin(margin-top、margin-bottom、margin-left、margin-rightを含む)\n• transform\n• opacity\n• overflow\n• (以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "1af779004d854d1a4477e592811845f5b326c0be58419e3fb271c1addb25e229",
-      "validatedAt": "2026-10-21T05:05:26.39291+00:00"
-    },
-    {
       "id": "MC1437671",
       "japaneseTitle": "My Sign-Insでパスキー等による安全なサインイン後のパスワード変更が可能に",
       "japaneseFacts": {
@@ -967,22 +922,6 @@
       "sourceTruncated": true,
       "sourceHash": "719ccc4de6a4756dacf53191cae100299f339f468ab684de7ba6b325291d8f0d",
       "validatedAt": "2026-10-23T17:21:36.9622564+00:00"
-    },
-    {
-      "id": "MC1458474",
-      "japaneseTitle": "Entra ID 会社ブランドのカスタム CSS レイアウト系を廃止",
-      "japaneseFacts": {
-        "change": "Entra ID 会社ブランドのカスタム CSS レイアウト・位置指定プロパティが2026年10月下旬に廃止されます。",
-        "impact": "会社ブランドやブランドテーマでこれらを使う管理者・組織が対象で、External ID テナントは対象外です。",
-        "timing": "7月21日に新規利用不可、2026年10月下旬に全世界で廃止、2027年に完全廃止へ向け進める予定です。",
-        "action": "使用中の組織は該当プロパティを使わない構成へ見直します。詳細手順は原文に記載なし。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entra ID の会社ブランドで、カスタム CSS のレイアウトおよび位置指定プロパティのサポートが2026年10月下旬に廃止されます。フィッシング対策強化(Secure Future Initiative)が目的です。MC1435782 で通知済みの内容に加え、追加のプロパティも廃止対象です。2026年7月21日時点でカスタム CSS を使っていない組織は影響を受けず、以後新規利用もできません。Entra External ID テナントは対象外です。会社ブランドやブランドテーマを管理する管理者で、これらのプロパティを使用している組織は対応が必要です。2027年にはカスタム CSS の完全廃止に向けて進める予定で、事前告知があるとされています。原文は途中で切れており、既存設定への詳細な影響は不明です。",
-      "japaneseBodyTranslation": "【内容と理由】\n対応が必要なのは、カスタム CSS のレイアウトおよび位置指定プロパティを使用している組織のみです。2026年7月21日時点でカスタム CSS を使用していなかった組織は影響を受けず、今後使い始めることもできません。Microsoft Entra External ID テナントは対象外です。\nこの通知は、Microsoft Entra ID を使用する Azure サブスクリプションに関連付けられているために送信されています。\nMC1435782 で既にお知らせしたとおり、Microsoft はブランド化されたサインイン体験のセキュリティ強化のため、Entra ID の会社ブランドを更新しています。Secure Future Initiative (SFI) を支援しフィッシング攻撃への防御を強化するため、2026年10月下旬以降、会社ブランドで使われるカスタム CSS のレイアウトおよび位置指定プロパティのサポートを終了します。\nこの変更により、ブランドのカスタマイズを引き続きサポートしつつ、より安全で信頼でき一貫したサインイン体験を提供します。サインインページの外観を変更し得るレイアウトや位置の変更を制限することで、紛らわしいサインイン体験の機会を減らします。\nMC1435782 以降、ブランド化サインインをさらに保護しフィッシングリスクを抑えるため、追加のプロパティも廃止します。これらは2026年10月下旬までに廃止され、構成で使用している場合は対応が必要になる可能性があります。\n【展開スケジュール】\n• 2026年7月21日:これらのカスタム CSS プロパティを未使用の組織は、Entra ID のカスタムブランド構成で新たに使用できなくなります。\n• 2026年10月下旬:Entra ID がカスタム CSS のレイアウトおよび位置指定プロパティを全世界で廃止します。\n• 2027年以降:カスタム CSS の完全廃止に向けて進める予定で、事前に告知されます。\n【組織への影響】\n対象:Entra ID のカスタムブランド(会社ブランドとブランドテーマ)を管理する管理者、およびこれらのプロパティを使用している組織\n対象サービス:Microsoft Entra ID、会社ブランド、ブランドテーマ、Web ベースのブランド化サインイン体験\n発生すること:\n• 2026年7月21日以降、カスタムブランド構成でのカスタム CSS の新規利用は不可になります。\n• 廃止対象のプロパティを使用する既存のブランドカスタマイズは...(原文はここで切り詰められています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "eeeb98c54dd5ec017e74351aa3ad745549437aa8eddc7f802ceb819a16a688d8",
-      "validatedAt": "2026-10-20T23:17:53.3096158+00:00"
     },
     {
       "id": "MC1459133",
@@ -1625,22 +1564,6 @@
       "validatedAt": "2026-11-05T02:41:49.5352364+00:00"
     },
     {
-      "id": "MC1536057",
-      "japaneseTitle": "Standard/Deferredリリース設定の例外ユーザー上限が1万に拡大",
-      "japaneseFacts": {
-        "change": "Standard-Deferredリリース設定の例外ユーザー上限が、テナントあたり100から10,000に引き上げられる。",
-        "impact": "Microsoft 365管理センターでStandard/Deferredリリース設定を管理する管理者。",
-        "timing": "全世界GAを2026年10月下旬に開始し、11月中旬に完了予定。",
-        "action": "例外対象を拡大したい場合を除き、対応不要。"
-      },
-      "japaneseDetailedSummary": "パイロットや検証対象として100ユーザーの例外上限が小さいとのフィードバックを受け、Standard-Deferredリリース設定の例外上限がテナントあたり100から10,000ユーザーに引き上げられます。個別割り当てユーザーとEntra IDセキュリティグループのメンバーを合算してカウントし、グループごとの上限ではありません。入れ子グループは引き続き非対応です。10,000人超のグループを追加すると追加時にメッセージが表示され、後から超過した場合は先頭10,000人のみが含まれ、管理センターで超過ユーザーの削除を促す表示が出ます。Deferredリリースの対象機能や約30日の遅延の仕組みは変わりません。展開は2026年10月下旬に始まり11月中旬に完了予定です。例外対象を拡大しない限り対応は不要です。以降の本文は未提供です。",
-      "japaneseBodyTranslation": "[内容と理由]\n100ユーザーの例外上限では、特に大規模組織でパイロットや検証の対象として小さすぎるというご意見をいただきました。以前、対象管理を簡素化するためMicrosoft Entra IDグループのサポートを導入しました。今回、例外上限をテナントあたり100から10,000ユーザーに引き上げ、管理者がリリース準備状況を大規模に管理しやすくします。\nこの更新により、テナント全体の選択とは異なるリリース設定を、より大きな対象に割り当てられます。たとえば組織の他の部分がDeferredリリースでも、大きな検証グループをStandardリリースのままにできます。\n[展開スケジュール]\n一般提供(全世界):2026年10月下旬に展開を開始し、11月中旬に完了予定です。\n[組織への影響]\n影響を受ける対象:Microsoft 365管理センターでStandardおよびDeferredリリース設定を管理する管理者。\n変更点:\n• 例外対象の最大数はテナントあたり10,000ユーザーとなり、個別に割り当てたユーザーと割り当てたグループのメンバーを合算します。グループごとの許容数や組織の総ユーザー数の上限ではありません。\n• 例外管理にMicrosoft Entra IDセキュリティグループを引き続き使用できます。入れ子グループは非対応のままです。\n• Deferredリリースのテナントでは、IT担当者、ヘルプデスク、業務代表者の大きなグループをStandardに割り当て、対象更新を早期に評価できます。\n• Standardリリースのテナントでは、追加の準備期間が必要なユーザーの大きな対象をDeferredに割り当てられます。\n• 10,000人を超えるグループを追加すると、追加時に上限を知らせるメッセージが表示されます。\n• 追加後にグループが上限を超えた場合、先頭10,000ユーザーのみが含まれ、管理センターのリリース設定に超過ユーザーの削除を求めるメッセージが表示されます。\n変更されない点:この更新は対象の容量を増やすのみで、Deferredリリースの対象機能や遅延期間の仕組みは変わりません。Deferredリリースは、Standardへの展開開始から約30日、主要機能を遅延させます。\n[必要な対応/推奨事項]\n例外対象を拡大したい場合を除き、対応は不要です。(以降は原文が途中で切れています。)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "fbf419df1de156bbc499a8bee9eb62ad3f42b16fe98b30609153e7570ba15e20",
-      "validatedAt": "2026-11-05T09:42:28.3601352+00:00"
-    },
-    {
       "id": "MC1538999",
       "japaneseTitle": "Work IQ APIでCopilotコネクタが利用可能に(時期更新)",
       "japaneseFacts": {
@@ -1767,22 +1690,6 @@
       "sourceTruncated": true,
       "sourceHash": "1be91a8c11c4aa1426e7704e87e95b7bfa28354862716de173e54799a75b0203",
       "validatedAt": "2026-11-19T10:33:57.6621384+00:00"
-    },
-    {
-      "id": "MC1558033",
-      "japaneseTitle": "Copilot Managed RuntimeがGA、Cowork構築はFrontier不要に",
-      "japaneseFacts": {
-        "change": "Copilot Managed Runtimeが一般提供となり、Copilot Coworkでのアプリ構築がFrontier Programに限定されなくなります。",
-        "impact": "Managed Runtime上でアプリを構築・実行するライセンス保有ユーザーと、アプリ・環境・ガバナンス・Copilot Creditsを管理する管理者です。",
-        "timing": "GAは2026年11月中旬に展開開始、2026年12月中旬までに完了予定(全世界)。",
-        "action": "GA前にMicrosoft 365管理センターでCopilot Creditsを設定する等の準備が示されていますが、以降の詳細は原文に記載なし。"
-      },
-      "japaneseDetailedSummary": "Microsoft Copilot Managed Runtimeは、Microsoft 365テナント境界内でコードを実行するIT管理型プラットフォームで、2026年9月にパブリックプレビューとして導入され、一般提供となります。Copilot Cowork、Copilot Studio、Copilot Code、CLIでアプリを作成でき、管理者はMicrosoft 365管理センターで管理できます。GA後はCoworkでのアプリ構築にFrontier Program参加が不要になります。環境ルーティングが有効で、ルールがない場合は既定の環境グループ内の個人環境に振り分けられ、コネクタ・コンテンツセキュリティ・共有ポリシーを継承し、メーカーは上書きできません。アプリの共有は基盤データへのアクセスを付与しません。GAは2026年11月中旬に開始し12月中旬に完了予定です。GA前にCopilot Creditsの設定が推奨されますが、以降の本文は途切れています。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoft Copilot Managed Runtimeは、Microsoft 365テナント境界内でコードを実行するためのIT管理型プラットフォームです。Copilot Cowork、Copilot Studio、Copilot Code、Copilot Managed Runtime CLIでのアプリ作成をサポートします。アプリは組織のポリシーで許可されたコネクタを通じて組織データを利用でき、管理者はMicrosoft 365管理センターでアプリを管理できます。\n2026年9月にパブリックプレビューとして導入されたMicrosoft Copilot Managed Runtime(MC1469329)が一般提供されます。Copilot Coworkでのアプリ構築は、Microsoft Copilot Frontier Programに限定されなくなります。\n[展開スケジュール]\n• パブリックプレビュー:2026年9月に展開開始、2026年11月中旬までに完了予定。\n• 一般提供(全世界):2026年11月中旬に展開開始、2026年12月中旬までに完了予定。\n[組織への影響]\n対象者:Managed Runtime上でアプリを構築・実行するライセンス保有ユーザー、およびそれらのアプリ、環境、ガバナンスポリシー、Copilot Creditsを管理する管理者。\nプラットフォームとサービス:Microsoft 365管理センター、Copilot Cowork、Copilot Studio、Copilot Code(Frontier)、Copilot Managed Runtime CLI、Power Platform環境。\n発生すること:\n• Copilot Managed Runtimeはプレビュー機能ではなくなります。\n• ライセンス保有ユーザーはFrontier Programに参加せずにCopilot Coworkでアプリを構築できます。\n• メーカーは、必要時に作成され以後再利用される個人環境で引き続き構築します。\n• Copilot Managed Runtimeでは環境ルーティングが有効です。テナントにルーティングルールがない場合、ユーザーは既定の環境グループの個人環境に振り分けられます。既存のルーティングルールは変更されません。\n• 個人環境は既定の環境グループのコネクタ、コンテンツセキュリティ、共有ポリシーを継承し、メーカーは上書きできません。管理者はMicrosoft 365管理センターのアプリ > 設定で管理できます。\n• アプリの共有はアプリへのアクセスを提供しますが、基盤データへのアクセスは提供しません。\n• ドラフトおよび公開済みアプリはアプリ > すべてのアプリに表示され、管理者は情報を確認し、ブロックや削除などのライフサイクル操作を実行できます。\n[必要な対応と推奨事項]\n一般提供前:\n• Copilot Creditsを設定:Microsoft 365管理センターでCopilot > コスト管理に移動し... (原文はここで途切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "b4740d11979b330d97a1832a8270a43febf3fce6fd066056dcd46ed1b1b0aa18",
-      "validatedAt": "2026-11-19T03:43:33.9595407+00:00"
     },
     {
       "id": "MC1562269",
@@ -1961,22 +1868,6 @@
       "validatedAt": "2026-12-11T23:49:17.7108891+00:00"
     },
     {
-      "id": "MC985483",
-      "japaneseTitle": "Graph 会議作成 API の既定でパスコードが必須に変更",
-      "japaneseFacts": {
-        "change": "Create onlineMeeting API で isPasscodeRequired の既定値が false から true に変わります。",
-        "impact": "Create onlineMeeting API とパスコード指定を利用するアプリケーションが対象です。",
-        "timing": "既定値の変更は 2025年2月24日に有効となり、2027年10月にパスコード指定オプションを削除する予定です。",
-        "action": "新しい既定動作を考慮するよう、該当アプリケーションを確認・更新してください。"
-      },
-      "japaneseDetailedSummary": "Microsoft Graph の Create onlineMeeting API では、従来は値を指定しない場合パスコード不要でした。2025年2月24日以降、isPasscodeRequired の既定値が false から true に変更され、未指定の場合はパスコードが必須になります。ユーザーは引き続きパスコード要否を指定できます。2027年10月には、パスコード要否を指定するオプション自体が削除され、joinMeetingIdSettings リソースの isPasscodeRequired プロパティも削除される予定です。Create onlineMeeting API を使うアプリケーションは、新しい既定動作を考慮して確認・更新する必要があります。",
-      "japaneseBodyTranslation": "この廃止の前は、Microsoft Graph API でオンライン会議を作成する際、管理者やユーザーはパスコードを必須にするか選択できました。値が指定されない場合、既定ではパスコードは不要でした。\nこの更新後:セキュリティ強化のため、会議作成時にパスコードの要否を指定するオプションは引き続き利用できます。値が指定されない場合、既定で会議にパスコードが必須になります。\n2025年2月24日より、isPasscodeRequired プロパティの既定値が false から true に変更されます。\nアプリケーションの更新\nCreate onlineMeeting API とパスコードを使用するアプリケーションを確認・更新し、新しい既定動作に対応してください。\n今後の予定\n2027年10月に、パスコードの要否を指定するオプションを削除します。これによりすべての会議が一貫してパスコードで保護されます。Microsoft Graph オンライン会議 API の joinMeetingIdSettings リソースから isPasscodeRequired プロパティを削除します。",
-      "sourceCharacterCount": 1148,
-      "sourceTruncated": false,
-      "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
-      "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
-    },
-    {
       "id": "MC1596377",
       "japaneseTitle": "Edge for macOSがExtended Stableチャンネルに対応",
       "japaneseFacts": {
@@ -1990,7 +1881,23 @@
       "sourceCharacterCount": 1920,
       "sourceTruncated": false,
       "sourceHash": "327e9cd2588bdf0ec3dff2e657f221413e3cb3c815de5f61f9e6d98ee747c45a",
-      "validatedAt": "2026-12-17T16:46:09.7530420+00:00"
+      "validatedAt": "2026-12-17T16:46:09.753042+00:00"
+    },
+    {
+      "id": "MC1596378",
+      "japaneseTitle": "Edge:Smart設定時にアイドル中の保留更新を自動適用",
+      "japaneseFacts": {
+        "change": "RelaunchNotification が Smart の場合、Edge はアイドル・離席中に保留更新の適用のため再起動を試みます。",
+        "impact": "RelaunchNotification を Smart に設定している組織が対象で、Recommended/Required のデバイスに変更はありません。",
+        "timing": "Worldwide の GA で2027年1月上旬に開始し、2027年1月中旬に完了予定です。",
+        "action": "展開は自動で、事前の管理者対応は不要です。"
+      },
+      "japaneseDetailedSummary": "RelaunchNotification ポリシーが Smart の場合、Microsoft Edge はユーザーが離席・アイドル状態のときに保留中の更新を適用するため再起動を試みます。アイドル中に再起動されなければ、通知期間の最終1時間に必須の再起動警告を表示します。既定の通知期間は7日で、RelaunchNotificationPeriod ポリシーで変更できます。アイドル再起動非対応のプラットフォームでは Smart は Required と同様に動作します。Recommended または Required のデバイスに変更はありません。GA(Worldwide)で2027年1月上旬に開始し、1月中旬に完了予定です。展開は自動で、事前の管理者対応は不要です。",
+      "japaneseBodyTranslation": "[内容と理由]\nRelaunchNotification ポリシーが Smart に設定されている場合に、ユーザーがアイドル状態または離席中に Microsoft Edge が保留中の更新を適用できるよう更新します。これにより、管理者は組織のアイドル時の再起動を管理できます。\n[展開スケジュール]\n• 一般提供(Worldwide):展開は2027年1月上旬に開始し、2027年1月中旬に完了する見込みです。\n[組織への影響]\n影響を受けるユーザー\n• Microsoft Edge の RelaunchNotification ポリシーを Smart に設定している組織。\nプラットフォームとサービス\n• Microsoft Edge\n今後の動作\n• RelaunchNotification ポリシーを Smart に設定すると、Microsoft Edge はユーザーがアイドルまたは離席中に再起動を試みます。アイドル中に再起動されない場合、通知期間の最終1時間に必須の再起動警告を表示します。\n• 既定の通知期間は7日間です。RelaunchNotificationPeriod ポリシーでこの期間を設定できます。\n• アイドル再起動をサポートしないプラットフォームでは、Smart 設定は Required と同様に動作します。\n• RelaunchNotification ポリシーが Recommended または Required のデバイスでは変更はありません。\n[必要な対応と推奨事項]\nこの展開は自動的に行われます。展開開始前の管理者の対応は不要です。\n[詳細情報]\n• Microsoft Edge Browser Policy Documentation - RelaunchNotification | Microsoft Learn\n• Microsoft Edge Browser Policy Documentation - RelaunchNotificationPeriod | Microsoft Learn\n[コンプライアンス上の考慮事項]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
+      "sourceCharacterCount": 1626,
+      "sourceTruncated": false,
+      "sourceHash": "2ac3eceb02c53604d83e549680b2d9a799495bf20a42b45cb4ecdf49272000c7",
+      "validatedAt": "2026-12-17T16:46:09.7501514+00:00"
     },
     {
       "id": "MC1596381",
@@ -2009,23 +1916,23 @@
       "validatedAt": "2026-12-17T16:46:09.7452197+00:00"
     },
     {
-      "id": "MC1596378",
-      "japaneseTitle": "Edge:Smart設定時にアイドル中の保留更新を自動適用",
+      "id": "MC985483",
+      "japaneseTitle": "Graph 会議作成 API の既定でパスコードが必須に変更",
       "japaneseFacts": {
-        "change": "RelaunchNotification が Smart の場合、Edge はアイドル・離席中に保留更新の適用のため再起動を試みます。",
-        "impact": "RelaunchNotification を Smart に設定している組織が対象で、Recommended/Required のデバイスに変更はありません。",
-        "timing": "Worldwide の GA で2027年1月上旬に開始し、2027年1月中旬に完了予定です。",
-        "action": "展開は自動で、事前の管理者対応は不要です。"
+        "change": "Create onlineMeeting API で isPasscodeRequired の既定値が false から true に変わります。",
+        "impact": "Create onlineMeeting API とパスコード指定を利用するアプリケーションが対象です。",
+        "timing": "既定値の変更は 2025年2月24日に有効となり、2027年10月にパスコード指定オプションを削除する予定です。",
+        "action": "新しい既定動作を考慮するよう、該当アプリケーションを確認・更新してください。"
       },
-      "japaneseDetailedSummary": "RelaunchNotification ポリシーが Smart の場合、Microsoft Edge はユーザーが離席・アイドル状態のときに保留中の更新を適用するため再起動を試みます。アイドル中に再起動されなければ、通知期間の最終1時間に必須の再起動警告を表示します。既定の通知期間は7日で、RelaunchNotificationPeriod ポリシーで変更できます。アイドル再起動非対応のプラットフォームでは Smart は Required と同様に動作します。Recommended または Required のデバイスに変更はありません。GA(Worldwide)で2027年1月上旬に開始し、1月中旬に完了予定です。展開は自動で、事前の管理者対応は不要です。",
-      "japaneseBodyTranslation": "[内容と理由]\nRelaunchNotification ポリシーが Smart に設定されている場合に、ユーザーがアイドル状態または離席中に Microsoft Edge が保留中の更新を適用できるよう更新します。これにより、管理者は組織のアイドル時の再起動を管理できます。\n[展開スケジュール]\n• 一般提供(Worldwide):展開は2027年1月上旬に開始し、2027年1月中旬に完了する見込みです。\n[組織への影響]\n影響を受けるユーザー\n• Microsoft Edge の RelaunchNotification ポリシーを Smart に設定している組織。\nプラットフォームとサービス\n• Microsoft Edge\n今後の動作\n• RelaunchNotification ポリシーを Smart に設定すると、Microsoft Edge はユーザーがアイドルまたは離席中に再起動を試みます。アイドル中に再起動されない場合、通知期間の最終1時間に必須の再起動警告を表示します。\n• 既定の通知期間は7日間です。RelaunchNotificationPeriod ポリシーでこの期間を設定できます。\n• アイドル再起動をサポートしないプラットフォームでは、Smart 設定は Required と同様に動作します。\n• RelaunchNotification ポリシーが Recommended または Required のデバイスでは変更はありません。\n[必要な対応と推奨事項]\nこの展開は自動的に行われます。展開開始前の管理者の対応は不要です。\n[詳細情報]\n• Microsoft Edge Browser Policy Documentation - RelaunchNotification | Microsoft Learn\n• Microsoft Edge Browser Policy Documentation - RelaunchNotificationPeriod | Microsoft Learn\n[コンプライアンス上の考慮事項]\n特定されたコンプライアンス上の考慮事項はありません。組織に応じて確認してください。",
-      "sourceCharacterCount": 1626,
+      "japaneseDetailedSummary": "Microsoft Graph の Create onlineMeeting API では、従来は値を指定しない場合パスコード不要でした。2025年2月24日以降、isPasscodeRequired の既定値が false から true に変更され、未指定の場合はパスコードが必須になります。ユーザーは引き続きパスコード要否を指定できます。2027年10月には、パスコード要否を指定するオプション自体が削除され、joinMeetingIdSettings リソースの isPasscodeRequired プロパティも削除される予定です。Create onlineMeeting API を使うアプリケーションは、新しい既定動作を考慮して確認・更新する必要があります。",
+      "japaneseBodyTranslation": "この廃止の前は、Microsoft Graph API でオンライン会議を作成する際、管理者やユーザーはパスコードを必須にするか選択できました。値が指定されない場合、既定ではパスコードは不要でした。\nこの更新後:セキュリティ強化のため、会議作成時にパスコードの要否を指定するオプションは引き続き利用できます。値が指定されない場合、既定で会議にパスコードが必須になります。\n2025年2月24日より、isPasscodeRequired プロパティの既定値が false から true に変更されます。\nアプリケーションの更新\nCreate onlineMeeting API とパスコードを使用するアプリケーションを確認・更新し、新しい既定動作に対応してください。\n今後の予定\n2027年10月に、パスコードの要否を指定するオプションを削除します。これによりすべての会議が一貫してパスコードで保護されます。Microsoft Graph オンライン会議 API の joinMeetingIdSettings リソースから isPasscodeRequired プロパティを削除します。",
+      "sourceCharacterCount": 1148,
       "sourceTruncated": false,
-      "sourceHash": "2ac3eceb02c53604d83e549680b2d9a799495bf20a42b45cb4ecdf49272000c7",
-      "validatedAt": "2026-12-17T16:46:09.7501514+00:00"
+      "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
+      "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
     }
   ],
-  "summaryGeneratedAt": "2026-12-17T08:40:21.5515763+00:00",
-  "summarySourceHash": "44c6e131a8511dffd69eec4a7f1ddd4ed04c538f268986b241314b8a9356c878",
-  "sourceAgentRunId": "50011793410"
+  "summarySourceHash": "8b7020c373baccaf5389d54bc7fb26886889d1bbd2997d8a4b2d17f1bfcf9f8b",
+  "summaryGeneratedAt": "2026-12-21T01:23:44.2044682+00:00",
+  "sourceAgentRunId": "50706548426"
 }
