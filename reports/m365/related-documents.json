@@ -5440,13 +5440,13 @@
         "f7b1bb1724a34041227b08f0eab1cbfb6915cb8acb8d6559eb4ff66718838564"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-21T20:39:34.266118+00:00",
+      "checkedAt": "2026-12-21T22:13:19.844089+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/troubleshoot/exchange/calendars/permissions/fix-full-access-delegate-conflicts",
           "title": "従来の予定表でのフル アクセスと委任の競合を解決する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-21T20:39:34.045139+00:00",
+          "checkedAt": "2026-12-21T22:13:19.584140+00:00",
           "bodySha256": "b8dd36d496b011a2de2487cf8611e8d1c179d63591ee8021dfd1978a76bd1365",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
@@ -5480,7 +5480,7 @@
             "articleExcerpt": "## Resolution\r\n\r\n1. Confirm that both mailboxes are hosted in Exchange Online.\r\n2. In classic Outlook, open the shared calendar folder properties and confirm whether the folder type includes `(REST)`.\r\n3. If the calendar uses the legacy model, remove the old shared-calendar entry from Outlook.\r\n4. Add the calendar again by using **Add Calendar** &gt; **Open Shared Calendar**, or have the mailbox owner send a new calendar-sharing invitation.\r\n5. Open the folder properties again and confirm that the folder type includes `(REST)`.\r\n\r\nFor information about the legacy conflict, see [Conflicting permission sets when working with shared or delegated folders in Outlook](https://techcommunity.microsoft.com/blog/outlookglobalcustomerservice/conflicting-permission-sets-when-working-with-shared-or-delegated-folders-in-out/388842). For information about the modern model and upgrade behavior, see [Calendar sharing in Microsoft 365](https://support.microsoft.com/outlook/calendar-sharing-in-microsoft-365).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/troubleshoot/exchange/calendars/permissions/fix-full-access-delegate-conflicts",
             "bodySha256": "c5780a6ec0489ad3168cf7133b2f82e8726c45899fa9e258c1dd4fc66050a453",
-            "reviewedAt": "2026-11-21T20:39:34.270641+00:00"
+            "reviewedAt": "2026-12-21T22:13:19.849255+00:00"
           }
         }
       ],
@@ -5504,20 +5504,20 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T20:39:34.270650+00:00",
+      "nextAttemptAt": "2027-01-20T22:13:19.849264+00:00",
       "variants": {
         "19a3b840c05206bf8a230837fa8fa8bba179c764feee2a4ae16dc41f77c5a724": {
           "sourceHashes": [
             "19a3b840c05206bf8a230837fa8fa8bba179c764feee2a4ae16dc41f77c5a724"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-21T20:39:28.219585+00:00",
+          "checkedAt": "2026-12-21T22:13:14.043441+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/troubleshoot/exchange/calendars/permissions/fix-full-access-delegate-conflicts",
               "title": "従来の予定表でのフル アクセスと委任の競合を解決する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T20:39:34.045139+00:00",
+              "checkedAt": "2026-12-21T22:13:19.584140+00:00",
               "bodySha256": "b8dd36d496b011a2de2487cf8611e8d1c179d63591ee8021dfd1978a76bd1365",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -5551,7 +5551,7 @@
                 "articleExcerpt": "## Resolution\r\n\r\n1. Confirm that both mailboxes are hosted in Exchange Online.\r\n2. In classic Outlook, open the shared calendar folder properties and confirm whether the folder type includes `(REST)`.\r\n3. If the calendar uses the legacy model, remove the old shared-calendar entry from Outlook.\r\n4. Add the calendar again by using **Add Calendar** &gt; **Open Shared Calendar**, or have the mailbox owner send a new calendar-sharing invitation.\r\n5. Open the folder properties again and confirm that the folder type includes `(REST)`.\r\n\r\nFor information about the legacy conflict, see [Conflicting permission sets when working with shared or delegated folders in Outlook](https://techcommunity.microsoft.com/blog/outlookglobalcustomerservice/conflicting-permission-sets-when-working-with-shared-or-delegated-folders-in-out/388842). For information about the modern model and upgrade behavior, see [Calendar sharing in Microsoft 365](https://support.microsoft.com/outlook/calendar-sharing-in-microsoft-365).\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/troubleshoot/exchange/calendars/permissions/fix-full-access-delegate-conflicts",
                 "bodySha256": "c5780a6ec0489ad3168cf7133b2f82e8726c45899fa9e258c1dd4fc66050a453",
-                "reviewedAt": "2026-11-21T20:39:34.045182+00:00"
+                "reviewedAt": "2026-12-21T22:13:19.584181+00:00"
               }
             }
           ],
@@ -5575,7 +5575,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T20:39:34.045189+00:00"
+          "nextAttemptAt": "2027-01-20T22:13:19.584187+00:00"
         }
       }
     },
@@ -9290,17 +9290,17 @@
         "5e4936310ab748db2905f7c5c9cbc872e532acf0c906d940e8c825ff8016aee5"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-21T10:08:28.443409+00:00",
+      "checkedAt": "2026-12-21T22:12:49.439512+00:00",
       "documents": [
         {
-          "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
-          "title": "Microsoft 365 バックアップ でバックアップ ポリシーを作成、表示、編集する",
+          "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+          "title": "Microsoft 365 バックアップの新機能",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-15T19:59:14.789003+00:00",
-          "bodySha256": "f9d9f4fa03b75a1bcf6fd7cbb0a121f1c0ab822192ad288814c1ae512abaafec",
+          "checkedAt": "2026-12-15T22:05:04.909218+00:00",
+          "bodySha256": "3062640b62548152c8ca1d43ba6174779a63a689215150cd1ea30935d5c61a08",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
-          "source": "reviewed_candidate",
+          "source": "automatic_learn_search",
           "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
           "featureEvidence": {
             "product": "backup",
@@ -9317,10 +9317,10 @@
             "coverage": 1.0,
             "platforms": [],
             "score": 1.0,
-            "articleExcerpt": "## Create backup policies\r\n\r\nTo use Microsoft 365 Backup for SharePoint, Exchange, OneDrive or Entra, you need to create a backup policy for each product. A *policy* represents the backup plan defined by admins for protecting the Microsoft 365 data of an organization.\r\n\r\nA policy contains details of what data (SharePoint sites, Exchange mailboxes, OneDrive accounts, and Entra objects) to protect. For SharePoint, Exchange, and OneDrive, you can set the **Recovery window** when you create a policy and change it later on an active policy. The backup frequency isn't currently variable or modifiable. For more information, see Configure the backup recovery window.\r\n\r\nYou can create more than one backup policy for each product (SharePoint, Exchange, and OneDrive) with a limit of 100 policies per product, and each backup policy can protect up to 100,000 items. This allows you to segregate your data by logical partitions such as department, geography, and so on for ease of management and administration. Note that any SharePoint site, Exchange mailbox, or OneDrive account can be part of one backup policy only. For more information about capacity limits, see [Backup scale limits](backup-overview?view=o365-worldwide#backup-scale-limits).\r\n\r\nMicrosoft Entra Backup and Recovery Premium (preview), enabled through Microsoft 365 Backup, supports a single policy and full tenant backup. You can back up all the [supported Entra objects](/en-us/entra/backup/scope-supported-objects-limitations) in your tenant via a single policy for Entra backup. There is no provision to create more than one policy. There is no limit on the number of objects that can be backed up within the single policy. Premium's backup recovery window is fixed at 30 days and isn't configurable. Available backup history accumulates after each daily backup cycle. The Standard plan, included with Microsoft Entra ID P1 or P2, retains up to seven days. For plan differences and what happens when Premium stops, see [Microsoft Entra Backup and Recovery plans](/en-us/entra/backup/backup-recovery-plans). Supported objects include users, groups, apps, service principals, Conditional Access policies, named locations, authenti",
-            "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
-            "bodySha256": "7e198aa80f11a4c27f1f6d85794a3adf93b06a295323392b54bb71aea5614676",
-            "reviewedAt": "2026-11-21T10:08:28.456259+00:00"
+            "articleExcerpt": "### Protect Microsoft Entra directory objects with Premium backup (preview)\r\n\r\n**November 20, 2026**\r\n\r\nMicrosoft Entra Backup and Recovery Premium is in public preview and can be enabled through Microsoft 365 Backup. A single policy protects all supported directory objects in the tenant, with no documented object-count limit. Supported objects include users, groups, applications, service principals, Conditional Access policies, named locations, authentication method policy, and selected authorization policy properties. Agent ID is supported through its user and service principal objects. Premium creates daily backups and retains up to 30 days; history accumulates after each daily backup cycle, so enabling Premium doesn't immediately provide 30 days of history. The recovery window isn't configurable. Global Administrators and Microsoft Entra Backup Administrators can manage Entra backup; the Microsoft 365 Backup Administrator role alone doesn't grant Entra management privileges.\r\n\r\nFor more information, see [Overview of Microsoft 365 Backup](backup-overview?view=o365-worldwide), [Create and manage backup policies](backup-view-edit-policies?view=o365-worldwide), [Set up Microsoft 365 Backup](backup-setup?view=o365-worldwide).\r\n\r\n",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+            "bodySha256": "9e0b18b1fecac055ef1e9be96c5eddc25e4c79547fbd49435a53b101fb237886",
+            "reviewedAt": "2026-12-21T22:12:49.445611+00:00"
           }
         }
       ],
@@ -9334,6 +9334,11 @@
         {
           "url": "https://learn.microsoft.com/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
           "source": "reviewed_candidate",
+          "decision": "rejected_feature_or_platform_mismatch"
+        },
+        {
+          "url": "https://learn.microsoft.com/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+          "source": "automatic_learn_search",
           "decision": "adopted",
           "score": 1.0
         }
@@ -9344,24 +9349,24 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T10:08:28.456270+00:00",
+      "nextAttemptAt": "2027-01-20T22:12:49.445620+00:00",
       "variants": {
         "31d562988c1c416b6ab21b30680292f57d7cab26f21d9b86e89b6a3a7f1cecc1": {
           "sourceHashes": [
             "31d562988c1c416b6ab21b30680292f57d7cab26f21d9b86e89b6a3a7f1cecc1"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-21T10:08:25.580886+00:00",
+          "checkedAt": "2026-12-21T22:12:45.785979+00:00",
           "documents": [
             {
-              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
-              "title": "Microsoft 365 バックアップ でバックアップ ポリシーを作成、表示、編集する",
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+              "title": "Microsoft 365 バックアップの新機能",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-15T19:59:14.789003+00:00",
-              "bodySha256": "f9d9f4fa03b75a1bcf6fd7cbb0a121f1c0ab822192ad288814c1ae512abaafec",
+              "checkedAt": "2026-12-15T22:05:04.909218+00:00",
+              "bodySha256": "3062640b62548152c8ca1d43ba6174779a63a689215150cd1ea30935d5c61a08",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
-              "source": "reviewed_candidate",
+              "source": "automatic_learn_search",
               "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
               "featureEvidence": {
                 "product": "backup",
@@ -9378,10 +9383,10 @@
                 "coverage": 1.0,
                 "platforms": [],
                 "score": 1.0,
-                "articleExcerpt": "## Create backup policies\r\n\r\nTo use Microsoft 365 Backup for SharePoint, Exchange, OneDrive or Entra, you need to create a backup policy for each product. A *policy* represents the backup plan defined by admins for protecting the Microsoft 365 data of an organization.\r\n\r\nA policy contains details of what data (SharePoint sites, Exchange mailboxes, OneDrive accounts, and Entra objects) to protect. For SharePoint, Exchange, and OneDrive, you can set the **Recovery window** when you create a policy and change it later on an active policy. The backup frequency isn't currently variable or modifiable. For more information, see Configure the backup recovery window.\r\n\r\nYou can create more than one backup policy for each product (SharePoint, Exchange, and OneDrive) with a limit of 100 policies per product, and each backup policy can protect up to 100,000 items. This allows you to segregate your data by logical partitions such as department, geography, and so on for ease of management and administration. Note that any SharePoint site, Exchange mailbox, or OneDrive account can be part of one backup policy only. For more information about capacity limits, see [Backup scale limits](backup-overview?view=o365-worldwide#backup-scale-limits).\r\n\r\nMicrosoft Entra Backup and Recovery Premium (preview), enabled through Microsoft 365 Backup, supports a single policy and full tenant backup. You can back up all the [supported Entra objects](/en-us/entra/backup/scope-supported-objects-limitations) in your tenant via a single policy for Entra backup. There is no provision to create more than one policy. There is no limit on the number of objects that can be backed up within the single policy. Premium's backup recovery window is fixed at 30 days and isn't configurable. Available backup history accumulates after each daily backup cycle. The Standard plan, included with Microsoft Entra ID P1 or P2, retains up to seven days. For plan differences and what happens when Premium stops, see [Microsoft Entra Backup and Recovery plans](/en-us/entra/backup/backup-recovery-plans). Supported objects include users, groups, apps, service principals, Conditional Access policies, named locations, authenti",
-                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
-                "bodySha256": "7e198aa80f11a4c27f1f6d85794a3adf93b06a295323392b54bb71aea5614676",
-                "reviewedAt": "2026-11-21T10:08:28.163933+00:00"
+                "articleExcerpt": "### Protect Microsoft Entra directory objects with Premium backup (preview)\r\n\r\n**November 20, 2026**\r\n\r\nMicrosoft Entra Backup and Recovery Premium is in public preview and can be enabled through Microsoft 365 Backup. A single policy protects all supported directory objects in the tenant, with no documented object-count limit. Supported objects include users, groups, applications, service principals, Conditional Access policies, named locations, authentication method policy, and selected authorization policy properties. Agent ID is supported through its user and service principal objects. Premium creates daily backups and retains up to 30 days; history accumulates after each daily backup cycle, so enabling Premium doesn't immediately provide 30 days of history. The recovery window isn't configurable. Global Administrators and Microsoft Entra Backup Administrators can manage Entra backup; the Microsoft 365 Backup Administrator role alone doesn't grant Entra management privileges.\r\n\r\nFor more information, see [Overview of Microsoft 365 Backup](backup-overview?view=o365-worldwide), [Create and manage backup policies](backup-view-edit-policies?view=o365-worldwide), [Set up Microsoft 365 Backup](backup-setup?view=o365-worldwide).\r\n\r\n",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+                "bodySha256": "9e0b18b1fecac055ef1e9be96c5eddc25e4c79547fbd49435a53b101fb237886",
+                "reviewedAt": "2026-12-21T22:12:49.180544+00:00"
               }
             }
           ],
@@ -9395,6 +9400,11 @@
             {
               "url": "https://learn.microsoft.com/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
               "source": "reviewed_candidate",
+              "decision": "rejected_feature_or_platform_mismatch"
+            },
+            {
+              "url": "https://learn.microsoft.com/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
+              "source": "automatic_learn_search",
               "decision": "adopted",
               "score": 1.0
             }
@@ -9405,7 +9415,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T10:08:28.163943+00:00"
+          "nextAttemptAt": "2027-01-20T22:12:49.180552+00:00"
         }
       }
     },
@@ -10660,49 +10670,9 @@
       "sourceHashes": [
         "c8c5e5b2ac5725d6d2d799f5c0e620c52abd16e8aec38363942dc72d2f9ad64f"
       ],
-      "status": "verified",
-      "checkedAt": "2026-11-21T10:08:36.134227+00:00",
-      "documents": [
-        {
-          "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
-          "title": "Microsoft 365 Copilot のリリース ノート",
-          "locale": "ja-jp",
-          "checkedAt": "2026-10-29T01:52:15.356436+00:00",
-          "bodySha256": "74a42e36f920666d2a49ac9d74a33d6e7381c4f3eb757deab1bebde324a5c259",
-          "localeEvidence": "GET locale metadata and fetched article body",
-          "localeFallback": [],
-          "source": "reviewed_candidate",
-          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
-          "featureEvidence": {
-            "product": "copilot",
-            "matchedTerms": [
-              "custom",
-              "defined",
-              "onedrive",
-              "powerpoint",
-              "skill",
-              "stored"
-            ],
-            "requiredFeatureTerms": [
-              "custom",
-              "defined",
-              "onedrive",
-              "powerpoint",
-              "skill",
-              "stored"
-            ],
-            "coverage": 1.0,
-            "platforms": [
-              "web"
-            ],
-            "score": 1.0,
-            "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
-            "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
-            "bodySha256": "0f568526c7c6dbc3794d49a9592fefe749877e3ec123c721a513c7643ed30248",
-            "reviewedAt": "2026-11-21T10:08:36.352051+00:00"
-          }
-        }
-      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-21T22:12:51.770821+00:00",
+      "documents": [],
       "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
       "query": "Microsoft powerpoint copilot web onedrive custom skills",
       "explicitUrls": [],
@@ -10713,8 +10683,7 @@
         {
           "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
           "source": "reviewed_candidate",
-          "decision": "adopted",
-          "score": 1.0
+          "decision": "rejected_feature_or_platform_mismatch"
         }
       ],
       "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10722,56 +10691,16 @@
         "Microsoft powerpoint copilot web onedrive custom skills"
       ],
       "searchSucceeded": true,
-      "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T10:08:36.352067+00:00",
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2026-12-24T22:12:51.775539+00:00",
       "variants": {
         "c71b8c95deb3e69ac641e8996a42d3d73239d50554611b67cc19e1767c2318b6": {
           "sourceHashes": [
             "c71b8c95deb3e69ac641e8996a42d3d73239d50554611b67cc19e1767c2318b6"
           ],
-          "status": "verified",
-          "checkedAt": "2026-11-21T10:08:35.636797+00:00",
-          "documents": [
-            {
-              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
-              "title": "Microsoft 365 Copilot のリリース ノート",
-              "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:52:15.356436+00:00",
-              "bodySha256": "74a42e36f920666d2a49ac9d74a33d6e7381c4f3eb757deab1bebde324a5c259",
-              "localeEvidence": "GET locale metadata and fetched article body",
-              "localeFallback": [],
-              "source": "reviewed_candidate",
-              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
-              "featureEvidence": {
-                "product": "copilot",
-                "matchedTerms": [
-                  "custom",
-                  "defined",
-                  "onedrive",
-                  "powerpoint",
-                  "skill",
-                  "stored"
-                ],
-                "requiredFeatureTerms": [
-                  "custom",
-                  "defined",
-                  "onedrive",
-                  "powerpoint",
-                  "skill",
-                  "stored"
-                ],
-                "coverage": 1.0,
-                "platforms": [
-                  "web"
-                ],
-                "score": 1.0,
-                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
-                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
-                "bodySha256": "0f568526c7c6dbc3794d49a9592fefe749877e3ec123c721a513c7643ed30248",
-                "reviewedAt": "2026-11-21T10:08:35.849983+00:00"
-              }
-            }
-          ],
+          "status": "no_verified_document",
+          "checkedAt": "2026-12-21T22:12:51.513555+00:00",
+          "documents": [],
           "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
           "query": "Microsoft powerpoint copilot web onedrive custom skills",
           "explicitUrls": [],
@@ -10782,8 +10711,7 @@
             {
               "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
               "source": "reviewed_candidate",
-              "decision": "adopted",
-              "score": 1.0
+              "decision": "rejected_feature_or_platform_mismatch"
             }
           ],
           "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10791,56 +10719,16 @@
             "Microsoft powerpoint copilot web onedrive custom skills"
           ],
           "searchSucceeded": true,
-          "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T10:08:35.850003+00:00"
+          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+          "nextAttemptAt": "2026-12-24T22:12:51.518288+00:00"
         },
         "66db7adbd3b9bdad7fae4d374973e45b457037040fa4fbacc89c8d264e133ba5": {
           "sourceHashes": [
             "66db7adbd3b9bdad7fae4d374973e45b457037040fa4fbacc89c8d264e133ba5"
           ],
-          "status": "verified",
-          "checkedAt": "2026-11-21T10:08:31.813248+00:00",
-          "documents": [
-            {
-              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
-              "title": "Microsoft 365 Copilot のリリース ノート",
-              "locale": "ja-jp",
-              "checkedAt": "2026-10-29T01:52:15.356436+00:00",
-              "bodySha256": "74a42e36f920666d2a49ac9d74a33d6e7381c4f3eb757deab1bebde324a5c259",
-              "localeEvidence": "GET locale metadata and fetched article body",
-              "localeFallback": [],
-              "source": "reviewed_candidate",
-              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
-              "featureEvidence": {
-                "product": "copilot",
-                "matchedTerms": [
-                  "custom",
-                  "defined",
-                  "onedrive",
-                  "powerpoint",
-                  "skill",
-                  "stored"
-                ],
-                "requiredFeatureTerms": [
-                  "custom",
-                  "defined",
-                  "onedrive",
-                  "powerpoint",
-                  "skill",
-                  "stored"
-                ],
-                "coverage": 1.0,
-                "platforms": [
-                  "web"
-                ],
-                "score": 1.0,
-                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
-                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
-                "bodySha256": "0f568526c7c6dbc3794d49a9592fefe749877e3ec123c721a513c7643ed30248",
-                "reviewedAt": "2026-11-21T10:08:35.355038+00:00"
-              }
-            }
-          ],
+          "status": "no_verified_document",
+          "checkedAt": "2026-12-21T22:12:49.701772+00:00",
+          "documents": [],
           "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
           "query": "Microsoft powerpoint copilot web onedrive custom skills",
           "explicitUrls": [],
@@ -10851,8 +10739,7 @@
             {
               "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
               "source": "reviewed_candidate",
-              "decision": "adopted",
-              "score": 1.0
+              "decision": "rejected_feature_or_platform_mismatch"
             }
           ],
           "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10860,8 +10747,8 @@
             "Microsoft powerpoint copilot web onedrive custom skills"
           ],
           "searchSucceeded": true,
-          "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T10:08:35.355055+00:00"
+          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+          "nextAttemptAt": "2026-12-24T22:12:51.259326+00:00"
         }
       }
     },
@@ -19460,13 +19347,13 @@
             "effee8532c30c4acf3b511ac6f7cf75a9e26b6cf19af553beeac2b2b7c9af13a"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-21T20:39:43.016965+00:00",
+          "checkedAt": "2026-12-21T22:13:30.032645+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/plugins/declarative-agent-connected-agent",
               "title": "宣言型エージェントから他のエージェントに接続する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T20:39:40.565102+00:00",
+              "checkedAt": "2026-12-21T22:13:27.297949+00:00",
               "bodySha256": "7e6a50ab45b61e4ea68a57e22aeabee4005905aea3d64c42cbf9cd7437ea24f6",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -19490,7 +19377,7 @@
                 "articleExcerpt": "## Enabling connected agents\r\n\r\nYou must register connected agents in the [Microsoft Agent 365 agent registry](/en-us/microsoft-365/admin/manage/agent-registry). Connect to other agents by including the agents' title IDs in the existing [declarative agent's manifest](/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9). The other agent must be a declarative agent or have a [registered Agent2Agent agent card](/en-us/microsoft-365/copilot/extensibility/api/admin-settings/agent-registration/overview).\r\n\r\nFirst, get the title ID of the agent to connect. The title ID of an agent is a string of a single letter, an underscore, and a GUID. For a declarative agent, find it in the output of the **Provision** command in the Microsoft 365 Agents Toolkit or in [developer mode](debugging-agents-copilot-studio). For a Microsoft 365 Agent Registration, it's the `id` property of the [agentRegistration object](/en-us/microsoft-365/copilot/extensibility/api/admin-settings/agent-registration/resources/agentregistration).\r\n\r\n![Screenshot of Microsoft 365 Copilot session where Copilot has returned a card with debugging information showing the title ID](assets/images/declarative-agents/developer-mode-title-id.png)\r\n\r\nAdd the title ID to the [worker_agents](/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9) property as the `id`. The `worker_agents` property was added in declarative agent schema version 1.6.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-connected-agent",
                 "bodySha256": "a0f1066291a0136cfa096eb315aedaa0dfbf01b0f02eaef4bd584a513f49157f",
-                "reviewedAt": "2026-11-21T20:39:43.021428+00:00"
+                "reviewedAt": "2026-12-21T22:13:30.036863+00:00"
               }
             }
           ],
@@ -19519,20 +19406,20 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T20:39:43.022884+00:00"
+          "nextAttemptAt": "2027-01-20T22:13:30.038303+00:00"
         },
         "aa1eb7319057ba0b425114664bf910ebf1a5340224a1a3d4b65def90cedcd68f": {
           "sourceHashes": [
             "aa1eb7319057ba0b425114664bf910ebf1a5340224a1a3d4b65def90cedcd68f"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-21T20:39:34.490254+00:00",
+          "checkedAt": "2026-12-21T22:13:20.106184+00:00",
           "documents": [
             {
               "url": "https://learn.microsoft.com/ja-jp/plugins/declarative-agent-connected-agent",
               "title": "宣言型エージェントから他のエージェントに接続する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T20:39:40.565102+00:00",
+              "checkedAt": "2026-12-21T22:13:27.297949+00:00",
               "bodySha256": "7e6a50ab45b61e4ea68a57e22aeabee4005905aea3d64c42cbf9cd7437ea24f6",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -19556,7 +19443,7 @@
                 "articleExcerpt": "## Enabling connected agents\r\n\r\nYou must register connected agents in the [Microsoft Agent 365 agent registry](/en-us/microsoft-365/admin/manage/agent-registry). Connect to other agents by including the agents' title IDs in the existing [declarative agent's manifest](/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9). The other agent must be a declarative agent or have a [registered Agent2Agent agent card](/en-us/microsoft-365/copilot/extensibility/api/admin-settings/agent-registration/overview).\r\n\r\nFirst, get the title ID of the agent to connect. The title ID of an agent is a string of a single letter, an underscore, and a GUID. For a declarative agent, find it in the output of the **Provision** command in the Microsoft 365 Agents Toolkit or in [developer mode](debugging-agents-copilot-studio). For a Microsoft 365 Agent Registration, it's the `id` property of the [agentRegistration object](/en-us/microsoft-365/copilot/extensibility/api/admin-settings/agent-registration/resources/agentregistration).\r\n\r\n![Screenshot of Microsoft 365 Copilot session where Copilot has returned a card with debugging information showing the title ID](assets/images/declarative-agents/developer-mode-title-id.png)\r\n\r\nAdd the title ID to the [worker_agents](/en-us/microsoft-365/copilot/extensibility/declarative-agent-manifest-1.9) property as the `id`. The `worker_agents` property was added in declarative agent schema version 1.6.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/declarative-agent-connected-agent",
                 "bodySha256": "a0f1066291a0136cfa096eb315aedaa0dfbf01b0f02eaef4bd584a513f49157f",
-                "reviewedAt": "2026-11-21T20:39:40.565163+00:00"
+                "reviewedAt": "2026-12-21T22:13:27.298001+00:00"
               }
             }
           ],
@@ -19585,7 +19472,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T20:39:42.795556+00:00"
+          "nextAttemptAt": "2027-01-20T22:13:29.777680+00:00"
         },
         "e8c0dd0053f5b3ae4d7bd49dab7660502160cdc4cba412f2bedfb037be1d9844": {
           "sourceHashes": [
@@ -21846,14 +21733,14 @@
             "6a23494141a6da24e3aef7b32ef51813299280c8b7a4abde31f715898bfb0d76"
           ],
           "status": "verified",
-          "checkedAt": "2026-11-21T10:09:26.495342+00:00",
+          "checkedAt": "2026-12-21T22:12:52.029205+00:00",
           "documents": [
             {
-              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-phone-providers",
-              "title": "SMS と音声による認証用に任意のテレフォニー プロバイダーを選択する",
+              "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-telephony-providers",
+              "title": "SMS および音声認証用に独自のテレフォニー プロバイダーを選択する",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T10:09:32.516185+00:00",
-              "bodySha256": "31b6366c0bd6da5b8cb703c995680f9f0459e21387e8ada75d8c806ba669afaf",
+              "checkedAt": "2026-12-21T22:12:58.896141+00:00",
+              "bodySha256": "e21df0f9ec7b8b7eac29ab6f20a2b5647cf98a9f0223141428f68177a733ba6e",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
@@ -21881,55 +21768,33 @@
                 "coverage": 1.0,
                 "platforms": [],
                 "score": 1.2,
-                "articleExcerpt": "# Choose your own telephony provider for SMS and voice authentication\r\n\r\nChoose Your Own Telephony Provider (CYOT) lets your organization use a supported telephony provider to deliver SMS and voice authentication for Microsoft Entra ID.\r\n\r\nWith CYOT, Microsoft Entra continues to manage the authentication experience, including one-time passcode (OTP) generation and validation, while SMS messages and voice calls are delivered through the telephony provider that your organization selects and configures.\r\n\r\nCYOT gives your organization more control over telephony provider selection, geographic coverage, pricing, and telephony delivery.\r\n\r\nImportant\r\n\r\nMicrosoft recommends phishing-resistant authentication methods, such as [passkeys](concept-authentication-passkeys-fido2), instead of SMS or voice. Use a telephony provider only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.\r\n\r\n",
+                "articleExcerpt": "# Choose your own telephony provider for SMS and voice authentication\r\n\r\nChoose Your Own Telephony Provider (CYOT) lets your organization use a supported telephony provider to deliver SMS and voice authentication for Microsoft Entra ID. CYOT is the recommended option when a supported offering meets your coverage, contractual, and compliance requirements.\r\n\r\nThis overview covers CYOT and Bring Your Own Telephony Provider (BYOT). Both options connect Microsoft Entra to a telephony provider through an integration in your Azure subscription; purchasing and deployment differ.\r\n\r\nCYOT combines providers evaluated by Microsoft for geographic coverage and fraud protection capabilities with Microsoft Security Store purchasing, Azure subscription billing, centralized subscription management, and guided deployment in the Microsoft Entra admin center.\r\n\r\nMicrosoft Entra continues to manage the authentication experience, including one-time passcode (OTP) generation and validation. Your organization selects and configures a provider based on its coverage, pricing, and other requirements, while the provider delivers SMS messages and voice calls.\r\n\r\nTo get started, [set up the integration in the admin center (CYOT)](choose-your-own-telephony-set-up).\r\n\r\n**When to use BYOT:** Consider Bring Your Own Telephony Provider (BYOT) when an existing provider agreement or a specific requirement cannot be accommodated through the supported CYOT offerings. See [Set up SMS and voice with your own telephony provider by using APIs (BYOT)](bring-your-own-telephony-set-up).\r\n\r\nImportant\r\n\r\nMicrosoft recommends phishing-resistant authentication methods, such as [passkeys](concept-authentication-passkeys-fido2), instead of SMS or voice. Use a telephony provider only for user populations that have a business, regulatory, or technical requirement for telephony-based authentication.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-phone-providers",
-                "bodySha256": "fc07ff0478f62a00fc560e34c4062774d371f74c45f2450288b58ccd7f2de8b4",
-                "reviewedAt": "2026-11-21T10:09:32.516235+00:00"
+                "bodySha256": "b01205ecbb2c08d7c5c0f8066dd171625e9abeb4dea31651a9e2b5fd13d354f6",
+                "reviewedAt": "2026-12-21T22:12:58.896197+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/concept-sms-voice-retirement",
               "title": "既定でのパスキーと、Microsoftが提供する SMS および音声認証の廃止",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T10:09:34.946962+00:00",
-              "bodySha256": "b8bd0b958b2a8b3ad716062fd0e731dc97a05fe84a2b17762a45bbe186102c9b",
+              "checkedAt": "2026-12-21T22:13:01.754223+00:00",
+              "bodySha256": "4ea3c1555bc9c131a4abadd391d1462b85c4de170d60317da86b58f2cd9770ea",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
               "source": "explicit_message_link",
               "rationale": "Explicit official article from this approved notification.",
               "featureEvidence": {
-                "product": "entra",
-                "matchedTerms": [
-                  "authentication",
-                  "choose",
-                  "provider",
-                  "sms",
-                  "telephony",
-                  "voice"
-                ],
-                "requiredFeatureTerms": [
-                  "authentication",
-                  "choose",
-                  "own",
-                  "provider",
-                  "sms",
-                  "telephony",
-                  "voice"
-                ],
-                "coverage": 0.857,
-                "platforms": [],
-                "score": 1.057,
-                "articleExcerpt": "# Passkeys by default and retirement of Microsoft-provided SMS and voice authentication\r\n\r\nTo help enterprises adopt AI at scale, it is imperative for users to use secure authentication and move from phishable authentication methods to phishing-resistant authentication methods like [passkeys](concept-authentication-passkeys-fido2). Therefore, Microsoft Entra ID is making passkeys the default sign-in experience, so every organization gets phishing-resistant security by default. SMS and voice are no longer positioned as secure authentication methods and will no longer be provided natively in Entra ID.\r\n\r\nStarting September 1, 2026, passkeys become the default authentication experience and will be automatically enabled for users enabled for SMS or voice. From February 1, 2027, Microsoft-provided telephony delivery for SMS and voice will be retired for all users except Global Administrators and external users. For Global Administrators and external users, Microsoft-provided SMS and voice authentication will be retired on July 1, 2027. Customers who still require these methods should configure a telephony provider through Microsoft Security Store. Soprano and Telesign are the initial providers available during the private preview, and more providers will become available by general availability. For provider and offer information, see [Choose a telephony provider for SMS and voice authentication](concept-phone-providers).\r\n\r\nUsers who already sign in with passkeys, Windows Hello for Business, or another phishing-resistant method can continue using those methods. However, users who remain enabled for SMS or voice might still receive prompts to register passkeys on eligible devices. The July 1, 2027 retirement date applies to Global Administrators and external users. Internal guest users aren't included in that July 1 group and still follow the February 1, 2027 retirement date. To check who in your tenant still uses SMS or Voice, see Find active SMS or Voice users in your tenant.\r\n\r\n",
                 "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement",
-                "bodySha256": "94edf8bd9d7b4cb31748634d2e9ef097b3cc5b79372e9fa645c11153c92054c2",
-                "reviewedAt": "2026-11-21T10:09:34.947040+00:00"
+                "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
+                "reviewedAt": "2026-12-21T22:13:01.754289+00:00"
               }
             },
             {
               "url": "https://learn.microsoft.com/ja-jp/security/store/customers/how-to-purchase-a-saas-solution-and-deploy-a-linked-solution",
               "title": "SaaS ソリューションを購入し、リンクされたソリューションをデプロイする",
               "locale": "ja-jp",
-              "checkedAt": "2026-11-21T10:09:38.620749+00:00",
+              "checkedAt": "2026-12-21T22:13:05.927026+00:00",
               "bodySha256": "1d1825f5c9add28cbf22e18e9b5e9e9580ea6ef573b4fec493e1966aca4b9529",
               "localeEvidence": "GET locale metadata and fetched article body",
               "localeFallback": [],
@@ -21938,7 +21803,7 @@
               "featureEvidence": {
                 "canonicalArticle": "https://learn.microsoft.com/en-us/security/store/customers/how-to-purchase-a-saas-solution-and-deploy-a-linked-solution",
                 "bodySha256": "7442a4e1f94b64e451f17ecfd1c74a465cb4536afd38ed8c54023bfbcff2c816",
-                "reviewedAt": "2026-11-21T10:09:38.620799+00:00"
+                "reviewedAt": "2026-12-21T22:13:05.927071+00:00"
               }
             }
           ],
@@ -21962,8 +21827,7 @@
             {
               "url": "https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement",
               "source": "explicit_message_link",
-              "decision": "adopted",
-              "score": 1.057
+              "decision": "adopted"
             },
             {
               "url": "https://learn.microsoft.com/security/store/customers/how-to-purchase-a-saas-solution-and-deploy-a-linked-solution",
@@ -21977,7 +21841,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Articles verified against this snapshot version.",
-          "nextAttemptAt": "2026-12-21T10:09:38.620806+00:00"
+          "nextAttemptAt": "2027-01-20T22:13:05.927077+00:00"
         },
         "4dc836693caae4d97da86db67ae735a17536cc7e4de06b7e3c7605cef7eb264c": {
           "sourceHashes": [
@@ -22120,14 +21984,14 @@
         "1296efa3c37d924fe1ee0e7c79cc04ed019c1e1dd9d0dcc3a32c635ed7b8102b"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-21T10:09:38.902801+00:00",
+      "checkedAt": "2026-12-21T22:13:06.186383+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365-apps/admin-center/update-repair",
           "title": "[更新プログラムの修復] を使用して Microsoft 365 Apps の更新プログラムの問題を特定して修復する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-21T10:09:46.293216+00:00",
-          "bodySha256": "50276c9b52e514a6a4ba84c304d2db4571943e0f25170f45b4203dce58f41673",
+          "checkedAt": "2026-12-21T22:13:13.784697+00:00",
+          "bodySha256": "d18f53c95e0ceddd2b3b5e2126cf99c7a2b3ad96f0ceb061a1a9083675bd012b",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -22145,10 +22009,10 @@
             "coverage": 1.0,
             "platforms": [],
             "score": 1.0,
-            "articleExcerpt": "## How Update Repair works\r\n\r\nUpdate Repair uses device data reported to Inventory, including the installed Microsoft 365 Apps version and build, the target version policy, and Click-to-Run error information. It compares the installed version with the latest version available for the device's configured update channel and assigns a status.\r\n\r\nThe report shows devices in the **Needs repair** and **Needs attention** states. Devices that are **Up to date** or **Outdated** aren't shown because they don't currently require remediation.\r\n\r\n| Status | What it means |\r\n| --- | --- |\r\n| **Up to date** | The device is on the latest available version for its update channel. |\r\n| **Outdated** | The device is one or two versions behind and has no reported error. |\r\n| **Needs repair** | The device is at least one version behind and has an error that doesn't require separate remediation, or it's at least three versions behind and has no reported error. |\r\n| **Needs attention** | The device has an error that requires separate remediation, or it otherwise qualifies for repair but is running a Microsoft 365 Apps build earlier than `16.0.20326.20000`. These devices aren't eligible for the **Repair** action. |\r\n\r\n",
+            "articleExcerpt": "## How Update Repair works\r\n\r\nUpdate Repair uses device data reported to Inventory, including the installed Microsoft 365 Apps version and build, the target version policy, and Click-to-Run error information. It compares the installed version with the latest version available for the device's configured update channel and assigns a status.\r\n\r\nThe report shows devices in the **Needs repair** and **Needs attention** states. Devices that are **Up to date** or **Outdated** aren't shown because they don't currently require remediation.\r\n\r\n| Status | What it means |\r\n| --- | --- |\r\n| **Up to date** | The device is on the latest available version for its update channel. |\r\n| **Outdated** | The device is one or two versions behind and has no reported error. |\r\n| **Needs repair** | The device is at least one version behind and has an error that doesn't require separate remediation, or it's at least three versions behind and has no reported error. |\r\n| **Needs attention** | The device has an error that requires separate remediation, or it otherwise qualifies for repair but is running a Microsoft 365 Apps build earlier than `16.0.20326.20000`. These devices aren't eligible for the **Repair** action. |\r\n\r\nNote\r\n\r\nUpdate Repair doesn't consider error codes `50006` (apps in use), `50002` (update trigger disabled), or `30156` (user postponed the update) when determining whether a device needs repair. Devices reporting only these errors that are one or two versions behind (N-1 or N-2) remain **Outdated** and don't appear in the report. Devices three or more versions behind are still evaluated using the normal version-gap and administrator-configured target-version rules.\r\n\r\nNote\r\n\r\nVersion 2608 is the final feature update for Microsoft 365 Apps on Windows 10. Devices remain on Version 2608 and receive security updates through October 10, 2028. For details, see [Windows 10 end of support and Microsoft 365 Apps](../end-of-support/windows-10-support).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365-apps/admin-center/update-repair",
-            "bodySha256": "4ec8c72ef8739d7727a8e9276d2423077f30e779ba3796fd98495782c5f40038",
-            "reviewedAt": "2026-11-21T10:09:46.293263+00:00"
+            "bodySha256": "b16a09aac568180260185af3261eb639b82a7a80828fe9733a8fc760ddfa1a17",
+            "reviewedAt": "2026-12-21T22:13:13.784742+00:00"
           }
         }
       ],
@@ -22175,7 +22039,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T10:09:46.293270+00:00",
+      "nextAttemptAt": "2027-01-20T22:13:13.784747+00:00",
       "variants": {}
     },
     "MC1515930": {
@@ -24197,7 +24061,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-21T09:32:02.931252+00:00",
+      "checkedAt": "2026-12-21T22:13:30.289589+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24212,7 +24076,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T09:32:05.171290+00:00"
+            "reviewedAt": "2026-12-21T22:13:33.097417+00:00"
           }
         },
         {
@@ -24228,7 +24092,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T09:32:05.171547+00:00"
+            "reviewedAt": "2026-12-21T22:13:33.097626+00:00"
           }
         }
       ],
@@ -24272,7 +24136,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T15:32:05.171553+00:00",
+      "nextAttemptAt": "2026-12-22T04:13:33.097629+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24280,7 +24144,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-21T09:32:05.432013+00:00",
+      "checkedAt": "2026-12-21T22:13:33.352057+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24308,7 +24172,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-21T09:32:06.534488+00:00"
+            "reviewedAt": "2026-12-21T22:13:34.564366+00:00"
           }
         },
         {
@@ -24324,7 +24188,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "ceb089a2ae7c6811865ea8a4c02b795c8b3b53a1023b797ad74c37bead82f031",
-            "reviewedAt": "2026-12-21T09:32:06.534705+00:00"
+            "reviewedAt": "2026-12-21T22:13:34.564578+00:00"
           }
         },
         {
@@ -24353,7 +24217,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-21T09:32:06.536627+00:00"
+            "reviewedAt": "2026-12-21T22:13:34.566418+00:00"
           }
         }
       ],
@@ -24405,7 +24269,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-21T15:32:06.536634+00:00",
+      "nextAttemptAt": "2026-12-22T04:13:34.566422+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -25510,12 +25374,12 @@
     "snapshots": 64,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-21T09:32:06.829776+00:00",
+    "checkedAt": "2026-12-21T22:13:34.974050+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 73,
+      "no_verified_document": 74,
       "not_researched": 0,
-      "verified": 119
+      "verified": 118
     },
     "latestCounts": {
       "fetch_failed": 0,
@@ -25525,12 +25389,12 @@
     },
     "latestTotal": 83,
     "pendingAttempts": 0,
-    "processedThisRun": 2,
+    "processedThisRun": 13,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 172,
+      "no_verified_document": 175,
       "not_researched": 0,
-      "verified": 236
+      "verified": 233
     },
     "retrievalErrors": 2,
     "coverage": "partial",
