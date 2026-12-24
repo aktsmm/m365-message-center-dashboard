@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:48:13.6725824+00:00",
+  "generatedAt": "2026-12-24T02:54:38.3304842+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
   "headline": "年末年始の変更確認と、2027年2月のEntra SMS・音声認証廃止への備え",
   "executiveSummary": "最優先はEntra IDのMicrosoft提供SMS・音声認証の廃止です。2027年2月1日開始のため、代替方式への移行または顧客管理の通信事業者構成を事前に完了する必要があります(MC1528000、MC1426371)。SSPRにも影響し、登録済み認証方法の必須化は2027年3月に予定されています(MC1536049、MC1325414)。直近ではコネクタ分析の旧画面廃止、Copilotの外部メール送信制御、2027年1月からのEdge MV2廃止とTargeted release廃止の確認が必要です(MC1575960、MC1583195、MC1467356、MC1490899)。本分析は抜粋に基づくため、記載のない日程や対応は未確認です。",
@@ -1185,22 +1185,6 @@
       "validatedAt": "2026-10-20T07:48:03.1068015+00:00"
     },
     {
-      "id": "MC1492959",
-      "japaneseTitle": "Audio Overviewにエピソード分割や秘密度ラベル対応が追加",
-      "japaneseFacts": {
-        "change": "Audio Overviewにトピック別エピソード、OneDrive保存時の秘密度ラベル継承、OneNote・Loop・txt・メール・Teams会議/チャット対応が追加される。",
-        "impact": "Audio Overviewを作成・利用するユーザーと、OneDriveで利用する組織。",
-        "timing": "全世界でGAとして2026年11月上旬(従来は10月下旬)に開始、11月下旬に完了予定。",
-        "action": "管理者の事前対応は不要で、対象ユーザーに自動展開される。"
-      },
-      "japaneseDetailedSummary": "Audio Overviewの新機能が展開されます。長いノートブックはトピック別エピソードに整理され、移動しやすくなります。OneDriveに保存する際はPurview秘密度ラベルに対応し、元コンテンツのラベルのうち最も制限の厳しいものが保存ファイルに継承されます。ノートブック内のAudio Overviewにはまだラベルは付きません。OneNoteページ、Loopページ、.txtファイル、メール、Teams会議、Teamsチャットも対象コンテンツとして利用可能になります。全世界で2026年11月上旬(従来は10月下旬)から下旬にかけて展開予定です。管理者の準備作業は不要で、対象ユーザーに自動で提供されます。提供された原文は途中までのため、以降の内容は不明です。",
-      "japaneseBodyTranslation": "2026年10月26日更新:タイムラインを更新しました。ご理解に感謝します。\n[概要と理由]\nMicrosoftは、長いコンテンツのナビゲーションを容易にし、企業の情報保護をサポートし、より多くの種類のコンテンツからオーディオ概要を作成できるよう、Audio Overviewの新機能を展開します。\nエピソード\n長くコンテンツの多いノートブックでは、Audio Overviewがトピックごとのエピソードに議論を整理できます。これによりユーザーは音声内を移動しやすく、コンテンツの各部分に集中できます。\nOneDriveへの保存時の秘密度ラベル\nAudio Overviewは、OneDriveに保存する際にMicrosoft Purviewの秘密度ラベルをサポートします。ソースコンテンツに秘密度ラベルがある場合、保存されたAudio Overviewはソースの中で最も制限の厳しいラベルを継承します。秘密度ラベルはOneDrive内の保存ファイルに適用されます。ノートブック内のAudio Overviewにはまだ秘密度ラベルは付きません。\nサポートされるコンテンツタイプの追加\nAudio Overviewは、ノートブックに追加された次のような追加コンテンツタイプを理解し、それに基づいて議論できるようになりました:\n• OneNoteページ\n• Loopページ\n• プレーンテキスト(.txt)ファイル\n• メール\n• Teams会議\n• Teamsチャット\n[ロールアウトスケジュール]\n一般提供(全世界):2026年11月上旬(以前は10月下旬)に展開を開始し、11月下旬に完了予定です。\n[組織への影響]\n影響を受ける対象:\n• Audio Overviewを作成・利用するユーザー。\n• OneDriveに保存または格納されたMicrosoft 365コンテンツでAudio Overviewを使用する組織。\nプラットフォーム/サービス:\n• Microsoft 365 Copilot\n• Audio Overview\n• OneDrive\n• Microsoft Purview秘密度ラベル\n何が起こるか:\n• ユーザーはトピックベースのエピソードで長いAudio Overviewを移動できます。\n• ユーザーはOneNoteページ、Loopページ、.txtファイル、メール、Teams会議、Teamsチャットなど追加のコンテンツタイプに基づいてAudio Overviewを作成できます。\n• ラベル付きソースコンテンツからOneDriveに保存されたAudio Overviewは、ソースの中で最も制限の厳しい秘密度ラベルを継承します。\n• このリリースでは、ノートブック内にある間のAudio Overviewへの秘密度ラベル付けは導入されません。\n[必要なアクション/推奨事項]\nこの更新に備えて管理者の操作は不要です。これらのAudio Overviewの改善は対象ユーザーに自動的に展開されます。\n秘密度ラベルについては、ラベル付きソースコンテンツからAudio OverviewがOneDriveに保存されると、保存ファイルはソースの中で最も制限の厳しい秘密度ラベルを自動的に継承します。\n(以降の原文は提供範囲外のため省略されています。)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "9884970fc4c9786a2dfc0b67875b9e8e9553fc06851c6a9bc66d5b7e7196cc1e",
-      "validatedAt": "2026-10-30T00:03:23.702234+00:00"
-    },
-    {
       "id": "MC1505610",
       "japaneseTitle": "Brand Center設定時にPublic CDNが任意になる",
       "japaneseFacts": {
@@ -1871,9 +1855,25 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
+    },
+    {
+      "id": "MC1492959",
+      "japaneseTitle": "Audio Overviewにエピソード分割、秘密度ラベル継承、対応コンテンツ追加",
+      "japaneseFacts": {
+        "change": "トピック別エピソード、OneDrive保存時の秘密度ラベル継承、対応コンテンツ形式が追加されます。",
+        "impact": "Audio Overviewを作成・利用するユーザーと、OneDrive上のM365コンテンツで利用する組織が対象です。",
+        "timing": "一般提供は2026年11月上旬に開始し、2027年1月中旬に完了する見込みです。",
+        "action": "ラベル対応には、テナント管理者が動画ファイルの秘密度ラベルを有効にする必要があります。"
+      },
+      "japaneseDetailedSummary": "Microsoftは2026年12月22日にタイムラインを更新しました。Audio Overviewでは、長く内容の多いノートブックの音声をトピック別エピソードに整理できるようになります。OneDriveに保存すると、ソースのうち最も制限の厳しいPurview秘密度ラベルを継承します。OneNoteページ、Loopページ、.txt、メール、Teamsの会議とチャットにも対応します。一般提供は2026年11月上旬に開始し、2027年1月中旬に完了する見込みです。ラベル対応には、テナントで動画ファイルの秘密度ラベルを有効にする必要があります。ノートブック内の音声にはラベルは適用されません。",
+      "japaneseBodyTranslation": "2026年12月22日更新:タイムラインを更新しました。お待ちいただきありがとうございます。\n[内容と理由]\nMicrosoftは、長いコンテンツの操作を容易にし、企業の情報保護に対応し、より多くの種類のコンテンツから音声の概要を作成できるように、Audio Overviewの新機能を展開しています。\nエピソード\n長く内容の豊富なノートブックでは、Audio Overviewが会話をトピックに基づくエピソードに整理できます。これにより、音声内を移動しやすくなり、コンテンツの異なる部分に集中できます。\nOneDriveへの保存時の秘密度ラベル\nAudio Overviewは、OneDriveに保存する際にMicrosoft Purviewの秘密度ラベルをサポートするようになりました。ソースコンテンツに秘密度ラベルが含まれる場合、保存されるAudio Overviewはソースの中で最も制限の厳しいラベルを継承します。秘密度ラベルはOneDriveに保存されたファイルに適用されます。ノートブック内のAudio Overviewには、まだ秘密度ラベルは付きません。\nAudio Overviewの秘密度ラベル対応には、テナントで動画ファイルの秘密度ラベルを有効にする必要があります。Audio Overviewは音声の成果物ですが、秘密度ラベルの権限が確実に適用されるようにMP4ファイルとして保存されます。テナント管理者は、これらの手順に従ってこの機能を有効にできます。\n対応コンテンツ形式の追加\nAudio Overviewは、ノートブックに追加された次の種類のコンテンツも理解し、それに基づいて会話を構成できるようになります。\n• OneNoteページ\n• Loopページ\n• プレーンテキスト(.txt)ファイル\n• メール\n• Teams会議\n• Teamsチャット\n[展開スケジュール]\n一般提供(全世界):2026年11月上旬(以前は10月下旬)に展開を開始し、2027年1月中旬(以前は2026年11月下旬)までに完了する見込みです。\n[組織への影響]\n影響を受ける対象:\n• Audio Overviewを作成および利用するユーザー。\n• OneDriveに格納または保存されたMicrosoft 365コンテンツでAudio Overviewを使用する組織。\nプラットフォーム/サービス:\n• Microsoft 365 Copilot\n• Audio Overview\n• OneDrive\n• Microsoft Purview秘密度ラベル\n変更点:\n• ユーザーはトピックに基づくエピソードで、長いAudio Overview内を移動できます。\n• ユーザーはOneNoteページ、Loopページ、.txtファイル、メール、Teams会議、Teamsチャットなどの追加形式に基づくAudio Overviewを作成できます。\n• ラベル付きのソースコンテンツからOneDriveに保存されたAudio Overviewは、ソースの中で最も制限の厳しい秘密度ラベルを継承します。\n• 今回のリリースでは、ノートブック内にある間のAudio Overviewへの秘密度ラベル付けは導入されません。\n[必要な対応/...(原文はここで途切れています)",
+      "sourceCharacterCount": 2500,
+      "sourceTruncated": true,
+      "sourceHash": "e33001cac962b0720c9de4e4e69869a71d33834083cf493ee954215645f0b7cf",
+      "validatedAt": "2026-12-24T02:54:38.3192018+00:00"
     }
   ],
+  "summaryGeneratedAt": "2026-12-24T02:48:13.525417+00:00",
   "summarySourceHash": "856db866ea7146ef8666f18bde97e21448376c9c7ae28cc6d79a406fece4b04d",
-  "summaryGeneratedAt": "2026-12-24T02:48:13.5254170+00:00",
   "sourceAgentRunId": "51493730336"
 }
