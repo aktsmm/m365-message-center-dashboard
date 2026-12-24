@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-12-24T00:30:23.2778326+00:00",
-  "snapshotGeneratedAt": "2026-12-21T01:17:31.3805247+00:00",
+  "observedAt": "2026-12-24T09:00:11.5460566+00:00",
+  "snapshotGeneratedAt": "2026-12-24T02:41:06.677481+00:00",
   "summary": {
-    "status": "current",
-    "reason": ""
+    "reason": "",
+    "status": "current"
   },
   "translations": {
-    "current": 83,
-    "total": 83,
-    "pending": 0
+    "pending": 0,
+    "total": 80,
+    "current": 80
   },
   "live": {
-    "repoFacts": 83,
-    "liveFacts": 83,
+    "repoFacts": 80,
+    "liveSnapshot": "2026-12-24T02:41:06.6774810+00:00",
     "status": "current",
-    "liveSnapshot": "2026-12-21T01:17:31.3805247+00:00"
+    "liveFacts": 80
   },
   "attempts": {
     "translations": {
@@ -30,8 +30,8 @@
     }
   },
   "action": {
-    "workflow": null,
     "lane": null,
+    "workflow": null,
     "status": "not_needed"
   }
 }
