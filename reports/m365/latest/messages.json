@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "50706446119",
-    "generatedAt": "2026-12-21T01:17:31.3805247+00:00",
+    "runId": "51493563611",
+    "generatedAt": "2026-12-24T02:41:06.6774810+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 83,
-    "majorChanges": 26,
+    "total": 80,
+    "majorChanges": 24,
     "highSeverity": 1,
-    "actionRequired": 10,
+    "actionRequired": 9,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 5
+    "updatedLast7Days": 2
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 49
+      "count": 47
     },
     {
       "name": "Microsoft Entra",
@@ -25,10 +25,41 @@
     },
     {
       "name": "Microsoft 365 Copilot Chat",
-      "count": 10
+      "count": 9
     }
   ],
   "messages": [
+    {
+      "id": "MC1492959",
+      "title": "(Updated) Audio Overview Updates",
+      "category": "stayInformed",
+      "severity": "normal",
+      "isMajorChange": false,
+      "startDateTime": "2026-10-09T20:43:49.0000000+00:00",
+      "endDateTime": "2027-02-22T08:00:00.0000000+00:00",
+      "lastModifiedDateTime": "2026-12-22T19:36:00.0000000+00:00",
+      "actionRequiredByDateTime": null,
+      "services": [
+        "Microsoft 365 suite"
+      ],
+      "tags": [
+        "New feature",
+        "Updated message",
+        "User impact"
+      ],
+      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
+      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
+      "bodyText": "Updated December 22, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why:]\nMicrosoft is rolling out new capabilities in Audio Overview to make it easier to navigate longer content, support enterprise information protection, and create audio overviews from more types of content.\nEpisodes\nFor longer and more content-rich notebooks, Audio Overview can organize the discussion into topic-based episodes. This makes it easier for users to navigate the audio and focus on different parts of the content.\nSensitivity labels when saving to OneDrive\nAudio Overviews now support Microsoft Purview sensitivity labels when saved to OneDrive. If the source content includes sensitivity labels, the saved Audio Overview inherits the most restrictive label from its sources. Sensitivity labels apply to the saved file in OneDrive. Audio Overviews within the notebook are not yet sensitivity labeled.\nSensitivity label support for Audio Overviews requires tenants to enable sensitivity labels for video files. While Audio Overviews are audio artifacts, they are stored as MP4 files to ensure sensitivity label permissions are enforced. Tenant admins can enable this capability by following these instructions.\nMore supported content types\nAudio Overview can now understand and ground its discussion in additional types of content added to a notebook, including:\n• OneNote pages\n• Loop pages\n• Plain text (.txt) files\n• Emails\n• Teams meetings\n• Teams chats\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in early November 2026 (previously late October) and expect to complete by mid-January 2027 (previously late November 2026).\n[Impact on Your Organization:]\nWho is affected:\n• Users who create and consume Audio Overviews.\n• Organizations that use Audio Overview with Microsoft 365 content stored or saved in OneDrive.\nPlatforms/Services:\n• Microsoft 365 Copilot\n• Audio Overview\n• OneDrive\n• Microsoft Purview sensitivity labels\nWhat will happen:\n• Users can navigate longer Audio Overviews through topic-based episodes.\n• Users can create Audio Overviews grounded in additional content types, including OneNote pages, Loop pages, .txt files, emails, Teams meetings, and Teams chats.\n• Audio Overviews saved to OneDrive from labeled source content will inherit the most restrictive sensitivity label from the sources.\n• This release does not introduce sensitivity labeling for Audio Overviews while they remain within the notebook.\n[Action Required/Recommendations:]\nNo admin action is required to prepare for this update. These Audio Overview improvements will roll out automatically to eligible users.\nFor sensitivity labels, when an Audio Overview is saved to OneDrive from labeled source content, the saved file will automatically inherit the most restrictive sensitivity label from its sources. No additional configuration is required as part of this feature rollout.\n[Compliance considerations:]\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. Audio Overview uses AI capabilities to generate audio grounded in Microsoft 365 content, including additional supported content types.\nDoes the change provide end users any new way of interacting with generative AI?Yes. Users can create and navigate Audio Overviews from more supported Microsoft 365 content sources.\nDoes the change modify, interrupt, or disable Purview capabilities such as Information Protection labels?Yes. Audio Overviews saved to OneDrive from labeled source content inherit the most restrictive sensitivity label from the sources.",
+      "details": [
+        {
+          "name": "Summary",
+          "value": "Microsoft is enhancing Audio Overview with topic-based episodes for easier navigation, support for sensitivity labels on files saved to OneDrive, and expanded content types including OneNote, Loop pages, emails, and Teams chats. The update rolls out worldwide from November 2026 to January 2027 with no admin action needed."
+        }
+      ],
+      "officialDocumentUrls": [
+        "https://learn.microsoft.com/powershell/module/microsoft.online.sharepoint.powershell/set-spotenant?view=sharepoint-ps"
+      ]
+    },
     {
       "id": "MC1562269",
       "title": "(Updated) Sync between Copilot desktop app and Microsoft Edge",
@@ -1028,7 +1059,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.6506313Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.650632Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-21T01:17:36.6506322Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446699Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446702Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446704Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1551,35 +1582,6 @@
         {
           "name": "Summary",
           "value": "Microsoft is enabling Outlook users to transfer meeting organizer roles within their organization, improving meeting continuity during role changes or leave. The rollout begins November 2026 for non-online meetings, with phased support for Teams meetings and artifacts. The feature requires acceptance by the new organizer and preserves meeting content."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1492959",
-      "title": "(Updated) Audio Overview Updates",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-09T20:43:49.0000000+00:00",
-      "endDateTime": "2026-12-30T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-26T22:18:21.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "New feature",
-        "Updated message",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "Updated October 26, 2026: We have updated the timeline. Thank you for your patience.\n[What and Why:]\nMicrosoft is rolling out new capabilities in Audio Overview to make it easier to navigate longer content, support enterprise information protection, and create audio overviews from more types of content.\nEpisodes\nFor longer and more content-rich notebooks, Audio Overview can organize the discussion into topic-based episodes. This makes it easier for users to navigate the audio and focus on different parts of the content.\nSensitivity labels when saving to OneDrive\nAudio Overviews now support Microsoft Purview sensitivity labels when saved to OneDrive. If the source content includes sensitivity labels, the saved Audio Overview inherits the most restrictive label from its sources. Sensitivity labels apply to the saved file in OneDrive. Audio Overviews within the notebook are not yet sensitivity labeled.\nMore supported content types\nAudio Overview can now understand and ground its discussion in additional types of content added to a notebook, including:\n• OneNote pages\n• Loop pages\n• Plain text (.txt) files\n• Emails\n• Teams meetings\n• Teams chats\n[Rollout Schedule:]\nGeneral Availability (Worldwide): We will begin rolling out in early November 2026 (previously late October) and expect to complete by late November 2026.\n[Impact on Your Organization:]\nWho is affected:\n• Users who create and consume Audio Overviews.\n• Organizations that use Audio Overview with Microsoft 365 content stored or saved in OneDrive.\nPlatforms/Services:\n• Microsoft 365 Copilot\n• Audio Overview\n• OneDrive\n• Microsoft Purview sensitivity labels\nWhat will happen:\n• Users can navigate longer Audio Overviews through topic-based episodes.\n• Users can create Audio Overviews grounded in additional content types, including OneNote pages, Loop pages, .txt files, emails, Teams meetings, and Teams chats.\n• Audio Overviews saved to OneDrive from labeled source content will inherit the most restrictive sensitivity label from the sources.\n• This release does not introduce sensitivity labeling for Audio Overviews while they remain within the notebook.\n[Action Required/Recommendations:]\nNo admin action is required to prepare for this update. These Audio Overview improvements will roll out automatically to eligible users.\nFor sensitivity labels, when an Audio Overview is saved to OneDrive from labeled source content, the saved file will automatically inherit the most restrictive sensitivity label from its sources. No additional configuration is required as part of this feature rollout.\n[Compliance considerations:]\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Yes. Audio Overview uses AI capabilities to generate audio grounded in Microsoft 365 content, including additional supported content types.\nDoes the change provide end users any new way of interacting with generative AI?Yes. Users can create and navigate Audio Overviews from more supported Microsoft 365 content sources.\nDoes the change modify, interrupt, or disable Purview capabilities such as Information Protection labels?Yes. Audio Overviews saved to OneDrive from labeled source content inherit the most restrictive sensitivity label from the sources.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Microsoft is enhancing Audio Overview with topic-based episodes for easier navigation, support for more content types (OneNote, Loop, emails, Teams chats/meetings, .txt files), and sensitivity label inheritance when saving to OneDrive. The update rolls out globally from early to late November 2026 with no admin action needed."
         }
       ],
       "officialDocumentUrls": []
@@ -2277,66 +2279,6 @@
       ]
     },
     {
-      "id": "MC1472429",
-      "title": "Support for Office LTSC 2021, and additional apps will end on October 13, 2026",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-09-15T16:48:10.0000000+00:00",
-      "endDateTime": "2026-12-21T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-15T16:49:20.0000000+00:00",
-      "actionRequiredByDateTime": "2026-10-13T07:00:00.0000000+00:00",
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。対応期限は 2026年10月13日 です。",
-      "bodyText": "[What and why:]\nAs previously communicated, support for Office LTSC 2021 will end on October 13, 2026. After that date, no further updates, security fixes, or technical support will be available for this version of Office. While the applications may continue to function, using unsupported software could lead to potential security risks, compliance risks, system incompatibilities, and other issues.\nSupport for Visio LTSC 2021, Microsoft Project LTSC 2021 and several other products will also end on October 13, 2026. Organizations using these products should upgrade as soon as possible to maintain security, compliance, and performance.\n[Rollout schedule:]\nWe will begin rolling out mid-October 2026 and expect to complete by mid-October 2026.\n[Impact on your organization:]\nAfter end of support, Office LTSC 2021 suites and standalones will no longer receive security updates or other fixes, and no technical assistance will be available for devices still running them. Continuing to use unsupported software can expose your organization to security and compliance risks and may impact service reliability and performance.\n[Action required / Recommendations:]\nTo mitigate these risks while maintaining access to desktop Office apps, we recommend upgrading devices to a Microsoft 365 or Office 365 suite that includes Microsoft 365 Apps (for enterprise or for business). Microsoft 365 Apps provides always-up-to-date versions of familiar apps like Word, Excel, and PowerPoint for desktop, mobile, and web with continuous support under the Modern Lifecycle Policy, and is eligible for use with the Microsoft 365 Copilot add-on.\n• Enterprises should look to Microsoft 365 E3, Office 365 E3, or Microsoft 365 Apps for enterprise.\n• Organizations with fewer than 300 users should look to Microsoft 365 Business Premium, Microsoft 365 Business Standard, or Microsoft 365 Apps for business.\nFor scenarios that require a fully disconnected solution, we recommend upgrading to Office LTSC 2024. Office LTSC 2024 is Microsoft’s current supported on-premises version of Office for commercial customers and will be supported until October 2029 under the Fixed Lifecycle Policy.\nTake steps to prepare for this transition with the following resources:\n• Read the upgrade guidance for an overview of how to move from Office LTSC 2021 to Microsoft 365 Apps.\n• Consider engaging Microsoft FastTrack, a Microsoft support service, for moving to Microsoft 365.\nTake action before October 13, 2026, to help maintain security, compliance, and access to supported Office apps.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "Support for Office LTSC 2021 and related apps ends October 13, 2026, with no further updates or support. Users should upgrade to Microsoft 365 Apps or Office LTSC 2024 to maintain security, compliance, and performance before that date."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-us/lifecycle/faq/fixed-policy",
-        "https://learn.microsoft.com/en-us/lifecycle/faq/modern-policy"
-      ]
-    },
-    {
-      "id": "MC1470425",
-      "title": "Microsoft Copilot Cost Management: September Updates",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-09-10T23:04:29.0000000+00:00",
-      "endDateTime": "2026-12-21T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-09-10T23:05:21.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 Copilot Chat"
-      ],
-      "tags": [
-        "Admin impact",
-        "Feature update"
-      ],
-      "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
-      "bodyText": "[What and why:]\nWe're rolling out several enhancements to Cost Management and Copilot Credits governance to simplify policy administration, improve consumption visibility, and provide more flexible spending controls.\n[Rollout schedule:]\nThese updates will begin rolling out in early September 2026.\n[Impact on your organization:]\nAuto-apply new services to spending policies\n• Spending policies can now automatically apply to newly released UBB Copilot services and agents. The Auto-apply new services setting is enabled by default for all policies, helping ensure governance remains in place as new services become available.\n• Important: The Auto-apply new services setting is enabled by default for all spending policies. As new services and agents become available, they will automatically inherit policy coverage.\n• Admin action: Review existing policies and disable the setting where future services should not automatically inherit policy coverage.\nUser limit threshold email alerts\n• Administrators can now configure email notifications that alert admins as users approach their spending limits\n• Admin action: Configure threshold percentages and enable notifications for applicable policies\nExpanded access to consumption reporting\n• Consumption dashboards are now available to additional read-only roles, including AI Reader, Global Reader, and License Administrator, providing broader visibility into spending and usage trends.\n• No Admin action needed.\nEnhanced consumption reporting\n• New reporting capabilities provide:• Consumption visibility across Prepaid (P3) and Pay-as-you-Go (PayG) credit usage.\n• Capacity pack consumption breakdowns across Microsoft Admin Center (MAC) and Power Platform Admin Center (PPAC).\n• Admin action: Review updated dashboards and reporting processes.\nPolicy-level reporting\n• Consumption dashboards now include a dedicated policy view, enabling administrators to analyze usage and spending by spending policy.\n• No Admin action needed.\nCustom approval policies for Cowork credit requests\n• Administrators can create custom request policies to route Cowork credit requests, and future supported service requests, to alternate approval workflows.\n• Admin action: If desired, configure approval routing through the new Request Policies tab in the Credit Requests experience.\nUser spending follows users across policies\n• User consumption now carries forward when users move between spending policies. For example, a user who has already consumed 500 credits under one policy will retain that 500-credit usage history after being assigned to another policy.\n• This prevents spending limit resets and improves policy enforcement consistency.\n• Admin action: No action required. Review any internal processes that rely on moving users between policies.\nHealthy spending policy improvements\n• New guidance and management experiences help administrators maintain effective and sustainable spending policies. Organizations may receive recommendations when policies are identified as potentially unhealthy or misconfigured with respect to limits and cost guardrails.\n• Admin action: Review and update policies when prompted.\n[Action required / Recommendations:]\n• Review spending policies and Auto-apply settings.\n• Configure user threshold notifications.\n• Familiarize reporting stakeholders with the new consumption views.\n• Review policy-level reporting capabilities.\n• Configure custom request approval routing as needed.\n[Compliance Considerations:]\nDoes the change alter how admins can monitor, report on, or demonstrate compliance activities?Enhanced reporting introduces policy-level consumption views, expanded reporting access, P3 vs. PayG reporting, and additional attribution data for administrative oversight and governance.\nDoes the change include an admin control and can it be controlled through Entra ID group membership?Administrators can configure spending policies, threshold notifications, custom approval workflows, and automatic policy coverage for future services.\nDoes the change introduce or significantly modify AI/ML or agent capabilities that interact with or provide access to customer data?Governance controls are being extended to future Copilot services and agents through automatic policy coverage.",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "September 2026 updates to Microsoft Copilot Cost Management introduce auto-application of new services to spending policies, user spending alerts, expanded and enhanced consumption reporting, custom approval workflows, and improved policy health guidance. Admins should review policies, configure notifications, and familiarize with new reporting features."
-        }
-      ],
-      "officialDocumentUrls": []
-    },
-    {
       "id": "MC1467356",
       "title": "Deprecation for Manifest V2 (MV2) browser extensions support in Microsoft Edge",
       "category": "planForChange",
@@ -2364,36 +2306,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1462922",
-      "title": "Admin app retiring in Teams, Outlook and Microsoft365.com",
-      "category": "planForChange",
-      "severity": "normal",
-      "isMajorChange": true,
-      "startDateTime": "2026-08-27T22:17:19.0000000+00:00",
-      "endDateTime": "2026-12-21T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-08-27T22:17:43.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "Retirement"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
-      "bodyText": "[What and why:]\nThe Admin app is an application built to help very small businesses manage administrative tasks directly in Teams, Outlook and Microsoft365.com. Starting in October 2026, the Admin app will no longer be supported or available.\n[Rollout schedule:]\nWe will begin rolling out mid-August 2026 and expect to complete by mid-October 2026.\n[Impact on your organization:]\n• Who is affected? • Admins using the Admin app in Teams, Outlook or Microsoft365.com\n• What will happen? • Starting in August 2026 the Admin app will no longer be pre-pinned or pre-installed in Teams for new very small business admins. Admins will still be able to access the application if it is installed in Teams.\n• Starting in October 2026 the Admin app will no longer be supported or available to customers in Teams, Outlook, or Microsoft365.com.\n[Required Action / Recommendations:]\n• Admins can continue to use Microsoft Admin Center and Teams Admin Center to manage their Teams environments.\n• Admins can also use the Microsoft 365 Admin Agent to assist them with administrative tasks",
-      "details": [
-        {
-          "name": "Summary",
-          "value": "The Admin app for very small businesses in Teams, Outlook, and Microsoft365.com will retire by October 2026, with rollout starting August 2026. It will no longer be pre-installed or supported. Admins should use Microsoft Admin Center, Teams Admin Center, or Microsoft 365 Admin Agent instead."
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/en-gb/microsoft-365/copilot/copilot-ai-admin-agent"
-      ]
     },
     {
       "id": "MC1443523",
