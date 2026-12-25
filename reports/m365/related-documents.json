@@ -10670,9 +10670,49 @@
       "sourceHashes": [
         "c8c5e5b2ac5725d6d2d799f5c0e620c52abd16e8aec38363942dc72d2f9ad64f"
       ],
-      "status": "no_verified_document",
-      "checkedAt": "2026-12-21T22:12:51.770821+00:00",
-      "documents": [],
+      "status": "verified",
+      "checkedAt": "2026-12-25T09:25:34.350316+00:00",
+      "documents": [
+        {
+          "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
+          "title": "Microsoft 365 Copilot のリリース ノート",
+          "locale": "ja-jp",
+          "checkedAt": "2026-11-28T10:49:15.239692+00:00",
+          "bodySha256": "f22f33912ea2e7f3974f9957144f630f2fabf9d7ae77e6afcac0f32ad3bc71d4",
+          "localeEvidence": "GET locale metadata and fetched article body",
+          "localeFallback": [],
+          "source": "reviewed_candidate",
+          "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+          "featureEvidence": {
+            "product": "copilot",
+            "matchedTerms": [
+              "custom",
+              "defined",
+              "onedrive",
+              "powerpoint",
+              "skill",
+              "stored"
+            ],
+            "requiredFeatureTerms": [
+              "custom",
+              "defined",
+              "onedrive",
+              "powerpoint",
+              "skill",
+              "stored"
+            ],
+            "coverage": 1.0,
+            "platforms": [
+              "web"
+            ],
+            "score": 1.0,
+            "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
+            "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+            "bodySha256": "da96299dbbfd6b2a9a8b52413e98deafd09a3662cdd886077cd9c55ae1268ae8",
+            "reviewedAt": "2026-12-25T09:25:34.491083+00:00"
+          }
+        }
+      ],
       "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
       "query": "Microsoft powerpoint copilot web onedrive custom skills",
       "explicitUrls": [],
@@ -10683,7 +10723,8 @@
         {
           "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
           "source": "reviewed_candidate",
-          "decision": "rejected_feature_or_platform_mismatch"
+          "decision": "adopted",
+          "score": 1.0
         }
       ],
       "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10691,16 +10732,56 @@
         "Microsoft powerpoint copilot web onedrive custom skills"
       ],
       "searchSucceeded": true,
-      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-24T22:12:51.775539+00:00",
+      "rationale": "Articles verified against this snapshot version.",
+      "nextAttemptAt": "2027-01-24T09:25:34.491104+00:00",
       "variants": {
         "c71b8c95deb3e69ac641e8996a42d3d73239d50554611b67cc19e1767c2318b6": {
           "sourceHashes": [
             "c71b8c95deb3e69ac641e8996a42d3d73239d50554611b67cc19e1767c2318b6"
           ],
-          "status": "no_verified_document",
-          "checkedAt": "2026-12-21T22:12:51.513555+00:00",
-          "documents": [],
+          "status": "verified",
+          "checkedAt": "2026-12-25T09:25:33.899239+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
+              "title": "Microsoft 365 Copilot のリリース ノート",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-28T10:49:15.239692+00:00",
+              "bodySha256": "f22f33912ea2e7f3974f9957144f630f2fabf9d7ae77e6afcac0f32ad3bc71d4",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "reviewed_candidate",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "copilot",
+                "matchedTerms": [
+                  "custom",
+                  "defined",
+                  "onedrive",
+                  "powerpoint",
+                  "skill",
+                  "stored"
+                ],
+                "requiredFeatureTerms": [
+                  "custom",
+                  "defined",
+                  "onedrive",
+                  "powerpoint",
+                  "skill",
+                  "stored"
+                ],
+                "coverage": 1.0,
+                "platforms": [
+                  "web"
+                ],
+                "score": 1.0,
+                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+                "bodySha256": "da96299dbbfd6b2a9a8b52413e98deafd09a3662cdd886077cd9c55ae1268ae8",
+                "reviewedAt": "2026-12-25T09:25:34.041030+00:00"
+              }
+            }
+          ],
           "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
           "query": "Microsoft powerpoint copilot web onedrive custom skills",
           "explicitUrls": [],
@@ -10711,7 +10792,8 @@
             {
               "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
               "source": "reviewed_candidate",
-              "decision": "rejected_feature_or_platform_mismatch"
+              "decision": "adopted",
+              "score": 1.0
             }
           ],
           "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10719,16 +10801,56 @@
             "Microsoft powerpoint copilot web onedrive custom skills"
           ],
           "searchSucceeded": true,
-          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-24T22:12:51.518288+00:00"
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2027-01-24T09:25:34.041052+00:00"
         },
         "66db7adbd3b9bdad7fae4d374973e45b457037040fa4fbacc89c8d264e133ba5": {
           "sourceHashes": [
             "66db7adbd3b9bdad7fae4d374973e45b457037040fa4fbacc89c8d264e133ba5"
           ],
-          "status": "no_verified_document",
-          "checkedAt": "2026-12-21T22:12:49.701772+00:00",
-          "documents": [],
+          "status": "verified",
+          "checkedAt": "2026-12-25T09:25:31.925272+00:00",
+          "documents": [
+            {
+              "url": "https://learn.microsoft.com/ja-jp/microsoft-365/copilot/release-notes",
+              "title": "Microsoft 365 Copilot のリリース ノート",
+              "locale": "ja-jp",
+              "checkedAt": "2026-11-28T10:49:15.239692+00:00",
+              "bodySha256": "f22f33912ea2e7f3974f9957144f630f2fabf9d7ae77e6afcac0f32ad3bc71d4",
+              "localeEvidence": "GET locale metadata and fetched article body",
+              "localeFallback": [],
+              "source": "reviewed_candidate",
+              "rationale": "Automatic local product/feature/platform match against a fetched official article; rollout dates and stage remain authoritative in the notification.",
+              "featureEvidence": {
+                "product": "copilot",
+                "matchedTerms": [
+                  "custom",
+                  "defined",
+                  "onedrive",
+                  "powerpoint",
+                  "skill",
+                  "stored"
+                ],
+                "requiredFeatureTerms": [
+                  "custom",
+                  "defined",
+                  "onedrive",
+                  "powerpoint",
+                  "skill",
+                  "stored"
+                ],
+                "coverage": 1.0,
+                "platforms": [
+                  "web"
+                ],
+                "score": 1.0,
+                "articleExcerpt": "### PowerPoint\r\n\r\n- **Create custom skills in Copilot in PowerPoint** [Windows]\r\n\r\n    Create custom skills in Copilot in PowerPoint for tailored workflows for your specific presentation needs.\r\n\r\n    **Details:**\r\n\r\n    **What changed:** Copilot now supports user defined custom skills, allowing users to extend its capabilities with personalized commands and workflows in PowerPoint. Previously, Copilot operated only with built-in skills and predefined functions in PowerPoint. This update enables customization within Microsoft 365 security and compliance standards.\r\n\r\n    **Why:** Users need more flexibility to automate unique presentation tasks and workflows. Custom skills let users:\r\n- Define specific commands suited to their content style.\r\n- Automate repetitive or specialized tasks.\r\n- Enhance productivity by tailoring Copilot to their needs.\r\n\r\n    **Try this:**\r\n\r\n    1. Open PowerPoint and access the Copilot pane.\r\n    2. Select 'Create custom skill' to define new commands.\r\n    3. Test your custom skill within your presentation workflow.\r\n\r\n    **Why this matters:** Custom skills let users personalize Copilot to match their unique presentation workflows, reducing manual effort.\r\n\r\n    **Business impact:** Teams can standardize and automate specialized presentation tasks, improving consistency and efficiency.\r\n\r\n    **Personal impact:** You save time by automating repetitive tasks and gain more control over Copilot’s assistance.\r\n\r\n- **Reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint** [Windows, Mac, Web]\r\n\r\n    You can now reference files saved in SharePoint libraries and OneDrive folders when creating a presentation with Copilot in PowerPoint.\r\n\r\n    **Roadmap ID:**\r\n\r\n    - [555894](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555894)\r\n    - [555895](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555895)\r\n    - [555897](https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=555897)\r\n\r\n        **Details:**\r\n\r\n        **What changed:** Copilot in PowerPoint can now recognize references to files stored in SharePo",
+                "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes",
+                "bodySha256": "da96299dbbfd6b2a9a8b52413e98deafd09a3662cdd886077cd9c55ae1268ae8",
+                "reviewedAt": "2026-12-25T09:25:33.556560+00:00"
+              }
+            }
+          ],
           "reviewHash": "a98d1db7e59f05d0721672a45c3ff274005a135ce9cc36af82c929548698f4e8",
           "query": "Microsoft powerpoint copilot web onedrive custom skills",
           "explicitUrls": [],
@@ -10739,7 +10861,8 @@
             {
               "url": "https://learn.microsoft.com/microsoft-365/copilot/release-notes",
               "source": "reviewed_candidate",
-              "decision": "rejected_feature_or_platform_mismatch"
+              "decision": "adopted",
+              "score": 1.0
             }
           ],
           "searchEvidenceKey": "search:Microsoft powerpoint copilot web onedrive custom skills",
@@ -10747,8 +10870,8 @@
             "Microsoft powerpoint copilot web onedrive custom skills"
           ],
           "searchSucceeded": true,
-          "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-24T22:12:51.259326+00:00"
+          "rationale": "Articles verified against this snapshot version.",
+          "nextAttemptAt": "2027-01-24T09:25:33.556582+00:00"
         }
       }
     },
@@ -24143,7 +24266,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-24T20:12:19.655648+00:00",
+      "checkedAt": "2026-12-25T09:25:34.770650+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24158,7 +24281,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "85a8a033215d2ba1eb0e9288dd2a422a12e99cfa48141866f018492b651d75e3",
-            "reviewedAt": "2026-12-24T20:12:21.920714+00:00"
+            "reviewedAt": "2026-12-25T09:25:37.046286+00:00"
           }
         },
         {
@@ -24189,7 +24312,7 @@
             "articleExcerpt": "### Can I control where the Copilot Managed Runtime apps are created?\r\n\r\nYes. You can manage this setting from the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n\r\n- Sign in to the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n- Go to **Apps** &gt; **Overview** &gt; **Set up app creation spaces**.\r\n- Review Copilot Studio app-creation access. You can turn off this creation path or restrict access to selected Microsoft Entra security groups, as described in the administrator guide.\r\n- Review Copilot Cowork separately. Its app-building availability is governed through Frontier onboarding and Cowork access, not the Copilot Studio setting.\r\n- Refresh open Copilot Studio pages after changing settings. Existing tabs can cache settings for up to 15 minutes.\r\n\r\nThese controls manage app-creation access; they don't delete existing environments or turn off Copilot Managed Runtime routing itself.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "bde475d2a59b6f7ae9794a164cf40c17dc91b80628a2cecb2fab0893cf43e62f",
-            "reviewedAt": "2026-12-24T20:12:21.921873+00:00"
+            "reviewedAt": "2026-12-25T09:25:37.047017+00:00"
           }
         }
       ],
@@ -24234,7 +24357,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-25T02:12:21.921880+00:00",
+      "nextAttemptAt": "2026-12-25T15:25:37.047022+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24242,7 +24365,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-24T20:12:22.321826+00:00",
+      "checkedAt": "2026-12-25T09:25:37.354101+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24270,7 +24393,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-24T20:12:23.417035+00:00"
+            "reviewedAt": "2026-12-25T09:25:38.520489+00:00"
           }
         },
         {
@@ -24299,7 +24422,7 @@
             "articleExcerpt": "# Manage costs across multiple tenants\r\n\r\nMulti-tenant Cost Management provides a central control tower for Copilot Credit usage across the tenants that you administer. From the Microsoft 365 admin center, partners and enterprise administrators can review consumption across governed tenants, identify tenants that need policies or controls, analyze the users and services driving usage, and apply reusable spending configurations at scale.\r\n\r\nThe experience extends the single-tenant Cost Management concepts of spending policies, limits, alerts, billing methods, and consumption reporting into the **All tenants** scope. Actions are evaluated separately for each governed tenant and remain subject to that tenant's delegated roles, billing configuration, Azure subscription access, and applicable commercial relationship.\r\n\r\nUse the multi-tenant experience to:\r\n\r\n- Understand Copilot Credit consumption across the tenant estate.\r\n- Identify tenants that aren't configured, don't have enforceable controls, or are nearing limits.\r\n- Create reusable spending templates for common governance patterns.\r\n- Create independent spending policies in selected governed tenants.\r\n- Review each tenant's policy scope, limits, funding path, and consumption.\r\n- Analyze usage by tenant, policy, user, group, agent, and service, subject to permissions and privacy requirements.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "5e1b0853869e288cff5c28ddf9a85ae2082a6a6fb9ba4f032fb0879ab8383f11",
-            "reviewedAt": "2026-12-24T20:12:23.419694+00:00"
+            "reviewedAt": "2026-12-25T09:25:38.522220+00:00"
           }
         },
         {
@@ -24328,7 +24451,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-24T20:12:23.421841+00:00"
+            "reviewedAt": "2026-12-25T09:25:38.523640+00:00"
           }
         }
       ],
@@ -24381,7 +24504,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-25T02:12:23.421847+00:00",
+      "nextAttemptAt": "2026-12-25T15:25:38.523644+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -25486,12 +25609,12 @@
     "snapshots": 65,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-24T20:12:23.903403+00:00",
+    "checkedAt": "2026-12-25T09:25:38.847502+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 74,
+      "no_verified_document": 73,
       "not_researched": 0,
-      "verified": 118
+      "verified": 119
     },
     "latestCounts": {
       "fetch_failed": 0,
@@ -25501,12 +25624,12 @@
     },
     "latestTotal": 80,
     "pendingAttempts": 0,
-    "processedThisRun": 2,
+    "processedThisRun": 5,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 175,
+      "no_verified_document": 172,
       "not_researched": 0,
-      "verified": 234
+      "verified": 237
     },
     "retrievalErrors": 2,
     "coverage": "partial",
