@@ -16446,7 +16446,7 @@
             "5ce35e61086ed3656f569b76b17b6ba2b8a95f8453bfaf5189870e9ce504305b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-22T20:30:54.484254+00:00",
+          "checkedAt": "2026-12-26T08:58:06.400218+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft roadmap ai",
@@ -16461,7 +16461,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-25T20:30:56.369697+00:00"
+          "nextAttemptAt": "2026-12-29T08:58:07.844037+00:00"
         }
       }
     },
@@ -21801,14 +21801,14 @@
         "e6f680688396bc0878f7a6b60011e60a29ad106aceba3be4f3dab12ace10ee48"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-26T04:11:42.103250+00:00",
+      "checkedAt": "2026-12-26T08:58:08.279827+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/bring-your-own-telephony-set-up",
           "title": "API (BYOT) を使用して独自のテレフォニー プロバイダーで SMS と音声を設定する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-26T04:11:47.271058+00:00",
-          "bodySha256": "f3804502ac619602028336a4a57ff91b14cb2e4c7999337f1564b078f2b3c8b7",
+          "checkedAt": "2026-12-26T08:58:13.137305+00:00",
+          "bodySha256": "d37e4eee4d3f89cd106de759e7eaf91009fd95f6ecf8ed35eafd703dfb8b0157",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -21834,15 +21834,15 @@
             "articleExcerpt": "# Set up SMS and voice with your own telephony provider by using APIs (BYOT)\r\n\r\n**Audience:** Customers deploying a telephony provider's published Bring Your Own Telephony (BYOT) integration in their own Azure subscription.\r\n\r\n> \r\n> **Are you a telephony provider building an integration?** Use the [Telephony provider guide: Bring Your Own Telephony (BYOT)](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample/blob/main/docs/Telephony%20provider%20guide-%20Bring%20Your%20Own%20Telephony%20%28BYOT%29.md) instead.\r\n\r\nChoose Your Own Telephony Provider (CYOT) is the recommended option for SMS and voice authentication. Use a supported CYOT provider whenever it meets your organization's needs. For setup instructions, see [Set up SMS and voice with a CYOT provider](choose-your-own-telephony-set-up). Use Bring Your Own Telephony (BYOT) only when regulatory, compliance, or other specific requirements call for a provider outside the supported CYOT offerings. With BYOT, you set up an account directly with your provider, deploy the provider's published integration in your Azure subscription, and configure Microsoft Entra to route SMS or voice authentication through your provider.\r\n\r\nImportant\r\n\r\nBefore following this guide, obtain a ready-to-deploy integration package containing an adapter for your telephony provider, along with its setup instructions. Your provider can use the [Telephony provider guide: Bring Your Own Telephony (BYOT)](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample/blob/main/docs/Telephony%20provider%20guide-%20Bring%20Your%20Own%20Telephony%20%28BYOT%29.md) to prepare the integration.\r\n\r\nThis article walks you through the end-to-end setup, including setting up your provider account, deploying the integration, configuring the authentication method policy, and testing the experience before moving to production.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/bring-your-own-telephony-set-up",
             "bodySha256": "23b7610c01ac2500988fb72cbd042291c075b3cbf7daa1d1f1ec5899aa258e30",
-            "reviewedAt": "2026-11-26T04:11:47.271135+00:00"
+            "reviewedAt": "2026-12-26T08:58:13.137388+00:00"
           }
         },
         {
-          "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
-          "title": "自社の通信事業者を利用して電話詐欺を防ぐ",
+          "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-fraud-protection",
+          "title": "独自のテレフォニー プロバイダーを使用してテレフォニー詐欺から保護する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:08.630103+00:00",
-          "bodySha256": "2498c4a36b240a114d28f2323c427d3fd3a29c8fec8210f9818d12470f79944e",
+          "checkedAt": "2026-12-02T12:39:32.309578+00:00",
+          "bodySha256": "6b06564e892b0c1408599558b0ee418a5591ca1928c6ceab61f3e609b720922e",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -21868,15 +21868,15 @@
             "articleExcerpt": "# Protect against telephony fraud with your own telephony provider\r\n\r\nWith Choose Your Own Telephony Provider (CYOT) or Bring Your Own Telephony (BYOT), SMS and voice traffic runs through your own telephony provider account. You control the fraud protections, allowed destinations, and spending limits that match your organization's traffic and risk profile. The guidance in this article applies to both options; available controls depend on your provider.\r\n\r\nImportant\r\n\r\nSet up your provider's fraud and spending controls before you move production traffic to CYOT or BYOT.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-fraud-costs",
             "bodySha256": "79f4f467627bbe79624e263ee18f8d8737c59e3c8919c02db570e517efa9b02f",
-            "reviewedAt": "2026-11-26T04:11:48.494361+00:00"
+            "reviewedAt": "2026-12-26T08:58:14.558023+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/entra/identity/authentication/choose-your-own-telephony-reliability",
           "title": "回復性と高可用性を計画する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-02T01:34:12.096104+00:00",
-          "bodySha256": "c00233bc3655853fc2467705bb31313dd133e467d31a52d1eb5f6ea58cc0aeff",
+          "checkedAt": "2026-12-02T12:39:35.808371+00:00",
+          "bodySha256": "e552c352813fbbf3a28814b590f2426b92a6068ffb704617fff0b93a13d0b5df",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -21884,7 +21884,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/entra/identity/authentication/choose-your-own-telephony-reliability",
             "bodySha256": "0b46e243ab941dbfadb999ca5e76a0c4684ab1de598bf19ffa72fa8a3daaa8cb",
-            "reviewedAt": "2026-11-26T04:11:49.878035+00:00"
+            "reviewedAt": "2026-12-26T08:58:15.701376+00:00"
           }
         }
       ],
@@ -21931,7 +21931,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-26T04:11:49.878043+00:00",
+      "nextAttemptAt": "2027-01-25T08:58:15.701384+00:00",
       "variants": {
         "6a23494141a6da24e3aef7b32ef51813299280c8b7a4abde31f715898bfb0d76": {
           "sourceHashes": [
@@ -24266,7 +24266,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-25T20:05:44.055437+00:00",
+      "checkedAt": "2026-12-26T08:58:21.442927+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24281,7 +24281,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "85a8a033215d2ba1eb0e9288dd2a422a12e99cfa48141866f018492b651d75e3",
-            "reviewedAt": "2026-12-25T20:05:52.429600+00:00"
+            "reviewedAt": "2026-12-26T08:58:23.703413+00:00"
           }
         },
         {
@@ -24312,7 +24312,7 @@
             "articleExcerpt": "### Can I control where the Copilot Managed Runtime apps are created?\r\n\r\nYes. You can manage this setting from the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n\r\n- Sign in to the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n- Go to **Apps** &gt; **Overview** &gt; **Set up app creation spaces**.\r\n- Review Copilot Studio app-creation access. You can turn off this creation path or restrict access to selected Microsoft Entra security groups, as described in the administrator guide.\r\n- Review Copilot Cowork separately. Its app-building availability is governed through Frontier onboarding and Cowork access, not the Copilot Studio setting.\r\n- Refresh open Copilot Studio pages after changing settings. Existing tabs can cache settings for up to 15 minutes.\r\n\r\nThese controls manage app-creation access; they don't delete existing environments or turn off Copilot Managed Runtime routing itself.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "bde475d2a59b6f7ae9794a164cf40c17dc91b80628a2cecb2fab0893cf43e62f",
-            "reviewedAt": "2026-12-25T20:05:53.626146+00:00"
+            "reviewedAt": "2026-12-26T08:58:23.704518+00:00"
           }
         }
       ],
@@ -24357,7 +24357,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-26T02:05:53.626155+00:00",
+      "nextAttemptAt": "2026-12-26T14:58:23.704525+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24365,7 +24365,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-25T20:05:53.986490+00:00",
+      "checkedAt": "2026-12-26T08:58:24.107779+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24393,7 +24393,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-25T20:05:59.605549+00:00"
+            "reviewedAt": "2026-12-26T08:58:25.247386+00:00"
           }
         },
         {
@@ -24422,7 +24422,7 @@
             "articleExcerpt": "# Manage costs across multiple tenants\r\n\r\nMulti-tenant Cost Management provides a central control tower for Copilot Credit usage across the tenants that you administer. From the Microsoft 365 admin center, partners and enterprise administrators can review consumption across governed tenants, identify tenants that need policies or controls, analyze the users and services driving usage, and apply reusable spending configurations at scale.\r\n\r\nThe experience extends the single-tenant Cost Management concepts of spending policies, limits, alerts, billing methods, and consumption reporting into the **All tenants** scope. Actions are evaluated separately for each governed tenant and remain subject to that tenant's delegated roles, billing configuration, Azure subscription access, and applicable commercial relationship.\r\n\r\nUse the multi-tenant experience to:\r\n\r\n- Understand Copilot Credit consumption across the tenant estate.\r\n- Identify tenants that aren't configured, don't have enforceable controls, or are nearing limits.\r\n- Create reusable spending templates for common governance patterns.\r\n- Create independent spending policies in selected governed tenants.\r\n- Review each tenant's policy scope, limits, funding path, and consumption.\r\n- Analyze usage by tenant, policy, user, group, agent, and service, subject to permissions and privacy requirements.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "5e1b0853869e288cff5c28ddf9a85ae2082a6a6fb9ba4f032fb0879ab8383f11",
-            "reviewedAt": "2026-12-25T20:06:00.933319+00:00"
+            "reviewedAt": "2026-12-26T08:58:25.250108+00:00"
           }
         },
         {
@@ -24451,7 +24451,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-25T20:06:00.936018+00:00"
+            "reviewedAt": "2026-12-26T08:58:25.252355+00:00"
           }
         }
       ],
@@ -24504,7 +24504,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-26T02:06:00.936027+00:00",
+      "nextAttemptAt": "2026-12-26T14:58:25.252362+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -24755,30 +24755,30 @@
         "64bc7b58fc3aa50eaf161a99eb75b88964fcd5166705b28316feb268ce4ff045"
       ],
       "status": "verified",
-      "checkedAt": "2026-11-26T04:11:53.457391+00:00",
+      "checkedAt": "2026-12-26T08:58:16.037766+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-overview?view=o365-worldwide",
           "title": "Microsoft 365 バックアップの概要",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-15T19:59:12.483802+00:00",
-          "bodySha256": "8478e82d746c979d3a47b01454204aceaad3b348461827029ea9dd97cca326be",
+          "checkedAt": "2026-12-15T22:08:01.803836+00:00",
+          "bodySha256": "aa043bac7bdda2b1d512844ce408df1b4960778d564e12e10d2bfa4dc6092310",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
           "rationale": "Explicit official article from this approved notification.",
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-overview?view=o365-worldwide",
-            "bodySha256": "8a81d1c3debbcfbd61e8ade2d5e264af00e180057167ce86037cbe28b5d25ea1",
-            "reviewedAt": "2026-11-26T04:11:56.304530+00:00"
+            "bodySha256": "720a01553da5ce9037bdfb77cf0200dffcc59ce2f1b353fb6931c983d674bef6",
+            "reviewedAt": "2026-12-26T08:58:18.585151+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
           "title": "Microsoft 365 バックアップ でバックアップ ポリシーを作成、表示、編集する",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-15T19:59:14.789003+00:00",
-          "bodySha256": "f9d9f4fa03b75a1bcf6fd7cbb0a121f1c0ab822192ad288814c1ae512abaafec",
+          "checkedAt": "2026-12-15T22:08:05.599605+00:00",
+          "bodySha256": "8583b34cd8a56349d3dca35523d966eb077878df0f806d9d7233c50402044cd8",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "explicit_message_link",
@@ -24786,15 +24786,15 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-view-edit-policies?view=o365-worldwide",
             "bodySha256": "7e198aa80f11a4c27f1f6d85794a3adf93b06a295323392b54bb71aea5614676",
-            "reviewedAt": "2026-11-26T04:11:57.473992+00:00"
+            "reviewedAt": "2026-12-26T08:58:19.717288+00:00"
           }
         },
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
-          "title": "Microsoft 365 バックアップ の新機能",
+          "title": "Microsoft 365 バックアップの新機能",
           "locale": "ja-jp",
-          "checkedAt": "2026-11-15T19:56:33.305471+00:00",
-          "bodySha256": "b9c07590bb82cae7881281b3e46e82947d19428d6086220448eba6812dff8ba3",
+          "checkedAt": "2026-12-15T22:05:04.909218+00:00",
+          "bodySha256": "3062640b62548152c8ca1d43ba6174779a63a689215150cd1ea30935d5c61a08",
           "localeEvidence": "GET locale metadata and fetched article body",
           "localeFallback": [],
           "source": "automatic_learn_search",
@@ -24820,8 +24820,8 @@
             "score": 1.0,
             "articleExcerpt": "### Extend SharePoint and OneDrive recovery windows up to 10 years\r\n\r\n**October 31, 2026**\r\n\r\nSharePoint and OneDrive backup policies now support recovery windows of 3 months, 6 months, or any whole number of years from 1 through 10. Exchange options remain 3 months, 6 months, 1 year, or 2 years. The existing one-year default is unchanged.\r\n\r\nFor full SharePoint site and OneDrive account restores, weekly recovery points beyond the prior two weeks remain available through the configured recovery window, up to 10 years. Granular file and folder restore is available only for recovery points within the most recent 14 days, regardless of the configured recovery window. Increasing the recovery window doesn't create older recovery points or recover points that have already expired.\r\n\r\nFor more information, see [Configure the backup recovery window](backup-view-edit-policies?view=o365-worldwide#configure-the-backup-recovery-window) and [Restore point frequency](backup-restore-data?view=o365-worldwide#restore-point-frequency).\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/backup/backup-whats-new?view=o365-worldwide",
-            "bodySha256": "a8cc4c9dff1fba16d550c1f6f89a6fa0195b2108be37a68bc968575637a9627f",
-            "reviewedAt": "2026-11-26T04:11:58.626578+00:00"
+            "bodySha256": "9e0b18b1fecac055ef1e9be96c5eddc25e4c79547fbd49435a53b101fb237886",
+            "reviewedAt": "2026-12-26T08:58:20.895520+00:00"
           }
         }
       ],
@@ -24858,7 +24858,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2026-12-26T04:11:58.626587+00:00",
+      "nextAttemptAt": "2027-01-25T08:58:20.895530+00:00",
       "variants": {}
     },
     "MC1575964": {
@@ -25609,7 +25609,7 @@
     "snapshots": 65,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-25T20:06:01.412897+00:00",
+    "checkedAt": "2026-12-26T08:58:25.969399+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 73,
@@ -25624,7 +25624,7 @@
     },
     "latestTotal": 80,
     "pendingAttempts": 0,
-    "processedThisRun": 60,
+    "processedThisRun": 5,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 172,
