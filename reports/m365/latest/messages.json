@@ -1,23 +1,23 @@
 {
   "meta": {
-    "runId": "51493563611",
-    "generatedAt": "2026-12-24T02:41:06.6774810+00:00",
+    "runId": "52207437405",
+    "generatedAt": "2026-12-28T02:10:33.3418623+00:00",
     "source": "Microsoft Graph",
     "lookbackDays": 180,
     "publicFieldPolicy": "Lab-public content. Readable message body text and name/value details are included; credential-like values are redacted."
   },
   "summary": {
-    "total": 80,
+    "total": 79,
     "majorChanges": 24,
     "highSeverity": 1,
     "actionRequired": 9,
     "actionDueWithin30Days": 0,
-    "updatedLast7Days": 2
+    "updatedLast7Days": 1
   },
   "topServices": [
     {
       "name": "Microsoft 365 suite",
-      "count": 47
+      "count": 46
     },
     {
       "name": "Microsoft Entra",
@@ -1059,7 +1059,7 @@
       "details": [
         {
           "name": "FeatureStatusJson",
-          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446699Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446702Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-24T02:41:11.0446704Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
+          "value": "{\"0\":[{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Desktop\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T02:10:38.6345913Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"Web\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T02:10:38.6345916Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null},{\"RoadmapId\":0,\"McPostId\":\"MC1530611\",\"Platform\":\"All\",\"Status\":\"Launched\",\"LastUpdateTime\":\"2026-12-28T02:10:38.6345916Z\",\"LatestRing\":\"DeferredRelease\",\"TenantRolloutRing\":null}]}"
         },
         {
           "name": "Summary",
@@ -1614,45 +1614,6 @@
         }
       ],
       "officialDocumentUrls": []
-    },
-    {
-      "id": "MC1518032",
-      "title": "Microsoft 365 apps: Introducing Update Repair in Inventory",
-      "category": "stayInformed",
-      "severity": "normal",
-      "isMajorChange": false,
-      "startDateTime": "2026-10-20T22:59:49.0000000+00:00",
-      "endDateTime": "2026-12-25T08:00:00.0000000+00:00",
-      "lastModifiedDateTime": "2026-10-20T23:00:15.0000000+00:00",
-      "actionRequiredByDateTime": null,
-      "services": [
-        "Microsoft 365 suite"
-      ],
-      "tags": [
-        "Admin impact",
-        "New feature",
-        "User impact"
-      ],
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "bodyText": "[What and why]\nWe are introducing Update Repair in Inventory to help admins identify and remediate Windows devices with Microsoft 365 apps that are out of date or experiencing update issues. In the Microsoft 365 apps admin center, admins can review device status and recommended actions, remotely start Online Repair for eligible devices, and follow manual remediation guidance for devices that need attention. Repair reinstalls Microsoft 365 apps using the latest available build for the device's configured update channel.\n[Rollout schedule]\n• Public Preview (Worldwide): Rollout began in mid-October 2026 and is expected to complete by late October 2026.\n• General Availability (Worldwide): Rollout will begin in mid-November 2026 and is expected to complete by late November 2026.\n[Impact on your organization]\nWho is affected\n• Admins managing Windows devices with Microsoft 365 apps installed.\nPlatforms and services\n• Windows devices with Microsoft 365 apps\n• Microsoft 365 apps admin center\nWhat will happen\n• Admins can more easily identify devices with Microsoft 365 apps update issues and decide how to remediate them.\n• Eligible devices can be repaired remotely, reducing the need for hands-on intervention.\n• Repair closes open Office apps and reinstalls Microsoft 365 apps.\n• Devices that need attention still require administrator review and manual remediation.\n[Action required and recommendations]\n• Go to the Microsoft 365 apps admin center and make sure Inventory is enabled.\n• Update Repair uses Inventory data from Windows devices with Microsoft 365 apps installed to identify devices that need attention or repair. For the Repair action, devices must be running build 16.0.20326.20000 or later.\n• Before starting a repair, notify affected users, ask them to save their work and close Office apps, and schedule the action to minimize disruption.\n• Keep devices powered on, signed in, and connected so they can receive the action at their next Inventory check-in.\n[Learn more]\n• Use Update Repair to identify and remediate Microsoft 365 Apps update issues - Microsoft 365 Apps | Microsoft Learn\n[Compliance considerations]\nNo compliance considerations identified. Review as appropriate for your organization.",
-      "details": [
-        {
-          "name": "RoadmapIds",
-          "value": "576286"
-        },
-        {
-          "name": "Summary",
-          "value": "Update Repair in Inventory helps admins identify and fix Windows devices with outdated or problematic Microsoft 365 apps via the admin center. It enables remote Online Repair for eligible devices, rolling out from October to November 2026. Admins must enable Inventory and notify users before repairs."
-        },
-        {
-          "name": "Platforms",
-          "value": "Desktop, Web"
-        }
-      ],
-      "officialDocumentUrls": [
-        "https://learn.microsoft.com/microsoft-365-apps/admin-center/update-repair"
-      ]
     },
     {
       "id": "MC1515930",
