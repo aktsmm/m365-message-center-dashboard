@@ -1,30 +1,42 @@
 {
-  "generatedAt": "2026-12-28T02:23:41.1705402+00:00",
+  "generatedAt": "2026-12-31T02:52:15.3465261+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
-  "headline": "2027年2月のSMS・音声認証廃止が目前。年末年始は認証移行、AIの外部メール制御、Edge互換性の確認を",
-  "executiveSummary": "最優先は、Microsoft提供のSMS・音声認証の廃止です。2027年2月1日より前に、パスキー等への移行か顧客管理の通信プロバイダー構成を完了する必要があります(MC1528000)。SSPRにも影響し、パスキーなどのサインイン手段が自動的にSSPR要件を満たすわけではありません(MC1536049)。直近では、Copilot Coworkの外部メール送信制御の展開(MC1583195)、旧コネクタ分析の廃止(MC1575960)、Edgeの既定でのXSLT無効化(MC1509789)を確認してください。2027年1月にはTargeted releaseの廃止(MC1490899)とEdgeのMV2廃止の開始(MC1585913)が予定されています。本要約は抜粋に基づくため、記載のない時期や対応は「不明」であり、不要とは限りません。",
-  "thisWeek": "MC1528000: SMS・音声認証の利用者を特定し、2027年2月1日までの移行計画かCYOT構成の進捗を確認\nMC1583195: 外部メール送信の設定を確認。既定はAllowのため、方針に応じて毎回の承認必須かブロックを検討(GAは12月下旬に展開完了予定)\nMC1575960: 旧Connector Analyticsは12月31日までに利用不可となる見込み。利用者と代替の新しい分析画面を確認\nMC1509789: ブラウザー標準XSLTに依存する社内サイトや組み込み機器画面がないか、Edgeで検証\nMC1474111: Companionアプリは2026年12月16日で終了。端末に残っていれば削除",
-  "thisMonth": "MC1528000: 2月1日の廃止開始前に認証方式の移行を完了し、利用者とヘルプデスクへ周知(1月末まで)\nMC1536049: SSPRの影響ユーザーと有効な復旧手段を確認。一般ユーザーは展開到達から50日が移行期限\nMC1474104: SMSによる第1要素サインインの利用有無を確認し、代替手段を準備\nMC1490899: Targeted releaseの利用者を棚卸しし、Frontier、Standard、Deferredの方針を決定(2027年1月廃止)\nMC1585913: MV2拡張機能を棚卸しし、MV3対応を確認(廃止は1月末までに開始、4月末完了予定)\nMC1596378: RelaunchNotificationをSmartにしている場合、アイドル時の再起動の影響を確認(1月上旬から展開)\nMC1575964: Copilotライセンス割り当て時のウェルカムメール除外オプション削除を見込み、利用者への案内を調整(1月上旬)",
-  "watch": "MC1325414: SSPRは2027年3月から、ディレクトリ属性の連絡先を本人確認に使えなくなる予定。認証方法の登録状況を確認\nMC1596381: プロフィールカードのFiles、Messages、Highlightsは2027年4月に廃止予定\nMC1422061: 条件付きアクセスのCustom Controlsは2027年5月に完全廃止。External MFAへの移行状況を追跡\nMC1574657: Seamless SSOのKerberosチャネルバインディングについて、TLSインスペクション環境などの互換性を評価\nMC1454378: 新しいファイル・フォルダー共有体験の展開(2026年12月末まで)と利用者の反応を確認\nMC1188230: FIDO2ポリシーの旧プロパティに依存する自動化を、2027年10月の廃止開始前に見直し",
-  "customerQuestions": "SMS・音声認証に依存する利用者は何人いますか。2月1日までにパスキー等へ移行しますか、CYOTで継続しますか(MC1528000)\nパスワードリセットに使える認証方法は、管理者や外部ユーザーを含め十分に登録されていますか(MC1536049、MC1325414)\nAIによる社外へのメール送信を許可しますか、毎回承認を必須にしますか、ブロックしますか(MC1583195)\nXSLTやMV2拡張機能に依存する業務システムはありますか(MC1509789、MC1585913)\nTargeted releaseの利用者は、今後どのリリース方式にしますか(MC1490899)",
+  "headline": "2月1日前の認証移行とMac更新が最優先:SMS/音声認証の廃止、MAU 4.87、1月の既定動作変更を確認",
+  "executiveSummary": "2026年12月31日時点の公開抜粋に基づく要約です。最優先はMicrosoft Entra IDのMicrosoft提供SMS/音声認証の廃止(2027年2月1日開始、MC1528000、MC1426371)と、SMS第1要素サインインの廃止対応(MC1474104)です。SSPRにも影響します(MC1536049、MC1325414)。MacではMicrosoft AutoUpdate 4.87以降へ1月31日までの更新が必要です(MC1610553)。1月はTargeted releaseの廃止(MC1490899)、EdgeのMV2廃止開始予定(MC1467356、MC1585913)なども控えます。抜粋にない日程や対応は「未確認」であり、不要とは判断できません。",
+  "thisWeek": "SMS/音声認証の利用者を特定し、2月1日より前にパスキー等への移行、またはCYOT構成を計画する(MC1528000、MC1426371)\nSMSを第1要素サインインに使う利用者を確認し、2月1日の対応期限に向けて代替方式を準備する(MC1474104)\nMACのMAUバージョン、更新の延期設定、更新ファイルの自社ホストを確認し、1月31日までに4.87以降へ更新する(MC1610553)\nStandard / Deferred / Frontierのリリース設定を確認し、1月のTargeted release廃止に備える(MC1490899、MC1556082)\nCopilot Coworkの外部メール送信設定(既定はAllow)が組織の方針に合うか確認する(MC1583195)\nEdge 159で既定無効となるブラウザー組み込みXSLTに依存するWebアプリがないか確認する(MC1509789)\n1月初旬に削除されるCopilotライセンス割り当て時のウェルカムメール選択肢について、利用者への案内を確認する(MC1575964)",
+  "thisMonth": "今後1か月の準備:SSPRの復旧手段が不足する利用者を特定する。一般ユーザーはサインイン側の廃止がテナントに到達してから50日で移行期間が終了する(MC1536049)\n2027年3月のSSPR強制適用に向け、ディレクトリ属性だけに頼る利用者の認証方法を明示的に登録する(MC1325414)\nMV2拡張機能と関連ポリシーを棚卸しし、MV3の代替を検証する。廃止は1月末までに開始予定(MC1467356、MC1585913)\nEdgeのRelaunchNotificationがSmartの場合、1月展開のアイドル時更新適用の影響を確認する(MC1596378)\n1月下旬に展開されるEdge for BusinessのWriting Assistance(既定有効)の利用方針と案内を確認する(MC1146821)\n1月中旬開始のCopilotデスクトップアプリとEdgeの任意同期(パスワードや閲覧履歴を含む)の方針を確認する(MC1562269)\n提供終了済み(12月16日)のMicrosoft 365コンパニオンアプリが端末に残っていないか確認し、削除する(MC1474111)\n検索分析の廃止に伴い、レポートや運用手順の参照先を見直す(MC1528009、MC1575960)",
+  "watch": "2027年4月のプロフィールカードのFiles / Messages / Highlights廃止と利用者への案内(MC1596381)\n2027年5月のConditional Access Custom Controls廃止とExternal MFAへの移行(MC1422061)\nパスキー初回登録やWHfB / macOS PSSOの単独MFA要素化の展開時期と影響(MC1450133、MC1450134)\nMy Account等のドメイン変更は展開一時停止中のため、再開通知を確認する(MC1462460)\nサードパーティエージェントの可観測性はGAが2027年3月に延期(MC1480873)\n共有・プライベートチャネルサイトのアーカイブ対応は1月下旬からGA予定(MC1584665)\nSharePoint検索の個別アイテムのSiteLogoUrlに依存する独自アプリの有無(MC1556092)\n2027年10月のfido2ポリシーの旧プロパティ廃止と、会議APIのパスコード指定オプション削除(MC1188230、MC985483)",
+  "customerQuestions": "SMS/音声をMFA、第1要素サインイン、SSPRのいずれかで使っている利用者は把握できていますか\n移行先はパスキー等の別方式ですか、それともCYOTで継続しますか\n全Macで、更新を延期中の端末も含め、MAU 4.87以降を確認できますか\nTargeted releaseの利用者は、どのリリース設定に移行する方針ですか\nMV2拡張機能やXSLTに依存する業務システムはありますか\nCopilotによる外部メール送信を許可、承認必須、禁止のどれにしますか",
   "referencedIds": [
+    "MC1146821",
     "MC1188230",
     "MC1325414",
     "MC1422061",
-    "MC1454378",
+    "MC1426371",
+    "MC1450133",
+    "MC1450134",
+    "MC1462460",
+    "MC1467356",
     "MC1474104",
     "MC1474111",
+    "MC1480873",
     "MC1490899",
     "MC1509789",
     "MC1528000",
+    "MC1528009",
     "MC1536049",
-    "MC1574657",
+    "MC1556082",
+    "MC1556092",
+    "MC1562269",
     "MC1575960",
     "MC1575964",
     "MC1583195",
+    "MC1584665",
     "MC1585913",
     "MC1596378",
-    "MC1596381"
+    "MC1596381",
+    "MC1610553",
+    "MC985483"
   ],
   "messageUpdates": [
     {
@@ -245,13 +257,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1478969",
-      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1478975",
       "japaneseTitle": "Microsoft 365 Copilot Chat の情報提供に関するお知らせ",
       "japaneseSummary": "情報提供: Microsoft 365 Copilot Chat。重要度は 通常 です。",
@@ -301,27 +306,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1506727",
-      "japaneseTitle": "Microsoft 365 suite の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1506728",
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1506733",
-      "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
-      "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1509789",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
@@ -346,13 +330,6 @@
       "id": "MC1520901",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1521604",
-      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -448,13 +425,6 @@
       "learnUrls": []
     },
     {
-      "id": "MC1551151",
-      "japaneseTitle": "Microsoft Entra の問題の予防または修正に関するお知らせ",
-      "japaneseSummary": "問題の予防または修正: Microsoft Entra。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
       "id": "MC1556082",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。",
@@ -493,13 +463,6 @@
       "id": "MC1574656",
       "japaneseTitle": "Microsoft Entra の変更予定に関するお知らせ",
       "japaneseSummary": "変更予定: Microsoft Entra。重要度は 通常 です。",
-      "messageUrl": null,
-      "learnUrls": []
-    },
-    {
-      "id": "MC1574657",
-      "japaneseTitle": "Microsoft Entra の情報提供に関するお知らせ",
-      "japaneseSummary": "情報提供: Microsoft Entra。重要度は 通常 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -570,6 +533,13 @@
       "id": "MC1596381",
       "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
       "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 通常 です。主要な変更として確認してください。",
+      "messageUrl": null,
+      "learnUrls": []
+    },
+    {
+      "id": "MC1610553",
+      "japaneseTitle": "Microsoft 365 suite の変更予定に関するお知らせ（主要な変更）",
+      "japaneseSummary": "変更予定: Microsoft 365 suite。重要度は 高 です。主要な変更として確認してください。対応期限は 2027年1月31日 です。",
       "messageUrl": null,
       "learnUrls": []
     },
@@ -1079,22 +1049,6 @@
       "validatedAt": "2026-10-20T13:44:06.1298381+00:00"
     },
     {
-      "id": "MC1478969",
-      "japaneseTitle": "Edge for AndroidでCitrix mVPN連携のサポートを終了",
-      "japaneseFacts": {
-        "change": "Edge 153以降、Edge for AndroidのCitrix Mobile VPN(mVPN)連携サポートを廃止します。",
-        "impact": "Edge for AndroidでCitrix mVPNを使い社内リソースにアクセスする組織・ユーザー・管理者が対象で、他のEdge機能には影響しません。",
-        "timing": "廃止は2026年9月中旬に開始します。",
-        "action": "影響ユーザーと依存関係を特定し、代替手段を検証して、廃止前にユーザーを移行し周知します。"
-      },
-      "japaneseDetailedSummary": "Microsoftは、Edge 153以降、Edge for AndroidにおけるCitrix Mobile VPN(mVPN)連携サポートを廃止します。理由は、レガシーなサードパーティ製コンポーネントに依存し、Androidの要件変化に対して互換性と保守性の課題があるためです。廃止は2026年9月中旬に始まります。Edge for AndroidでCitrix mVPNを使い社内リソースへアクセスしているユーザーは、代替のサポート対象モバイルアクセス手段へ移行が必要になる場合があり、mVPN連携に依存するワークフローは動作しなくなる可能性があります。他のEdge for Android機能は影響を受けません。管理者は利用状況の特定、依存関係の確認、移行計画、ユーザーへの周知を行い、廃止前に移行を完了する必要があります。本文は途中で切れており、コンプライアンス情報以降は不明です。",
-      "japaneseBodyTranslation": "組織でMicrosoft Edge for AndroidのCitrix Mobile VPN(mVPN)連携サポートを使用していない場合、このメッセージは無視して問題ありません。\n【内容と理由】\nMicrosoftは、Edge 153以降、Microsoft Edge for AndroidにおけるCitrix Mobile VPN(mVPN)連携サポートを廃止します。Edge for AndroidのCitrix mVPN連携は、Androidプラットフォーム要件の進化に伴い、継続的な互換性と保守上の課題を生むレガシーなサードパーティ製コンポーネントに依存しています。\nEdgeユーザーに安全で信頼性が高く保守可能な体験を提供するため、MicrosoftはEdge for AndroidのCitrix mVPN連携サポートを廃止します。\n【展開スケジュール】\n• 廃止は2026年9月中旬に開始します。\n【組織への影響】\n影響を受ける対象:\n• 現在Edge for AndroidでCitrix Mobile VPN(mVPN)連携を使用している組織\n• Edge for Androidで社内リソースへアクセスするためCitrix mVPNに依存しているユーザー\n• モバイルアクセス、Androidデバイスサポート、Edge for Android構成を担当する管理者\nプラットフォーム/サービス:\n• Microsoft Edge for Android\n• Citrix Mobile VPN(mVPN)\n• Androidデバイス\n発生すること:\n• Microsoft Edge for AndroidはCitrix mVPNと連携しなくなります。\n• Edge for AndroidでCitrix mVPNに依存して社内リソースへアクセスするユーザーは、サポートされる代替のモバイルアクセスソリューションへの移行が必要になる場合があります。\n• Edge for AndroidのCitrix mVPN連携に特に依存する既存のワークフローは、期待どおりに動作しなくなる可能性があります。\n• この変更はCitrix mVPN連携のみに影響し、Edge for Androidの他の機能には影響しません。\n【必要な対応/推奨事項】\n管理者は次の対応を行ってください:\n• 影響を受けるユーザーの特定:Edge for AndroidでCitrix mVPNを使用しているか確認します。\n• 依存関係の確認:Edge for AndroidのCitrix mVPN連携に依存する業務フロー、アプリ、社内サイトを評価します。\n• 移行戦略の策定:要件を満たす代替のサポート対象モバイルアクセスソリューションを評価・検証します。\n• 影響を受けるユーザーへの周知:今後の変更を伝え、承認された代替ソリューションの案内を提供します。\n• 廃止前の移行完了:サポート終了前に、影響ユーザーがCitrix mVPN依存のワークフローから移行するようにします。\n【コンプライアンスに関する考慮事項】\n(以降は原文が切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "56f9ed4f904b4b1c80cf0425688cbebdf37b4c3b6444954e4cd047f507f376ef",
-      "validatedAt": "2026-10-20T07:48:03.1174421+00:00"
-    },
-    {
       "id": "MC1478975",
       "japaneseTitle": "Agent 365のA2Aエージェントを宣言型エージェントの接続先に利用可能",
       "japaneseFacts": {
@@ -1207,54 +1161,6 @@
       "validatedAt": "2026-10-19T20:46:24.8044694+00:00"
     },
     {
-      "id": "MC1506727",
-      "japaneseTitle": "Agent 365 の利用状況インサイトをライセンス不問で拡大提供",
-      "japaneseFacts": {
-        "change": "Microsoft 製/Microsoft プラットフォーム上のエージェントの利用状況・アクティビティ指標が、Agent 365 ライセンスの有無にかかわらず管理センターで利用可能になります。",
-        "impact": "Microsoft 製または Microsoft プラットフォーム上のサポート対象エージェントを使う組織の管理者です。サードパーティ基盤のエージェントは対象外です。",
-        "timing": "一般提供(全世界)は 2026 年 10 月下旬に開始し、11 月下旬に完了予定です。",
-        "action": "原文(提供範囲)に記載なし。展開中は指標や傾向が一時的に変動する場合があります。"
-      },
-      "japaneseDetailedSummary": "2026 年 10 月下旬から、Microsoft 365 管理センターで Microsoft 製の事前構築エージェントおよび Microsoft プラットフォーム上のエージェントについて、エージェント概要、アクティブユーザー、アクティビティ、セッション、例外率、実行時間などの Agent 365 利用状況インサイトが、Agent 365 のライセンス有無にかかわらず利用可能になります。サードパーティ基盤のエージェントは対象外で、より広範な管理・ガバナンス・セキュリティ機能には引き続き Agent 365 または ME7 ライセンスが必要です。Registry、Agent overview、Agent details > Activity の各指標が対象で、既存・新規エージェントの両方に適用されます。展開中は値や傾向が一時的に変わる場合があります。一般提供は 10 月下旬開始、11 月下旬完了予定です。本文は途中で切れており、以降の内容は不明です。",
-      "japaneseBodyTranslation": "2026 年 10 月 19 日更新:内容を更新しました。ご理解に感謝します。\n[概要と理由]\n2026 年 10 月下旬から、Microsoft は Microsoft 管理センターにおける、Microsoft の事前構築エージェントおよび Microsoft プラットフォーム上で構築されたエージェント向けの Agent 365 利用状況・アクティビティインサイトへのアクセスを拡大します。この変更により、エージェント概要、アクティブユーザー、詳細な利用状況(アクティビティ、セッション、例外率、実行時間)が、Agent 365 のライセンス状況にかかわらず利用可能になり、管理者はエージェントの利用状況の基本的な可視性を得て、追加の管理・ガバナンス・セキュリティ機能が必要な箇所を把握できます。\nこの変更は、Microsoft 製または Microsoft プラットフォーム上のエージェントの一部の管理指標に限られ、サードパーティプラットフォーム上のエージェントは含まれません。Agent 365 または ME7 ライセンスにより、より広範な Agent 365 の管理、ガバナンス、セキュリティ、ビジネス価値の機能が引き続き提供されます。\n[展開スケジュール]\n• 一般提供(全世界):2026 年 10 月下旬に開始し、11 月下旬に完了予定\n[組織への影響]\n対象\n• Microsoft 製または Microsoft プラットフォーム上のサポート対象エージェントを使用する組織\nプラットフォームとサービス\n• Microsoft 365 管理センター\n• Agent 365 管理\n今後の動作\n• 管理者は、サポート対象エージェントについて、エージェント概要、アクティブユーザー、アクティビティ、セッション、例外率、実行時間などの Agent 365 利用状況インサイトへのアクセスが拡大されます。\n• Registry では、対象の列は Active users、Total sessions、Exception rate、Run Time です。\n• Agent overview では、Active users、Active users over time、Trending agents by active users のカードとグラフが対象です。これらはすでに Agent 365 ライセンスのない組織で表示される場合があります。展開中に活動データが蓄積されるため、値や傾向が一時的に変わることがあります。\n• Agent details > Activity では、Active users、Sessions、Exceptions、Agent run-time のカードと、Active users over time、Sessions over time のグラフが対象です。\n• この変更は既存および新規のエージェントの両方に適用されます。\n• この変更が組織に反映される際、一部の指標や傾向が最初は不完全に表示される場合があります...(原文はここで途切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "61697389efbced832aa39250aca305eea69116558b259add48c0e2cb13136886",
-      "validatedAt": "2026-10-22T18:43:11.2195209+00:00"
-    },
-    {
-      "id": "MC1506728",
-      "japaneseTitle": "Entra:AgentIdentity.CreateAsManagerの自動付与を廃止",
-      "japaneseFacts": {
-        "change": "11月4日以降、AgentIdentity.CreateAsManagerがブループリントのプリンシパルに自動付与されなくなります。",
-        "impact": "自動付与に依存し、アプリ専用認証でエージェントIDを作成するエージェントを持つEntra利用組織です。",
-        "timing": "2026年11月上旬に開始し、11月下旬に完了予定です。",
-        "action": "依存するエージェントがあれば管理者が権限を明示付与するか別の認可モデルへ移行します。監査ログで該当を特定できます。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entra Agent IDは、エージェントによる自身のIDの自律的な作成を厳格化します。現在はエージェント作成時にAgentIdentity.CreateAsManagerが管理者承認なしで自動付与されますが、11月4日以降、エージェントブループリントのプリンシパルへの自動付与は行われなくなり、管理者の同意が必要になります。アプリ専用認証でエージェントIDを作成するエージェントは、強制適用前に当該Microsoft Graphアプリケーション権限を明示的に付与されるか、別のサポート対象の認可モデルへ移行する必要があります。既存・今後のエージェントが対象で、既存のエージェントIDやブループリントは削除されません。展開は2026年11月上旬から下旬の予定です。自動付与に依存するエージェントがなければ対応不要で、監査ログで該当エージェントを特定する手順が示されています。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoft Entra Agent IDは、エージェントが自身のIDを自律的に作成することに対する制限を強化します。現在、すべてのエージェントは作成時に管理者の承認なしでAgentIdentity.CreateAsManagerを付与されています。11月4日以降、Microsoft Entraはエージェントブループリントのプリンシパルに対してAgentIdentity.CreateAsManagerを自動付与しなくなり、ID作成には管理者の同意が必要になります。\nアプリ専用認証で自身のエージェントIDを作成するエージェントは、強制適用がテナントに到達する前に、Microsoft Graphアプリケーション権限AgentIdentity.CreateAsManagerを明示的に付与されるか、別のサポート対象の認可モデルに移行する必要があります。\n[展開スケジュール]\n• 一般提供(Worldwide):2026年11月上旬に開始、11月下旬に完了予定\n[組織への影響]\n影響を受ける対象\n• Microsoft Entraを使用する組織\n• AgentIdentity.CreateAsManagerの自動付与に依存するエージェントがない場合、対応は不要です。\nプラットフォームとサービス\n• Microsoft Entra\n動作\n現在、エージェントブループリントのプリンシパルにはAgentIdentity.CreateAsManagerが自動付与され、テナント管理者がアプリロール割り当てを行わなくてもエージェントIDを作成できます。\n強制適用後は、この権限が必要なエージェントに対し、管理者がMicrosoft Graphアプリケーション権限AgentIdentity.CreateAsManagerを付与する必要があります。\nこの変更は:\n• アプリ専用のエージェントID作成権限を可視化・監査可能・取り消し可能にします。\n• 同意された場合でも取り消し可能にします。\n• 既存および今後のエージェントに影響します。\n• 既存のエージェントIDやブループリントは削除しません。\n• 管理者が明示的に付与した場合、ブループリントがエージェントIDを作成する機能は維持されます。\n• ディレクトリロールで認可するエージェントには影響しません。\n[必要なアクションと推奨事項]\n自動付与に依存するエージェントがない場合、対応は不要です。\nサインインユーザーなしでエージェントIDを作成するエージェントを特定します。\n• Microsoft Entra管理センターにサインインします。\n• Entra ID>Audit Logs に移動します。\n• Category を「ApplicationManagement」に設定します。\n• Activity フィルターを「Add Service Principal」に設定します。\nInitiated By (actor) の種類が Application のイベントを探します...(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "aa436cc476b70a08a702e4882dd010e1d338b59c9f83a3104bd9024c928f33aa",
-      "validatedAt": "2026-10-19T00:00:35.2550871+00:00"
-    },
-    {
-      "id": "MC1506733",
-      "japaneseTitle": "Entra:既定ユーザーがエージェントブループリントを作成可能に",
-      "japaneseFacts": {
-        "change": "既定ユーザーがエージェントブループリントを作成できるのが既定になります(11月4日から)。",
-        "impact": "Entraロールを持たない既定ユーザーを持つEntra利用組織が対象です。",
-        "timing": "2026年11月上旬に開始し、11月下旬に完了予定です。",
-        "action": "制限したい場合、ユーザー設定の「Users can create agent blueprints」を「No」にします。許可するなら不要です。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entraは、エージェントブループリントを作成できるユーザーの既定を変更します。11月4日から、管理者が「Users can create agent blueprints」をオフにしない限り、Entraロールを持たない既定ユーザーも新規ブループリントを作成できます。展開は2026年11月上旬に開始し、11月下旬に完了予定です。作成を制限したい場合は、Entra管理センターのユーザー設定で既定のユーザーロール権限にある該当トグルを「No」にして保存します。事前に設定しても、展開開始まではテナントに反映されません。既存ブループリントや既存ブループリントからのエージェントID作成には影響せず、「アプリケーションの登録」設定とは独立しています。許可する場合は対応不要です。",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoft Entraは、エージェントブループリントを作成できるユーザーの既定を変更します。11月4日から、管理者が「Users can create agent blueprints」をオフにしない限り、既定ユーザーは新しいエージェントブループリントを作成できます。つまり、組み込みまたはカスタムのEntraロールを持たないユーザーも、組織内で新規ブループリントを作成できます。展開開始までの間に、テナントの設定を事前に行えます。組織のユーザーにブループリントとそのIDを作成させたくない場合は、以下の手順に従ってください。\n[展開スケジュール]\n• Worldwide:2026年11月上旬に開始、11月下旬に完了予定\n[組織への影響]\n影響を受ける対象\n• Microsoft Entraを使用する組織\n• 組み込み/カスタムEntraロールを持たない既定ユーザー\n動作\n• トグルがオフにされない限り、既定ユーザーはエージェントブループリントを作成できます。トグルを「No」にすると、既定ユーザーは新規エージェントを作成できません。サポートされる管理者とAgent ID Developerロールのユーザーは引き続き作成できます。\n• 今トグルを変更してもテナントはすぐには変わらず、11月上旬の展開開始時に有効になります。\n[必要なアクションと推奨事項]\n既定ユーザーに作成を許可する場合、対応は不要です。\n制限するには:\n• Microsoft Entra管理センターにサインインします。\n• Entra ID > Users > User settings に移動します。\n• Default user role permissions で Users can create agent blueprints を探します。\n• トグルを「No」にして保存します。\n詳細は「Manage who can create agent blueprints」を参照してください。\nこの変更は既定ユーザーによる新規ブループリント作成に関するもので、以下には影響しません:\n• 既存のブループリントの変更・削除\n• 既存ブループリントからのエージェントID作成権限\n• アプリやエージェントによるID作成のブロック\n• Microsoft FoundryやSecurity Copilotなどでの作成要件(ライセンスやAzureサブスクリプション等)\nこの新設定は「Users can register applications」とは独立しているため、両方を別々に確認してください。\n(以降は原文が途中で切れています)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "85772d7cadfd32937c5d210c74919d7098b6030bd15794599b9b7f179909cc7b",
-      "validatedAt": "2026-10-19T00:00:35.2542487+00:00"
-    },
-    {
       "id": "MC1509789",
       "japaneseTitle": "Edge:ブラウザー内蔵XSLTが既定で無効化される",
       "japaneseFacts": {
@@ -1317,22 +1223,6 @@
       "sourceTruncated": false,
       "sourceHash": "b03004e895026e481ebcb5dc2034a4b6dd6c82d194589938fb84b3931c0ef705",
       "validatedAt": "2026-12-05T13:33:34.6460744+00:00"
-    },
-    {
-      "id": "MC1521604",
-      "japaneseTitle": "Authenticator:iOS/Androidの使い勝手改善を11月に展開",
-      "japaneseFacts": {
-        "change": "Microsoft AuthenticatorのiOS/Androidで、ホーム画面刷新、復元案内の改善、評価プロンプト、バッテリー最適化除外の案内などが追加されます。",
-        "impact": "iOSおよびAndroid版Microsoft Authenticatorのユーザーが対象です。",
-        "timing": "全クラウドで2026年11月上旬に開始し11月下旬に完了予定です。Androidの復元改善は2027年1月予定です。",
-        "action": "管理者対応の記載は提供された本文にありません(原文に記載なし)。"
-      },
-      "japaneseDetailedSummary": "Microsoft AuthenticatorのiOSとAndroid向けに複数の使い勝手改善が提供されます。ホーム画面の刷新、復元が必要なアカウントを知らせるバナー、初回起動時の復元ガイダンスの改善、プッシュ通知とパスワードレスサインインの復元フロー改善が含まれます。iOSのみサインイン時のアプリ評価プロンプト、Androidのみ認証後にバッテリー最適化から除外する案内が表示される場合があります。一般提供はWorldwide、GCC、GCC High、DoDで2026年11月上旬開始(従来は10月)、11月下旬完了予定です。復元改善はiOSが先行し、Androidは2027年1月予定です。提供された本文は途中で切れており、管理者の必須対応は記載がありません。",
-      "japaneseBodyTranslation": "2026年10月29日更新:タイムラインを更新しました。\n[内容と理由]\nMicrosoft AuthenticatorをiOSとAndroidで複数の使い勝手の面から更新します。刷新されたホーム体験、復元が必要なアカウントに関するより明確な案内、復元とサインインフローの改善、Authenticatorが確実に動作し続けるための追加プロンプトが含まれます。提供状況とタイミングはプラットフォームごとに異なります。\n[ロールアウトスケジュール]\n• 一般提供(Worldwide、GCC、GCC High、DoD):2026年11月上旬に開始(従来は10月)、2026年11月下旬に完了予定。\n• プッシュ通知とパスワードレスサインインの復元体験の改善は、まずiOSで提供され、Androidは2027年1月を予定しています。\n[組織への影響]\n影響を受ける対象\n• iOSおよびAndroidのMicrosoft Authenticatorユーザー\nプラットフォームとサービス\n• iOSおよびAndroid向けMicrosoft Authenticator\n実施される内容\n• 改善されたAuthenticatorホーム体験(iOS、Android):ユーザーがアカウントを表示・管理する際の体験を改善するため、ホームページを更新します。Androidでは2026年11月に提供されます。\n• 未復元アカウントのより明確な通知(iOS、Android):まだ復元されていないアカウントがあるユーザーには、対応が必要であることを知らせるバナーが表示されます。\n• アカウント復元の初回ガイダンスの改善(iOS、Android):復元が必要なアカウントがより明確に表示され、Authenticatorのセットアップ時に追加の情報が得られます。\n• サインイン中のアプリ評価プロンプト(iOSのみ):サインイン体験の一部として、Microsoft Authenticatorを評価するオプションが表示される場合があります。\n• プッシュ通知とパスワードレスサインインの復元体験の改善:これらを使うユーザーの復元フローを改善します。iOSで先に提供され、Androidは2027年1月を予定しています。\n• バッテリー最適化から除外するプロンプト(Androidのみ):対話型認証の完了後、Authenticatorをバッテリー最適化から除外するよう促すブロックしない表示が出る場合があります。除外すると、サインイン状態の維持や仕事・学校の通知の受信に役立ちます。",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "cebb2c10a138e900719826877439de022d7a43865c8e68d7debe86396270bf38",
-      "validatedAt": "2026-11-02T06:30:35.2032464+00:00"
     },
     {
       "id": "MC1526468",
@@ -1543,22 +1433,6 @@
       "validatedAt": "2026-11-12T18:29:15.4900734+00:00"
     },
     {
-      "id": "MC1551151",
-      "japaneseTitle": "Entra IDのSMS/音声MFAにリスクベースのCAPTCHAを追加",
-      "japaneseFacts": {
-        "change": "SMS/音声MFAで、コード送信や通話開始の前にリスクベースのCAPTCHAが求められる場合があります。",
-        "impact": "SMS/音声MFAを使うユーザーが対象で、制限の厳しいネットワーク環境では検証画面が読み込めずMFAを完了できない可能性があります。",
-        "timing": "全世界で2026年11月中旬から開始します。",
-        "action": "ヘルプデスクの準備とユーザーへの通知、ネットワーク準備ガイダンスの確認、パスキー等への移行継続を行ってください。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entra IDは、電話ベースのMFAを自動化された不正行為から守るため、SMSまたは音声でMFAを使うユーザーの一部に、SMS認証コード送信や認証通話の開始前にリスクベースのボット対策検証(CAPTCHA)を求めます。表示されるのは十分に高リスクと判断される認証試行のみです。制限の厳しいネットワークやファイアウォール環境では、検証画面を読み込めずSMS/音声MFAを完了できない可能性があります。この変更はSMS・音声認証の廃止計画とは別で、廃止時期には影響しません。展開は全世界で2026年11月中旬から開始されます。管理者はヘルプデスクの準備とユーザーへの周知、ネットワーク準備に関するドキュメントの確認、パスキーなどフィッシング耐性のある認証方法への移行継続が推奨されます。(原文は途中で切れています。)",
-      "japaneseBodyTranslation": "2026年11月19日更新:内容を更新しました。ご理解に感謝します。\n[内容と理由]\nMicrosoft Entra IDは、電話ベースの多要素認証(MFA)を自動化された不正行為から保護するための保護策を追加します。MFAにSMSまたは音声を使う一部のユーザーは、Microsoftが SMS認証コードを送信する前、または認証通話を開始する前に、リスクベースのボット対策検証(CAPTCHA)を完了するよう求められる場合があります。\n組織で制限の厳しいネットワークやファイアウォール設定を使用している場合は、この変更に備えるため、Microsoft Learnの「電話ベースのサインインのリスクベースのボット対策検証(CAPTCHA) - Microsoft Entra ID」のガイダンスに従ってください。\nこの変更はSMSおよび音声認証の廃止計画とは別であり、廃止のタイムラインには影響しません。\n[ロールアウトスケジュール]\n• 全世界:2026年11月中旬から開始。\n[組織への影響]\n影響を受ける対象\n• Microsoft Entra IDのMFAでSMSまたは音声を使用するユーザー\nプラットフォームとサービス\n• Microsoft Entra ID\n• SMSおよび音声認証方法\n今後起こること\n• 一部のユーザーは、SMS認証コード送信または認証通話開始の前に、リスクベースのボット対策検証(CAPTCHA)を求められる場合があります。\n• 検証手順は、十分に高いリスクのしきい値を満たす認証試行にのみ表示されます。\n• 制限の厳しいネットワークやファイアウォール設定のユーザーは、検証画面を読み込めない場合、SMSまたは音声MFAを完了できない可能性があります。\n[必要なアクションと推奨事項]\n管理者には次の対応を推奨します。\n• ヘルプデスクを準備し、一部のSMS/音声MFA試行で追加のCAPTCHA検証が必要になる可能性をユーザーに通知する。\n• ネットワーク準備に関するボット対策検証のドキュメントを確認する。制限の厳しいファイアウォール、プロキシ、Webフィルターを使用している場合は、認証中に必要なリソースを読み込めるようにする。\n• 可能な限り、パスキーなどフィッシング耐性のある認証方法への移行を継続する。\n詳細\n• 電話ベースのサインインのリスクベースのボット対策検証(CAPTCHA) - Microsoft Entra ID | Microsoft Learn\n• Microsoft Entra多要素認証における通話詐欺リスクの理解 - Microsoft Entra ID | Microsoft Learn\n• 既定のパスキーとMicrosoft提供のSMS・音声認証の廃止 - Microsoft Entra ID | Microsoft Learn\n[コンプライアンス...(原文はここで途中終了)",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "e523482471adbfe9265f07c04bfb408386dbf215f2ae1b33fd3f45443578cec9",
-      "validatedAt": "2026-11-23T02:59:17.2481966+00:00"
-    },
-    {
       "id": "MC1556082",
       "japaneseTitle": "管理センターにStandard/Deferred/Frontier統合のリリース設定",
       "japaneseFacts": {
@@ -1653,22 +1527,6 @@
       "sourceTruncated": true,
       "sourceHash": "1c7713c1b39fa2f46937118917ca45e179f5f386f7ba48dc7550a5d3282ab455",
       "validatedAt": "2026-12-12T14:59:03.0813085+00:00"
-    },
-    {
-      "id": "MC1574657",
-      "japaneseTitle": "Entra シームレスSSOにKerberosチャネルバインドを導入",
-      "japaneseFacts": {
-        "change": "シームレスSSOにKerberosチャネルバインド検証が導入され、レポート専用モードと強制モードが用意される。",
-        "impact": "シームレスSSOを使う組織、特にTLS検査やチャネルバインド非対応クライアントがある環境。",
-        "timing": "一般提供は2026年11月下旬、ポリシーは2027年12月1日までに利用可能、以降は新規テナントで既定有効。",
-        "action": "強制を有効にする前に、レポート専用モードとサインインログで互換性を評価する。"
-      },
-      "japaneseDetailedSummary": "Microsoft Entra シームレスSSOのセキュリティ強化として、Kerberosチャネルバインド検証が導入されます。HTTPSサーバー証明書に由来する情報で、Kerberos認証が想定したTLS接続上で行われることを検証し、認証交換の傍受・リレー攻撃を防ぎます。TLS検査を行う組織やチャネルバインド非対応クライアントは、強制を有効にする前に構成変更が必要な場合があります。一般提供(全世界)は2026年11月下旬に展開、2027年12月1日までに「Kerberosサインインのチャネルバインドを有効化」ポリシーが利用可能になり、それ以降は新規テナントで既定で有効になります。Microsoft Graphポリシーのレポート専用モードで互換性を評価でき、サインインログで確認できます。強制前に互換性を評価することが推奨されます。(原文は一部のみ提供)",
-      "japaneseBodyTranslation": "[内容と理由]\nMicrosoftはMicrosoft Entra シームレスシングルサインオン(SSO)のセキュリティを、Kerberosチャネルバインド検証の導入により強化します。Kerberos認証交換が傍受され、シームレスSSOエンドポイントへリレーされる攻撃から保護します。\nチャネルバインドは、HTTPSサーバー証明書に由来する情報を使い、Kerberos認証が想定されたTLS接続上で行われることを検証します。TLS検査を使用する組織やチャネルバインド非対応のクライアントは、強制を有効にする前に構成の更新が必要な場合があります。\n[展開スケジュール]\n• 一般提供(全世界): 2026年11月下旬に展開開始、11月下旬に完了予定。\n• 2027年12月1日まで: 「Kerberosサインインのチャネルバインドを有効化」ポリシーが利用可能になり、互換性を評価して準備ができ次第強制を有効にできる。\n• 2027年12月1日以降: 新規作成テナントでチャネルバインド保護が既定で有効になる。\n[組織への影響]\n影響を受ける対象\n• Microsoft Entra シームレスSSOを使用する組織、特にTLS検査基盤やチャネルバインド非対応クライアントを持つ組織\nプラットフォームとサービス\n• Microsoft Entra ID\n• Microsoft Entra シームレスSSO\n• シームレスSSOを使用する対応ブラウザー、OS、アプリケーション\n発生すること\n• Microsoft Graphポリシーのレポート専用モードでチャネルバインドの互換性を評価できる。\n• レポート専用モードでは認証はブロックされず、強制時に失敗する試行がEntraサインインログで識別される。\n• 強制を有効にすると、チャネルバインド情報が欠落または不一致のKerberosシームレスSSO試行は拒否される。失敗した場合でも別の認証方法で対話的にサインインできる。対話的サインインの成功はシームレスSSOのチャネルバインドが成功したことを意味せず、サインインログでの確認が必要。\n• TLS検査、HTTPSインターセプト、トラフィックを終端して再暗号化するネットワーク構成は、検証失敗の原因となる可能性がある。\n• 有効なチャネルバインド情報を持つシームレスSSO認証は通常どおり継続する。\n[必要な対応と推奨事項]\nMicrosoft Entra シームレスSSOを使用する組織は、強制を有効にする前に互換性を評価してください。",
-      "sourceCharacterCount": 2500,
-      "sourceTruncated": true,
-      "sourceHash": "d626f3be3fd2119b78701c4117350fe004bfce52dfe44f544b0b2f575014e07e",
-      "validatedAt": "2026-12-05T13:33:34.6416017+00:00"
     },
     {
       "id": "MC1574664",
@@ -1847,7 +1705,7 @@
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
     }
   ],
-  "summaryGeneratedAt": "2026-12-28T02:18:03.0717439+00:00",
-  "summarySourceHash": "5647633f64a3dcc737d0e39b9f3423741b761b9d292338e71f8dab5866170709",
-  "sourceAgentRunId": "52207570098"
+  "summarySourceHash": "75a3e28ef99b7c59553b70eb0e753a86722fd1a79dda422a5fc63c6d4a53ad34",
+  "summaryGeneratedAt": "2026-12-31T02:52:15.1314025+00:00",
+  "sourceAgentRunId": "52888773395"
 }
