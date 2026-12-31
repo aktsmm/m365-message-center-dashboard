@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:52:15.3465261+00:00",
+  "generatedAt": "2026-12-31T02:58:52.6897661+00:00",
   "source": "GitHub Agentic Workflows / Copilot",
   "headline": "2月1日前の認証移行とMac更新が最優先:SMS/音声認証の廃止、MAU 4.87、1月の既定動作変更を確認",
   "executiveSummary": "2026年12月31日時点の公開抜粋に基づく要約です。最優先はMicrosoft Entra IDのMicrosoft提供SMS/音声認証の廃止(2027年2月1日開始、MC1528000、MC1426371)と、SMS第1要素サインインの廃止対応(MC1474104)です。SSPRにも影響します(MC1536049、MC1325414)。MacではMicrosoft AutoUpdate 4.87以降へ1月31日までの更新が必要です(MC1610553)。1月はTargeted releaseの廃止(MC1490899)、EdgeのMV2廃止開始予定(MC1467356、MC1585913)なども控えます。抜粋にない日程や対応は「未確認」であり、不要とは判断できません。",
@@ -1703,9 +1703,25 @@
       "sourceTruncated": false,
       "sourceHash": "3fb69ac451003668023ea4955c6d63d7abfcd3c319beb136ecd9d1fbfac6ea44",
       "validatedAt": "2026-10-22T13:58:57.5798294+00:00"
+    },
+    {
+      "id": "MC1610553",
+      "japaneseTitle": "Mac版Microsoft AutoUpdateは2027年1月31日までに4.87以降へ更新が必要",
+      "japaneseFacts": {
+        "change": "MAU 4.87が提供され、Appleの発行機関廃止に備えてインストーラーの署名証明書が置き換えられます。",
+        "impact": "MacでMAUを利用する組織が対象で、4.86以前では更新のインストールに失敗する可能性があります。",
+        "timing": "2027年1月31日までに更新が必要で、展開は2026年12月中旬から2027年2月初旬に完了予定です。",
+        "action": "MAU 4.87以降をインストールし、macOSのセキュリティ設定は無効にしないでください。"
+      },
+      "japaneseDetailedSummary": "Appleが2027年2月1日に証明書の発行機関を廃止するため、MicrosoftはMicrosoft AutoUpdate(MAU)のインストーラー署名証明書を置き換えます。古いMAUは新しい署名を認識できず、セキュリティ修正を含むすべての更新を拒否します。Mac でMAUを利用する組織(更新ファイルを自社ホストする、または更新を延期する組織を含む)は、2027年1月31日までにMAU 4.87以降をインストールしてください。4.86以前では更新のダウンロード後にインストールが失敗する可能性があります。Mac App Storeのみで更新するアプリやiPhone・iPadアプリは対象外です。",
+      "japaneseBodyTranslation": "【変更内容と理由】\nMicrosoft AutoUpdate(MAU)4.87が最新チャネル(Current Channel)で利用可能になりました。\nMicrosoftアプリが引き続き更新を受け取れるよう、2027年1月31日までにMAU 4.87以降をインストールしてください。\nMAUは、MacのOfficeやその他のMicrosoftアプリの更新をインストールします。Appleが2027年2月1日にインストーラー証明書の発行機関を廃止するため、Microsoftは証明書を置き換えます。古いバージョンのMAUは新しい署名を認識せず、セキュリティ修正を含むすべての更新を拒否します。\n【展開スケジュール】\n一般提供(全世界、GCC、GCC High、DoD):2026年12月中旬に展開を開始し、2027年2月初旬までに完了する予定です。\n【組織への影響】\n対象:MacでMAUを使用する組織(更新ファイルをホストする組織や更新を延期する組織を含む)。Mac App Storeのみで更新されるアプリや、iPhone・iPadアプリには適用されません。\nユーザーに表示される可能性のある状況:2027年2月1日より前にインストールされたMicrosoftアプリは引き続き開けます。MAU 4.86以前のMacでは、更新がダウンロードされてもインストールに失敗する可能性があります。古いMAUのユーザーには、Word、Excel、PowerPointで詳細を示す通知が表示される場合があります。\n【必要な対応・推奨事項】\n2月1日より前の対応\n・更新を受け続けるためにMAU 4.87以降をインストールしてください。最新版はこちらからダウンロードできます:(go.microsoft.com/redacted)\n2月1日以降の対応\nすでにMAU 4.87以降の場合:\n・対応は不要です。Microsoftアプリの更新は通常どおり継続されます。MAUや既存のMicrosoftアプリの再インストールは不要です。\nMAU 4.86以前の場合:\n・Wordで[ヘルプ]>[更新プログラムのチェック]を試してください。更新に失敗した場合は、更新を受け続けるためにMAU 4.87のインストールが必要です。既存のMicrosoftアプリはそのままで、MAUのみ更新すれば済みます。\n・macOSのセキュリティ設定を無効にしないでください。\n詳細情報:Apple | Developer ID Certification Authorityの有効期限切れについて\n【コンプライアンスに関する考慮事項】\nこの更新は、Appleによる発行機関の廃止に先立ち、MAUインストーラーの署名証明書を置き換えるものです。新たな顧客データの保存や処理はなく、既存のコンプライアンス制御への変更もありません。",
+      "sourceCharacterCount": 2303,
+      "sourceTruncated": false,
+      "sourceHash": "dbe42dc533953b003019b02f01942d4308aead6813efafd472b0fa1d2ba0c86c",
+      "validatedAt": "2026-12-31T02:58:52.6812915+00:00"
     }
   ],
-  "summarySourceHash": "75a3e28ef99b7c59553b70eb0e753a86722fd1a79dda422a5fc63c6d4a53ad34",
   "summaryGeneratedAt": "2026-12-31T02:52:15.1314025+00:00",
+  "summarySourceHash": "75a3e28ef99b7c59553b70eb0e753a86722fd1a79dda422a5fc63c6d4a53ad34",
   "sourceAgentRunId": "52888773395"
 }
