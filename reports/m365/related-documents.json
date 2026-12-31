@@ -25566,33 +25566,57 @@
       "rationale": "Articles verified against this snapshot version.",
       "nextAttemptAt": "2027-01-16T02:31:13.673343+00:00",
       "variants": {}
+    },
+    "MC1610553": {
+      "sourceHashes": [
+        "8268a9e1710374565fffc0a6d12688ada85c73c2c7ba62bec0ebb53ecfb6e79b"
+      ],
+      "status": "no_verified_document",
+      "checkedAt": "2026-12-31T02:47:17.868272+00:00",
+      "documents": [],
+      "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "query": "Microsoft autoupdate mac update",
+      "explicitUrls": [],
+      "searchProvider": "Microsoft Learn public MCP",
+      "researchVersion": 4,
+      "errors": [],
+      "candidates": [],
+      "searchEvidenceKey": "search:Microsoft autoupdate mac update",
+      "searchedQueries": [
+        "Microsoft autoupdate mac update",
+        "office autoupdate mac update"
+      ],
+      "searchSucceeded": true,
+      "rationale": "Automatic Learn research completed without a sufficiently matching article.",
+      "nextAttemptAt": "2027-01-03T02:47:21.303336+00:00",
+      "variants": {}
     }
   },
   "audit": {
-    "uniqueMessages": 192,
-    "snapshotOccurrences": 5622,
-    "snapshots": 66,
+    "uniqueMessages": 193,
+    "snapshotOccurrences": 5689,
+    "snapshots": 67,
     "publicationStart": "2025-01-22T02:03:58+00:00",
-    "publicationEnd": "2026-12-16T23:41:50+00:00",
-    "checkedAt": "2026-12-30T20:52:20.536443+00:00",
+    "publicationEnd": "2026-12-30T01:47:05+00:00",
+    "checkedAt": "2026-12-31T02:47:21.819770+00:00",
     "counts": {
       "fetch_failed": 0,
-      "no_verified_document": 73,
+      "no_verified_document": 74,
       "not_researched": 0,
       "verified": 119
     },
     "latestCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 27,
+      "no_verified_document": 26,
       "not_researched": 0,
-      "verified": 52
+      "verified": 47
     },
-    "latestTotal": 79,
+    "latestTotal": 73,
     "pendingAttempts": 0,
-    "processedThisRun": 2,
+    "processedThisRun": 1,
     "variantCounts": {
       "fetch_failed": 0,
-      "no_verified_document": 172,
+      "no_verified_document": 173,
       "not_researched": 0,
       "verified": 237
     },
