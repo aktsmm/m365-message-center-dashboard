@@ -4812,7 +4812,7 @@
         "bc5a78d7cd0ea6bf28ab1215181955b28ac2e45a1d79765278c8b81976a99812"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:17.625718+00:00",
+      "checkedAt": "2027-01-01T10:07:31.904072+00:00",
       "documents": [],
       "reviewHash": "3a9b31e9dfbcd067eaf3c39f909915e172cd975ba8c7277aea9662511d573258",
       "query": "Microsoft management",
@@ -4833,14 +4833,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:17.632205+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:31.909606+00:00",
       "variants": {
         "84a33bdd4034c02f592738c05fbfd1a72e6791e66fa3a699d18ab63c5f12ea3b": {
           "sourceHashes": [
             "84a33bdd4034c02f592738c05fbfd1a72e6791e66fa3a699d18ab63c5f12ea3b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:13.916300+00:00",
+          "checkedAt": "2027-01-01T10:07:28.559790+00:00",
           "documents": [],
           "reviewHash": "3a9b31e9dfbcd067eaf3c39f909915e172cd975ba8c7277aea9662511d573258",
           "query": "Microsoft management",
@@ -4861,7 +4861,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:17.296322+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:31.622418+00:00"
         }
       }
     },
@@ -6727,7 +6727,7 @@
             "1d0a4729e1a08cfe54fcae61b31764e1c3acfa5facc075eab98565df699d22ee"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:17.956790+00:00",
+          "checkedAt": "2027-01-01T10:07:32.183550+00:00",
           "documents": [],
           "reviewHash": "780705b8ee21c22c74485ac69168dd1e45851eaf335771fa58d6b824f240e7af",
           "query": "Microsoft entra self service password authentication",
@@ -6748,14 +6748,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:21.466410+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:34.833568+00:00"
         },
         "a2365e9101584f9017eaa0cbbf86fa4768d350669842e76bce7393b6933107d2": {
           "sourceHashes": [
             "a2365e9101584f9017eaa0cbbf86fa4768d350669842e76bce7393b6933107d2"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:22.119955+00:00",
+          "checkedAt": "2027-01-01T10:07:35.385837+00:00",
           "documents": [],
           "reviewHash": "780705b8ee21c22c74485ac69168dd1e45851eaf335771fa58d6b824f240e7af",
           "query": "Microsoft entra self service password authentication",
@@ -6776,14 +6776,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:22.126468+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:35.391029+00:00"
         },
         "2448f5e6b637839e48c248e36fd850a49d5b23e58f1b46ea2cd7880552e19bc0": {
           "sourceHashes": [
             "2448f5e6b637839e48c248e36fd850a49d5b23e58f1b46ea2cd7880552e19bc0"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:21.790393+00:00",
+          "checkedAt": "2027-01-01T10:07:35.107198+00:00",
           "documents": [],
           "reviewHash": "780705b8ee21c22c74485ac69168dd1e45851eaf335771fa58d6b824f240e7af",
           "query": "Microsoft entra self service password authentication",
@@ -6804,7 +6804,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:21.796849+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:35.112283+00:00"
         },
         "bf97c12ed14b65860052c59e85cdc1f0d86a6e2da95fdf3748782a181650b951": {
           "sourceHashes": [
@@ -6935,7 +6935,7 @@
         "fa0ca8f02b90e29519f3c929c58b06f23c7626818680fe9f55167b9bb0574ad3"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:25.893401+00:00",
+      "checkedAt": "2027-01-01T10:07:38.679252+00:00",
       "documents": [],
       "reviewHash": "5f9fd74282e9fb60e052dbea4aac6eabcc41723109615eea4830733ee3cab424",
       "query": "Microsoft conditional access windows hello business macos platform sso registration",
@@ -6956,14 +6956,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:25.900738+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:38.685002+00:00",
       "variants": {
         "772741a871d040e5885d5da24d09ef64e799b5273c1bbf1b1e9dc39a082dbecf": {
           "sourceHashes": [
             "772741a871d040e5885d5da24d09ef64e799b5273c1bbf1b1e9dc39a082dbecf"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:22.448847+00:00",
+          "checkedAt": "2027-01-01T10:07:35.663735+00:00",
           "documents": [],
           "reviewHash": "5f9fd74282e9fb60e052dbea4aac6eabcc41723109615eea4830733ee3cab424",
           "query": "Microsoft conditional access windows hello business macos platform sso registration",
@@ -6984,7 +6984,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:25.571421+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:38.402325+00:00"
         }
       }
     },
@@ -7276,7 +7276,7 @@
         "03d174ea37d198c731e7f6bc86d6ead8e84332f7d2a5b4e52f7420933eea6780"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:26.222690+00:00",
+      "checkedAt": "2027-01-01T10:07:38.960100+00:00",
       "documents": [],
       "reviewHash": "ec0174559db7653e46ff12dbb397e8cf86e5a0672486634afbee54fbf938d525",
       "query": "Microsoft organizational data custom attributes granular access policy",
@@ -7297,14 +7297,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:29.779229+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:41.758460+00:00",
       "variants": {
         "697071d0484b528320ca50703531ceca2d22e993129e1e8dbbd9d7941d27310d": {
           "sourceHashes": [
             "697071d0484b528320ca50703531ceca2d22e993129e1e8dbbd9d7941d27310d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:30.101528+00:00",
+          "checkedAt": "2027-01-01T10:07:42.032533+00:00",
           "documents": [],
           "reviewHash": "ec0174559db7653e46ff12dbb397e8cf86e5a0672486634afbee54fbf938d525",
           "query": "Microsoft organizational data custom attributes granular access policy",
@@ -7325,7 +7325,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:30.107121+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:42.036990+00:00"
         }
       }
     },
@@ -8306,7 +8306,7 @@
         "0975b62fe15dbd352d5065affaa1de0899d906c444bb94ca52745ffd2543b278"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:30.428644+00:00",
+      "checkedAt": "2027-01-01T10:07:42.310503+00:00",
       "documents": [],
       "reviewHash": "afa7e82d5f0d72cc579f2edcf0ce0fcb35b23092a3520341aa99f283aca2c065",
       "query": "Microsoft ecdn analytics data retention",
@@ -8327,14 +8327,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:33.742537+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:45.604835+00:00",
       "variants": {
         "c09507e9350548791e310d911be97ff4fb80317c32d506746dff3ef3af3a4181": {
           "sourceHashes": [
             "c09507e9350548791e310d911be97ff4fb80317c32d506746dff3ef3af3a4181"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:34.075919+00:00",
+          "checkedAt": "2027-01-01T10:07:45.880837+00:00",
           "documents": [],
           "reviewHash": "afa7e82d5f0d72cc579f2edcf0ce0fcb35b23092a3520341aa99f283aca2c065",
           "query": "Microsoft ecdn analytics data retention",
@@ -8355,7 +8355,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:34.086000+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:45.888897+00:00"
         }
       }
     },
@@ -8414,7 +8414,7 @@
         "ee5ae52e1f73ae0059cbe0f48a87c07815184987048f8cae16f7315655d00f46"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:38.349526+00:00",
+      "checkedAt": "2027-01-01T10:07:49.949826+00:00",
       "documents": [],
       "reviewHash": "c5b29d46e96d3f1f8629469a9d6be9f14a165bd981984726e1c0d0a72938f929",
       "query": "Microsoft entra partner tier support roles assignments",
@@ -8435,14 +8435,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:38.430607+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:50.012047+00:00",
       "variants": {
         "4285b2b12b6204a6abcdcda68dd58a272bd89d1ddb5064a4d9ae7e3fd6d20ac1": {
           "sourceHashes": [
             "4285b2b12b6204a6abcdcda68dd58a272bd89d1ddb5064a4d9ae7e3fd6d20ac1"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:34.406029+00:00",
+          "checkedAt": "2027-01-01T10:07:46.165148+00:00",
           "documents": [],
           "reviewHash": "c5b29d46e96d3f1f8629469a9d6be9f14a165bd981984726e1c0d0a72938f929",
           "query": "Microsoft entra partner tier support roles assignments",
@@ -8463,7 +8463,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:38.020347+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:49.669451+00:00"
         }
       }
     },
@@ -9182,7 +9182,7 @@
         "3a99e9bdcc997fc9a114c4cdf04d3841a6e8a95e4d1c3217f87ac3c59de3b469"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:38.756316+00:00",
+      "checkedAt": "2027-01-01T10:07:50.282424+00:00",
       "documents": [],
       "reviewHash": "15a2477ccb1410e8bdd4f93d2d31ea5f769985c54c26da268edd75f6147926c6",
       "query": "Microsoft copilot companion taskbar pinning",
@@ -9203,14 +9203,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:41.788571+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:53.388715+00:00",
       "variants": {
         "5219efa0855aae9366c6fd4b3d417f2383ead47509ed2483cb10f767e62e1fe0": {
           "sourceHashes": [
             "5219efa0855aae9366c6fd4b3d417f2383ead47509ed2483cb10f767e62e1fe0"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:42.111527+00:00",
+          "checkedAt": "2027-01-01T10:07:53.662074+00:00",
           "documents": [],
           "reviewHash": "15a2477ccb1410e8bdd4f93d2d31ea5f769985c54c26da268edd75f6147926c6",
           "query": "Microsoft copilot companion taskbar pinning",
@@ -9231,7 +9231,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:42.118574+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:53.667592+00:00"
         }
       }
     },
@@ -9424,7 +9424,7 @@
         "8388d4a3453f0152a5ad197333dac7de1c78c4873dae93ac8b8c5cd67fe2cead"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:42.439108+00:00",
+      "checkedAt": "2027-01-01T10:07:53.942367+00:00",
       "documents": [],
       "reviewHash": "b0b7d37325196b9de529c14f0871756d9532afcc7a29bf48e70f5c57b57af3fa",
       "query": "Microsoft copilot web content",
@@ -9445,14 +9445,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:45.553232+00:00",
+      "nextAttemptAt": "2027-01-04T10:07:56.811286+00:00",
       "variants": {
         "b7cf067a18f96722d745ea027dc8bcc2c921fc6f6d004fba263bbbaf5225faef": {
           "sourceHashes": [
             "b7cf067a18f96722d745ea027dc8bcc2c921fc6f6d004fba263bbbaf5225faef"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:45.881859+00:00",
+          "checkedAt": "2027-01-01T10:07:57.086422+00:00",
           "documents": [],
           "reviewHash": "b0b7d37325196b9de529c14f0871756d9532afcc7a29bf48e70f5c57b57af3fa",
           "query": "Microsoft copilot web content",
@@ -9473,7 +9473,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:45.884459+00:00"
+          "nextAttemptAt": "2027-01-04T10:07:57.088623+00:00"
         }
       }
     },
@@ -11911,7 +11911,7 @@
             "c213dfbfff6304f2c2df573c4efc473ccb2fe8b2c2eef9f87a973b2c0eea9f6d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:29.912121+00:00",
+          "checkedAt": "2027-01-01T10:08:40.389756+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft entra passwordless password signin",
@@ -11927,14 +11927,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:29.920518+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:40.396410+00:00"
         },
         "3bb42fbb97b7b1ee8045981b2d9829c46b0ed794dd93a4b466f107b92be16c8b": {
           "sourceHashes": [
             "3bb42fbb97b7b1ee8045981b2d9829c46b0ed794dd93a4b466f107b92be16c8b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:26.388743+00:00",
+          "checkedAt": "2027-01-01T10:08:36.865986+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft entra passwordless password signin",
@@ -11950,7 +11950,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:29.583567+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:40.106380+00:00"
         }
       }
     },
@@ -13069,7 +13069,7 @@
         "1f641089451a7cc5f876aaff598ac921750f6c13f66142df60ec006256ddb9ae"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:46.213758+00:00",
+      "checkedAt": "2027-01-01T10:07:57.360263+00:00",
       "documents": [],
       "reviewHash": "354d2520b17e1cdee8e614c7b42192f7dc073719050c805e5fe664a0df0828f4",
       "query": "Microsoft powerpoint copilot mac upload custom skills onedrive",
@@ -13090,14 +13090,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:50.323655+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:01.935201+00:00",
       "variants": {
         "f8eefd73b7eda74bee9585dfc08d47de98df87f2a996464b4950659df378d5de": {
           "sourceHashes": [
             "f8eefd73b7eda74bee9585dfc08d47de98df87f2a996464b4950659df378d5de"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:50.649417+00:00",
+          "checkedAt": "2027-01-01T10:08:02.208429+00:00",
           "documents": [],
           "reviewHash": "354d2520b17e1cdee8e614c7b42192f7dc073719050c805e5fe664a0df0828f4",
           "query": "Microsoft powerpoint copilot mac upload custom skills onedrive",
@@ -13118,7 +13118,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:50.862635+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:02.382472+00:00"
         }
       }
     },
@@ -13127,7 +13127,7 @@
         "ad05f7ba87838b83076d1e775ef90ab4ec0ccde75e712d891ed982b3e112499c"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:56:51.191095+00:00",
+      "checkedAt": "2027-01-01T10:08:02.654606+00:00",
       "documents": [],
       "reviewHash": "7745564eb50c1fd3d6c187e4e743227e3c11584af4c39d44064db9c8234058fc",
       "query": "Microsoft powerpoint copilot web upload custom skills",
@@ -13148,14 +13148,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:56:52.864655+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:04.479912+00:00",
       "variants": {
         "d120f0a97f93c02f4bff04fca1fc5afab14eeefd2307b56f2c6fa85d551c3ced": {
           "sourceHashes": [
             "d120f0a97f93c02f4bff04fca1fc5afab14eeefd2307b56f2c6fa85d551c3ced"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:53.191088+00:00",
+          "checkedAt": "2027-01-01T10:08:04.750088+00:00",
           "documents": [],
           "reviewHash": "7745564eb50c1fd3d6c187e4e743227e3c11584af4c39d44064db9c8234058fc",
           "query": "Microsoft powerpoint copilot web upload custom skills",
@@ -13176,7 +13176,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:53.397575+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:04.917126+00:00"
         }
       }
     },
@@ -14726,7 +14726,7 @@
             "f0dd577dfcb8cf942d346b537cc88f743938d5fefa9bf8473ecd4f59d7e0daca"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:56.899829+00:00",
+          "checkedAt": "2027-01-01T10:08:08.390419+00:00",
           "documents": [],
           "reviewHash": "f6e7193c4eae75037117ea0874beddfb8e3f6376fae0779b9628e2467e5dabd2",
           "query": "Microsoft entra windows hello business macos platform sso mfa",
@@ -14747,14 +14747,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:56.905828+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:08.395106+00:00"
         },
         "4ca1a4a267a9ec0cb586e79e5eebf2fea6ffb662423d764b00604b3c34c93810": {
           "sourceHashes": [
             "4ca1a4a267a9ec0cb586e79e5eebf2fea6ffb662423d764b00604b3c34c93810"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:53.725154+00:00",
+          "checkedAt": "2027-01-01T10:08:05.185847+00:00",
           "documents": [],
           "reviewHash": "f6e7193c4eae75037117ea0874beddfb8e3f6376fae0779b9628e2467e5dabd2",
           "query": "Microsoft entra windows hello business macos platform sso mfa",
@@ -14775,7 +14775,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:56:56.560539+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:08.118907+00:00"
         },
         "322551a8ed3108d867bf692fc5ca39b44f1db4ad35f6ae49fd64626234428b2a": {
           "sourceHashes": [
@@ -15214,7 +15214,7 @@
             "62bb1bb2966500bbf652c1d2797320825eaa8feabc73ec1c9062a568a47eccb2"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:56:57.234147+00:00",
+          "checkedAt": "2027-01-01T10:08:08.663354+00:00",
           "documents": [],
           "reviewHash": "7fd65a98dbb7a845b654909c8db5fe6eb1f58c211e9791d97828a414c6951c79",
           "query": "Microsoft copilot mobile chat access",
@@ -15235,7 +15235,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:00.823411+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:12.600339+00:00"
         }
       }
     },
@@ -15330,7 +15330,7 @@
             "2d1f1c325a277bed29fd239b0fcde9c3963f308d2e3b226aadff29a670a9ce49"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:26.055209+00:00",
+          "checkedAt": "2027-01-01T10:08:36.579782+00:00",
           "documents": [],
           "reviewHash": "604fbdcdc01b44e27bd1f902cd6284aa79e93e36d744f1b6c1aa7348b270f300",
           "query": "Microsoft edge copilot endpoint",
@@ -15351,7 +15351,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:26.060925+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:36.584333+00:00"
         }
       }
     },
@@ -15496,7 +15496,7 @@
         "e318ed5ac0591043c24182c965fd94f0dee8a8d66ef1969dc3b7219094187fd5"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:01.149316+00:00",
+      "checkedAt": "2027-01-01T10:08:12.872265+00:00",
       "documents": [],
       "reviewHash": "21f7d057886cc400349a9f27a27981dc92e1fd7081ddcd7db1dbfe5f1493ec1d",
       "query": "Microsoft copilot people connectors executive assistant",
@@ -15517,7 +15517,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:04.111652+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:15.561156+00:00",
       "variants": {}
     },
     "MC1458474": {
@@ -15912,7 +15912,7 @@
             "70eb0cce01dfa93824db7d4dc6d1ffd01402f1502b32db1e46304fb069c70fec"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:07.710578+00:00",
+          "checkedAt": "2027-01-01T10:08:18.884834+00:00",
           "documents": [],
           "reviewHash": "05af67c6feb7f7cd69198275e65d3777e17cef7a6c7e8068e50905abcf41f06d",
           "query": "Microsoft edge management service security update",
@@ -15933,14 +15933,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:07.715514+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:18.888737+00:00"
         },
         "e397ee453636f48c53296ceaee04c8c6e20fbfea8ce3ed3deed9a51371104b1d": {
           "sourceHashes": [
             "e397ee453636f48c53296ceaee04c8c6e20fbfea8ce3ed3deed9a51371104b1d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:08.044307+00:00",
+          "checkedAt": "2027-01-01T10:08:19.160073+00:00",
           "documents": [],
           "reviewHash": "05af67c6feb7f7cd69198275e65d3777e17cef7a6c7e8068e50905abcf41f06d",
           "query": "Microsoft edge management service security update",
@@ -15961,14 +15961,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:08.049565+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:19.164221+00:00"
         },
         "5e6907a6763fb2a0581acbd0354f2e60f6315b831f2d7e3402175d0731d484a9": {
           "sourceHashes": [
             "5e6907a6763fb2a0581acbd0354f2e60f6315b831f2d7e3402175d0731d484a9"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:04.441461+00:00",
+          "checkedAt": "2027-01-01T10:08:15.834444+00:00",
           "documents": [],
           "reviewHash": "05af67c6feb7f7cd69198275e65d3777e17cef7a6c7e8068e50905abcf41f06d",
           "query": "Microsoft edge management service security update",
@@ -15989,7 +15989,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:07.383447+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:18.612367+00:00"
         }
       }
     },
@@ -16446,7 +16446,7 @@
             "5ce35e61086ed3656f569b76b17b6ba2b8a95f8453bfaf5189870e9ce504305b"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-29T09:56:27.247757+00:00",
+          "checkedAt": "2027-01-01T10:09:18.109384+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft roadmap ai",
@@ -16461,7 +16461,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2027-01-01T09:56:28.692347+00:00"
+          "nextAttemptAt": "2027-01-04T10:09:20.049874+00:00"
         }
       }
     },
@@ -17552,7 +17552,7 @@
             "a094e60b45b15f8243c5880cf1c35d5b483ca8a4cdc74e1816cd6fc311d38e09"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:30.247952+00:00",
+          "checkedAt": "2027-01-01T10:08:40.676572+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot email sender address",
@@ -17568,7 +17568,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:33.706770+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:44.102225+00:00"
         }
       }
     },
@@ -17577,7 +17577,7 @@
         "b4b3e641eee49dd06f7d47a8c0f5e68d18313751ae366b4b9c45751e98ceb1b8"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:59.470064+00:00",
+      "checkedAt": "2027-01-01T10:09:07.794536+00:00",
       "documents": [],
       "reviewHash": "24cbec6c98ca22d7190c240fd741cc93a2d9d67572e25d835180433c1b726bf9",
       "query": "Microsoft copilot cost management",
@@ -17598,7 +17598,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:58:02.597388+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:10.579007+00:00",
       "variants": {}
     },
     "MC1470871": {
@@ -18000,7 +18000,7 @@
             "484cc998695332ada8a19582dd4abcb30589f87c46bda91b3675982051634ec9"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:08.377133+00:00",
+          "checkedAt": "2027-01-01T10:08:19.433634+00:00",
           "documents": [],
           "reviewHash": "66cf4886e10fec0032d00e2a38e9652f1058ae61c754d03dfe558b5e4f50e853",
           "query": "Microsoft office ltsc support",
@@ -18021,7 +18021,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:11.827427+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:22.519955+00:00"
         }
       }
     },
@@ -18146,7 +18146,7 @@
             "c6d96babe22cf32bf3d65b418b3916e45a08a8c2e4440492d1840b6e85dc75f0"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:15.242628+00:00",
+          "checkedAt": "2027-01-01T10:08:25.758010+00:00",
           "documents": [],
           "reviewHash": "e9fe31201ac60626fe2074787389b0f7e3a03997068bfe4788431749511331e9",
           "query": "Microsoft edge internet explorer mode support",
@@ -18167,14 +18167,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:15.248489+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:25.762612+00:00"
         },
         "3ad1234f2b6e8ce2a014bc65a4f687f69b42d9a8748eb48bf1065b528e68c9ac": {
           "sourceHashes": [
             "3ad1234f2b6e8ce2a014bc65a4f687f69b42d9a8748eb48bf1065b528e68c9ac"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:12.158796+00:00",
+          "checkedAt": "2027-01-01T10:08:22.793257+00:00",
           "documents": [],
           "reviewHash": "e9fe31201ac60626fe2074787389b0f7e3a03997068bfe4788431749511331e9",
           "query": "Microsoft edge internet explorer mode support",
@@ -18195,7 +18195,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:14.915265+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:25.483396+00:00"
         }
       }
     },
@@ -18839,7 +18839,7 @@
         "e89a124cc5426ec91cb22ac8e18a8d2d829664d45e44a9b9e37e94c8fbb50f0d"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:15.572562+00:00",
+      "checkedAt": "2027-01-01T10:08:26.036591+00:00",
       "documents": [],
       "reviewHash": "1e769ac552274ffd8754bb53944c69ce0210ae85e9e96ff012c809f8d6dd3eef",
       "query": "Microsoft agent setup",
@@ -18860,7 +18860,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:18.604552+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:28.892302+00:00",
       "variants": {}
     },
     "MC1477996": {
@@ -18943,7 +18943,7 @@
         "1acc19b9ad2f4f62f4ef2d2f78df2c20a9cd229d1cea747049c8dbd681de768f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:48.271206+00:00",
+      "checkedAt": "2027-01-01T10:08:57.908270+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft teams copilot chat",
@@ -18959,14 +18959,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:51.367155+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:00.891580+00:00",
       "variants": {
         "44843c9ced22ab77533375c74e2fefcef1600cc149acd66236815496a0308f56": {
           "sourceHashes": [
             "44843c9ced22ab77533375c74e2fefcef1600cc149acd66236815496a0308f56"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:51.694697+00:00",
+          "checkedAt": "2027-01-01T10:09:01.168595+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft teams copilot chat",
@@ -18982,7 +18982,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:51.704316+00:00"
+          "nextAttemptAt": "2027-01-04T10:09:01.176309+00:00"
         }
       }
     },
@@ -19173,7 +19173,7 @@
         "0b14e0fe2153523721826d38813d7858491a3f23d78d4075c50a824d6877d8f0"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:58:02.931095+00:00",
+      "checkedAt": "2027-01-01T10:09:10.860037+00:00",
       "documents": [],
       "reviewHash": "e124ec2b4eb907eb219d0c276423f16afe6e9535346fbefba0f228daba379e68",
       "query": "Microsoft profile card",
@@ -19194,14 +19194,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:58:02.936621+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:10.864362+00:00",
       "variants": {
         "b779859aa27361bbce5061dbfed6426d02b6414d8c597ce9d45f60aecd55da80": {
           "sourceHashes": [
             "b779859aa27361bbce5061dbfed6426d02b6414d8c597ce9d45f60aecd55da80"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:18.929609+00:00",
+          "checkedAt": "2027-01-01T10:08:29.173180+00:00",
           "documents": [],
           "reviewHash": "e124ec2b4eb907eb219d0c276423f16afe6e9535346fbefba0f228daba379e68",
           "query": "Microsoft profile card",
@@ -19222,7 +19222,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:21.750670+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:32.043970+00:00"
         },
         "3d0b6abb82ee4c13cba50eeeccaf2b8a9808ad4d156db318301952b78a8fafa6": {
           "sourceHashes": [
@@ -20044,7 +20044,7 @@
             "d2416ca9b1769e8a3445a95aa2a634fe151a5eaca5eec53ec83abc29a55fdd44"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:22.085837+00:00",
+          "checkedAt": "2027-01-01T10:08:32.328281+00:00",
           "documents": [],
           "reviewHash": "8a80e2abcfda80fc9d404c83d94bc89b04c3a107111ff9c8c2105ffa1a423ec7",
           "query": "Microsoft entra authentication external content security policy",
@@ -20065,7 +20065,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:22.091625+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:32.332959+00:00"
         }
       }
     },
@@ -21205,7 +21205,7 @@
             "1fef45b9602ef8438dd60e7e595d710d4c922da05b268b9ebdd19960ceb50e7d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:22.421541+00:00",
+          "checkedAt": "2027-01-01T10:08:32.613633+00:00",
           "documents": [],
           "reviewHash": "1694e5762fa2a1ee51b6b3ec8d022a2a3123cc1c93a10e83078062e818ffca43",
           "query": "Microsoft graph default create api",
@@ -21226,14 +21226,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:25.361865+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:35.993264+00:00"
         },
         "2f3480af7f8883fbd78f97f9360cc425282dfda18e02d6f9fce4f190868826aa": {
           "sourceHashes": [
             "2f3480af7f8883fbd78f97f9360cc425282dfda18e02d6f9fce4f190868826aa"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:25.693129+00:00",
+          "checkedAt": "2027-01-01T10:08:36.276353+00:00",
           "documents": [],
           "reviewHash": "1694e5762fa2a1ee51b6b3ec8d022a2a3123cc1c93a10e83078062e818ffca43",
           "query": "Microsoft graph default create api",
@@ -21254,7 +21254,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:25.727272+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:36.298582+00:00"
         }
       }
     },
@@ -22305,7 +22305,7 @@
         "6341620e11a8d20ddbd58ae39301901c68de24a86c3fb9388bfd85c470de4e51"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:39.678363+00:00",
+      "checkedAt": "2027-01-01T10:08:49.492265+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft authenticator ios android",
@@ -22321,7 +22321,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:39.687020+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:49.499211+00:00",
       "variants": {
         "5f467f62070397114c0506884bae3f1b467e002f772fee3b340aacbbc68800df": {
           "sourceHashes": [
@@ -22381,7 +22381,7 @@
             "bc47da8ce5dac08c9ad7e38b7d43e3819d95a36b3003ab755202a1be26ba8a69"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:52.045456+00:00",
+          "checkedAt": "2027-01-01T10:09:01.454451+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft insights agent",
@@ -22402,7 +22402,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:55.279481+00:00"
+          "nextAttemptAt": "2027-01-04T10:09:04.224645+00:00"
         }
       }
     },
@@ -22791,7 +22791,7 @@
         "958f0cd093d7806fc5d43d5ba90ad2ea46bb81002b2f5f794fdc508267a3a9f4"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:44.020883+00:00",
+      "checkedAt": "2027-01-01T10:08:53.982712+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft office copilot power app",
@@ -22807,14 +22807,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:44.030960+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:53.990703+00:00",
       "variants": {
         "99896e73f4e5e1a2ccb796fc9c025f138be15f3e097131aad09c98e6adc05bc2": {
           "sourceHashes": [
             "99896e73f4e5e1a2ccb796fc9c025f138be15f3e097131aad09c98e6adc05bc2"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:40.013327+00:00",
+          "checkedAt": "2027-01-01T10:08:49.779150+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft office copilot power app",
@@ -22830,14 +22830,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:43.351640+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:53.412189+00:00"
         },
         "d45a4310c76002c5a0f1849874715d277784853e442b6de5e5290cba118f71d9": {
           "sourceHashes": [
             "d45a4310c76002c5a0f1849874715d277784853e442b6de5e5290cba118f71d9"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:47.932421+00:00",
+          "checkedAt": "2027-01-01T10:08:57.620004+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft office copilot power app",
@@ -22853,7 +22853,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:47.942400+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:57.627924+00:00"
         }
       }
     },
@@ -22862,7 +22862,7 @@
         "6674010d9b87ecac55880fffe1c54cc167ac1bdcf47f2ae0d104334fe20e942f"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:58:03.270297+00:00",
+      "checkedAt": "2027-01-01T10:09:11.148435+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot update",
@@ -22878,14 +22878,14 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:58:03.279985+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:11.156200+00:00",
       "variants": {
         "2e8e761824425b04bf2fd798e0385a8cb5d81b175928ff110bebe710bbb361de": {
           "sourceHashes": [
             "2e8e761824425b04bf2fd798e0385a8cb5d81b175928ff110bebe710bbb361de"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:43.682538+00:00",
+          "checkedAt": "2027-01-01T10:08:53.692079+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot update",
@@ -22901,14 +22901,14 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:43.692092+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:53.699753+00:00"
         },
         "83a59287f810d825c5c8f29b619944e5b5a62f0f38593905b2a4b92047d8751d": {
           "sourceHashes": [
             "83a59287f810d825c5c8f29b619944e5b5a62f0f38593905b2a4b92047d8751d"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:57:34.033686+00:00",
+          "checkedAt": "2027-01-01T10:08:44.382905+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot update",
@@ -22924,7 +22924,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:57:37.266024+00:00"
+          "nextAttemptAt": "2027-01-04T10:08:47.432170+00:00"
         }
       }
     },
@@ -23259,7 +23259,7 @@
         "80cda25b574b480a15aaddd3af72f76e7b26a5abdbdbe90dc50f95759b860d34"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:37.592982+00:00",
+      "checkedAt": "2027-01-01T10:08:47.712469+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft limit release preferences",
@@ -23274,7 +23274,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:39.352999+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:49.211347+00:00",
       "variants": {}
     },
     "MC1536049": {
@@ -23561,7 +23561,7 @@
         "26e68837374044b3dec25ade97ebe4c3e5e7110bd9202d8e5df819aec5505410"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:44.361913+00:00",
+      "checkedAt": "2027-01-01T10:08:54.272038+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft app copilot",
@@ -23577,7 +23577,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:47.603040+00:00",
+      "nextAttemptAt": "2027-01-04T10:08:57.341056+00:00",
       "variants": {}
     },
     "MC1545694": {
@@ -24231,7 +24231,7 @@
         "f0bfe5409d465e43ed22aafe2bf453c343609b7fb5df7d14e1fa3d01ad5e5092"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-31T21:00:31.399303+00:00",
+      "checkedAt": "2027-01-01T10:09:20.336485+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/copilot/managed-runtime/?view=o365-worldwide",
@@ -24246,7 +24246,7 @@
           "featureEvidence": {
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/managed-apps/?view=o365-worldwide",
             "bodySha256": "85a8a033215d2ba1eb0e9288dd2a422a12e99cfa48141866f018492b651d75e3",
-            "reviewedAt": "2026-12-31T21:00:33.582933+00:00"
+            "reviewedAt": "2027-01-01T10:09:28.963291+00:00"
           }
         },
         {
@@ -24277,7 +24277,7 @@
             "articleExcerpt": "### Can I control where the Copilot Managed Runtime apps are created?\r\n\r\nYes. You can manage this setting from the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n\r\n- Sign in to the Microsoft 365 admin center as a Global Administrator or Power Platform Administrator.\r\n- Go to **Apps** &gt; **Overview** &gt; **Set up app creation spaces**.\r\n- Review Copilot Studio app-creation access. You can turn off this creation path or restrict access to selected Microsoft Entra security groups, as described in the administrator guide.\r\n- Review Copilot Cowork separately. Its app-building availability is governed through Frontier onboarding and Cowork access, not the Copilot Studio setting.\r\n- Refresh open Copilot Studio pages after changing settings. Existing tabs can cache settings for up to 15 minutes.\r\n\r\nThese controls manage app-creation access; they don't delete existing environments or turn off Copilot Managed Runtime routing itself.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/power-platform/admin/default-environment-routing-copilot-managed-runtime",
             "bodySha256": "bde475d2a59b6f7ae9794a164cf40c17dc91b80628a2cecb2fab0893cf43e62f",
-            "reviewedAt": "2026-12-31T21:00:33.583726+00:00"
+            "reviewedAt": "2027-01-01T10:09:30.319439+00:00"
           }
         }
       ],
@@ -24322,7 +24322,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2027-01-01T03:00:33.583731+00:00",
+      "nextAttemptAt": "2027-01-01T16:09:30.319446+00:00",
       "variants": {}
     },
     "MC1558024": {
@@ -24330,7 +24330,7 @@
         "b55da11e240849aaf843aceddc622dc353f216210c46ebc18770016fd51343e5"
       ],
       "status": "verified",
-      "checkedAt": "2026-12-31T21:00:33.920297+00:00",
+      "checkedAt": "2027-01-01T10:09:30.605214+00:00",
       "documents": [
         {
           "url": "https://learn.microsoft.com/ja-jp/microsoft-365/tenant/configure-multi-tenant?view=o365-worldwide",
@@ -24358,7 +24358,7 @@
             "articleExcerpt": "# Manage configurations across multiple tenants in the Microsoft 365 admin center\r\n\r\nMulti-tenant configuration management helps enterprise and partner administrators define, deploy, monitor, and maintain a desired configuration across the tenants they administer from the Microsoft 365 admin center.\r\n\r\nImportant\r\n\r\nMulti-tenant configuration management is in preview. Preview capabilities and user-interface labels might change before general availability. This article describes the capabilities represented in the current preview.\r\n\r\nA **baseline** defines the desired configuration for one or more Microsoft 365 workloads. Assign a baseline to one or more tenants to deploy the desired configuration and start background monitoring. Configuration management compares the tenant's actual configuration with the assigned baseline and reports differences as configuration drift.\r\n\r\nConfiguration management supports the following lifecycle:\r\n\r\n- Define the desired configuration in a baseline.\r\n- Deploy the baseline to one or more tenants.\r\n- Monitor tenant configuration for drift.\r\n- Review and remediate settings that differ from the baseline.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/configure-multi-tenant?view=o365-worldwide",
             "bodySha256": "6689377fe2123ef175410f96504d11975ccfc18c5dd2dbd2e68c79af9136412b",
-            "reviewedAt": "2026-12-31T21:00:35.102304+00:00"
+            "reviewedAt": "2027-01-01T10:09:36.068053+00:00"
           }
         },
         {
@@ -24387,7 +24387,7 @@
             "articleExcerpt": "# Manage costs across multiple tenants\r\n\r\nMulti-tenant Cost Management provides a central control tower for Copilot Credit usage across the tenants that you administer. From the Microsoft 365 admin center, partners and enterprise administrators can review consumption across governed tenants, identify tenants that need policies or controls, analyze the users and services driving usage, and apply reusable spending configurations at scale.\r\n\r\nThe experience extends the single-tenant Cost Management concepts of spending policies, limits, alerts, billing methods, and consumption reporting into the **All tenants** scope. Actions are evaluated separately for each governed tenant and remain subject to that tenant's delegated roles, billing configuration, Azure subscription access, and applicable commercial relationship.\r\n\r\nUse the multi-tenant experience to:\r\n\r\n- Understand Copilot Credit consumption across the tenant estate.\r\n- Identify tenants that aren't configured, don't have enforceable controls, or are nearing limits.\r\n- Create reusable spending templates for common governance patterns.\r\n- Create independent spending policies in selected governed tenants.\r\n- Review each tenant's policy scope, limits, funding path, and consumption.\r\n- Analyze usage by tenant, policy, user, group, agent, and service, subject to permissions and privacy requirements.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide",
             "bodySha256": "5e1b0853869e288cff5c28ddf9a85ae2082a6a6fb9ba4f032fb0879ab8383f11",
-            "reviewedAt": "2026-12-31T21:00:35.104120+00:00"
+            "reviewedAt": "2027-01-01T10:09:37.376870+00:00"
           }
         },
         {
@@ -24416,7 +24416,7 @@
             "articleExcerpt": "# Manage agents across multiple tenants in the Microsoft 365 admin center (preview)\r\n\r\nImportant\r\n\r\nMulti-tenant agent management is in public preview. Preview features might change before general availability. This article describes only the capabilities available in the public preview.\r\n\r\nMulti-tenant agent management is a central control tower that partners and enterprise administrators use to govern agents across the tenants they administer from the Microsoft 365 admin center. With this experience, you can view agent inventory, add agents, and install or block agents across multiple tenants. You can also review risk and activity, and use the tenant switcher to move directly into a governed tenant without signing out or maintaining a separate account in that tenant.\r\n\r\nUse the multi-tenant experience to reduce repetitive administration, maintain a consistent rollout posture, and prioritize remediation across governed tenants. Actions apply to each selected governed tenant and are subject to the administrator's delegated role in that tenant.\r\n\r\n",
             "canonicalArticle": "https://learn.microsoft.com/en-us/microsoft-agent-365/admin/agent-multi-tenant",
             "bodySha256": "00292af27e5fb365ec551238d4a4e40fa5de19fc0e5205788834df4bd0037337",
-            "reviewedAt": "2026-12-31T21:00:35.105589+00:00"
+            "reviewedAt": "2027-01-01T10:09:37.378767+00:00"
           }
         }
       ],
@@ -24469,7 +24469,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Articles verified against this snapshot version.",
-      "nextAttemptAt": "2027-01-01T03:00:35.105594+00:00",
+      "nextAttemptAt": "2027-01-01T16:09:37.378772+00:00",
       "variants": {}
     },
     "MC1556092": {
@@ -24477,7 +24477,7 @@
         "536c185a8b8107a1bb8c05d4fd48fac5bf1694f0a8710a349b80f7ff52667e65"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:57:55.608263+00:00",
+      "checkedAt": "2027-01-01T10:09:04.507016+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft metadata sharepoint search",
@@ -24493,7 +24493,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:57:59.139426+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:07.508130+00:00",
       "variants": {}
     },
     "MC1556082": {
@@ -24671,7 +24671,7 @@
             "e6e6b17d9eb5f90f007ea2b24511880fb5f93437db82ac227e9859de38a3b561"
           ],
           "status": "no_verified_document",
-          "checkedAt": "2026-12-28T23:58:07.373339+00:00",
+          "checkedAt": "2027-01-01T10:09:14.894662+00:00",
           "documents": [],
           "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
           "query": "Microsoft copilot desktop app edge",
@@ -24687,7 +24687,7 @@
           ],
           "searchSucceeded": true,
           "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-          "nextAttemptAt": "2026-12-31T23:58:10.672130+00:00"
+          "nextAttemptAt": "2027-01-04T10:09:17.820859+00:00"
         }
       }
     },
@@ -24696,7 +24696,7 @@
         "2d34501f7b4dd1ae6f1ebf7c050781ce726b70108b6ab793f87d1676ba6809d7"
       ],
       "status": "no_verified_document",
-      "checkedAt": "2026-12-28T23:58:03.610443+00:00",
+      "checkedAt": "2027-01-01T10:09:11.442476+00:00",
       "documents": [],
       "reviewHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
       "query": "Microsoft copilot pinning windows taskbar",
@@ -24712,7 +24712,7 @@
       ],
       "searchSucceeded": true,
       "rationale": "Automatic Learn research completed without a sufficiently matching article.",
-      "nextAttemptAt": "2026-12-31T23:58:07.045877+00:00",
+      "nextAttemptAt": "2027-01-04T10:09:14.610499+00:00",
       "variants": {}
     },
     "MC1567262": {
@@ -25598,7 +25598,7 @@
     "snapshots": 67,
     "publicationStart": "2025-01-22T02:03:58+00:00",
     "publicationEnd": "2026-12-30T01:47:05+00:00",
-    "checkedAt": "2026-12-31T21:00:35.555751+00:00",
+    "checkedAt": "2027-01-01T10:09:37.809499+00:00",
     "counts": {
       "fetch_failed": 0,
       "no_verified_document": 74,
@@ -25613,7 +25613,7 @@
     },
     "latestTotal": 73,
     "pendingAttempts": 0,
-    "processedThisRun": 2,
+    "processedThisRun": 60,
     "variantCounts": {
       "fetch_failed": 0,
       "no_verified_document": 173,
